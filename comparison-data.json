@@ -1,5 +1,5 @@
 {
-  "version": "2.08",
+  "version": "2.13",
   "weapons": [
     {
       "id": "shock",
@@ -78,6 +78,12 @@
           "b19": "Original colors",
           "elite": "Explicit Elite10K colors restored",
           "note": "Independent HUD palettes can override presentation."
+        },
+        {
+          "label": "Core projectile speed",
+          "b19": "2,800 UU/s",
+          "elite": "2,590 UU/s (92.5% B19)",
+          "note": "Separate from core firing interval."
         }
       ],
       "notes": [
@@ -139,8 +145,8 @@
         {
           "label": "Shard hit momentum",
           "b19": "Native momentum",
-          "elite": "Native B19 momentum",
-          "note": "Custom zero-momentum hit handling removed.",
+          "elite": "0",
+          "note": "Both ordinary and central shards have zero hit momentum; damage and firing unchanged.",
           "stock": "Ordinary 17,000; central inherited",
           "utplus": "Ordinary 17,000 / central 29,000"
         },
@@ -295,6 +301,14 @@
           "note": "Each hit is truncated separately when applied to a character. Eight full ordinary hits plus a full central hit produce 8×10 + 20 = 100 before armor or other modifiers.",
           "stock": "Ordinary base 11; central base 12; minima inherited",
           "utplus": "Ordinary base 11; central base 13 / minimum 6; ordinary minimum inherited"
+        },
+        {
+          "label": "Bullseye award",
+          "b19": "No custom award",
+          "elite": "Bullseye",
+          "note": "At least 1,750 UU and full 95-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label. Existing Air Snot priority is preserved.",
+          "stock": "Not separately verified",
+          "utplus": "Not separately verified"
         }
       ],
       "notes": [
@@ -303,7 +317,8 @@
         "The complete ball trail restoration also restores the particle component from scale (0.4,0.175,0.175) to B19 (0.2,0.1,0.1). This is a direct existing-property correction with no extra logic. Native spawned-projectile scale verified through initialization and subsequent ticks.",
         "Ordinary and central primary projectile assets are byte-for-byte identical to final v1.98. Stored damage is 10.4/20.8 (normally 10/20 applied before armor at full damage); the earlier 1–2-dodge decay revision is removed.",
         "Native flight-time decay starts at 0.0673077 s and reaches 4/8 floors near 0.1346154 s. At constant 13,000 UU/s this corresponds to 875–1,750 UU (1.25–2.5 tuning dodges of 700 UU); this is not accumulated path distance.",
-        "Flak ball speed is 3,055/6,467.2 UU/s (94% of B19). The B19 trailing particle and component scale restoration remain, with the modified front glow preserved."
+        "Flak ball speed is 3,055/6,467.2 UU/s (94% of B19). The B19 trailing particle and component scale restoration remain, with the modified front glow preserved.",
+        "v2.13 saves committed lethal damage before the victim becomes invalid, so qualifying Bullseye kills survive delayed settlement."
       ],
       "lab": "flak",
       "comparisonColumns": [
@@ -321,7 +336,7 @@
         },
         {
           "key": "elite",
-          "label": "Elite10K v2.08"
+          "label": "Elite10K v2.13"
         }
       ],
       "comparisonStyle": "projectile",
@@ -376,8 +391,8 @@
         {
           "label": "Normal rocket initial / maximum speed",
           "b19": "3,200 / 5,200 UU/s",
-          "elite": "2,928 / 4,758 UU/s · 91.5% of B19",
-          "note": "91.5% of B19 launch/maximum speed. Acceleration remains 600 UU/s²; seeking rockets and rocket grenades unchanged.",
+          "elite": "2,960 / 4,810 UU/s · 92.5% of B19",
+          "note": "Acceleration remains 600 UU/s²; seeking rockets and rocket grenades unchanged.",
           "stock": "2,750 / 2,750 UU/s",
           "utplus": "2,750 / 2,950 UU/s"
         },
@@ -500,6 +515,14 @@
           "note": "Select grenade mode while native loading is preparing an attack, before the full load and first shot. Late or uncertain selection retains 1.05 s. Regular rocket volleys remain 1.05 s. Loading time is separate.",
           "stock": "Not separately verified",
           "utplus": "Not separately verified"
+        },
+        {
+          "label": "Precise award",
+          "b19": "No custom award",
+          "elite": "Precise",
+          "note": "At least 1,750 UU and full 100-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Primary or one-rocket alt load qualifies; every member of two/three-rocket loads is excluded. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label. Existing Air Rocket priority is preserved.",
+          "stock": "Not separately verified",
+          "utplus": "Not separately verified"
         }
       ],
       "notes": [
@@ -511,7 +534,8 @@
         "Firing a single loaded rocket starts the HUD ring fade immediately, preventing a lingering red ring.",
         "The configured launcher uses native B19 loading and firing with 1.05-second secondary refire, 0.41-second equip time, and a pending-switch retry after a completed volley. No custom firing deadline is added.",
         "Early-selected grenade volleys use 1.05 / 0.895 / 0.74 s recovery for 1 / 2 / 3 grenades. Late or uncertain selection falls back to 1.05 s; switching back to regular rockets restores regular timing. Real client/server checks passed at measured 312/624 ms with fixed delay; loss/jitter, queued switches and changing fire-rate cases remain unverified.",
-        "Normal rockets use 2,928/4,758 UU/s, 91.5% of B19, with 600 UU/s² acceleration. Seeking rockets and rocket grenades are unchanged."
+        "Normal rockets use 2,960/4,810 UU/s, 92.5% of B19, with 600 UU/s² acceleration. Seeking rockets and rocket grenades are unchanged.",
+        "v2.13 applies the same death-settlement fix to Precise. Native parent death vetoes and all range/load/full-strength gates remain."
       ],
       "lab": "rocket",
       "comparisonColumns": [
@@ -529,7 +553,7 @@
         },
         {
           "key": "elite",
-          "label": "Elite10K v2.08"
+          "label": "Elite10K v2.13"
         }
       ],
       "comparisonStyle": "projectile",
@@ -539,7 +563,7 @@
       "id": "stinger",
       "name": "Stinger",
       "tag": "Burst reserve",
-      "summary": "Native shot scheduling with 0.475-second full-burst recovery; recovery freezes throughout secondary and primary fire.",
+      "summary": "Native shot scheduling with 0.45-second full-burst recovery; recovery freezes throughout secondary and primary fire.",
       "rows": [
         {
           "label": "Primary damage",
@@ -586,14 +610,14 @@
         {
           "label": "Secondary ammo per projectile",
           "b19": "2",
-          "elite": "2",
-          "note": ""
+          "elite": "1",
+          "note": "Primary also costs 1. Ammo pickup 50, weapon pickup 120, maximum 200."
         },
         {
           "label": "Recovery after a full opening burst",
           "b19": "B19 firing cycle; no separate reserve cooldown",
-          "elite": "0.475 s from the last actual secondary shot",
-          "note": "Recovery is revealed after the expected next-shot interval plus one update confirms quiet, then credits elapsed quiet time retrospectively. Native state timing and update quantization still apply."
+          "elite": "0.45 s from the last actual secondary shot",
+          "note": "Game seconds; partial-burst/native scheduling and quiet confirmation retained."
         },
         {
           "label": "Weapon raise / lower time",
@@ -648,11 +672,17 @@
           "b19": "Native behavior",
           "elite": "Positive prefix cooldown with native scheduling",
           "note": "Native partial timing floors and quick re-press continuation are retained. No custom re-press gate, forced spin reset or reserve queue."
+        },
+        {
+          "label": "Ammo pickup / weapon pickup / maximum",
+          "b19": "Not reverified in this update",
+          "elite": "50 / 120 / 200",
+          "note": "Final v2.13 ammo revision retained."
         }
       ],
       "notes": [
         "The configured opening remains 10 shots over approximately 0.379 game seconds; actual native frame scheduling can spread the shots further apart.",
-        "Positive prefix cooldown uses the existing native cadence; the full recovery target is 0.475 game seconds. Every actual secondary shot freezes recovery.",
+        "Positive prefix cooldown uses the existing native cadence; the full recovery target is 0.45 game seconds. Every actual secondary shot freezes recovery.",
         "Quiet is confirmed after the dynamic expected next-shot interval and one additional update. Recovery then counts quiet time back to the last actual secondary shot. Continuous fallback neither adds debt nor displays provisional replenishment.",
         "Primary firing freezes the remaining recovery debt until its native firing state ends. Switching does not erase outstanding recovery.",
         "Native scheduling, refire and spread are retained. The old additive fallback model and custom tap/reserve gates are superseded.",
@@ -737,13 +767,20 @@
           "b19": "Native behavior",
           "elite": "Native shootable collision and damage handling",
           "note": "Rocket/core flight contacts and rocket splash can remove live landed normal/large goo. Mini-goo already shuts down natively on landing. Native rules, range and damage gates apply."
+        },
+        {
+          "label": "Hit momentum",
+          "b19": "Native momentum",
+          "elite": "0",
+          "note": "Normal, charged and mini goo."
         }
       ],
       "notes": [
         "Normal goo deals 35 instead of 40; rapid mini goo deals 13 instead of 20. Firing intervals match B19.",
         "The large charged glob keeps its damage settings and travels at 95% of B19’s speed. Its actual damage also depends on glob strength and charged-goo rules.",
         "Landed goo uses native landing collision rather than reapplied trace exclusions. Rocket splash and direct rocket/core contact were checked in an isolated native server; rendered/network behavior remains pending.",
-        "Bio rapid fire shoots every 0.120 s (8.33 shots/s), compared with Link primary every 0.124 s (8.06 shots/s): Bio fires about 3.3% faster, with 4 ms less between shots. Configured game-time cadence; native frame scheduling can affect actual shot times."
+        "Bio rapid fire shoots every 0.120 s (8.33 shots/s), compared with Link primary every 0.124 s (8.06 shots/s): Bio fires about 3.3% faster, with 4 ms less between shots. Configured game-time cadence; native frame scheduling can affect actual shot times.",
+        "Air Snot: silent yellow non-kill notice; existing kill feedback retained."
       ],
       "lab": "bio"
     },
@@ -870,7 +907,7 @@
           "label": "Headshot damage",
           "b19": "140",
           "elite": "125",
-          "note": "v2.08 reduces configured headshot damage from 140 to 125; B19 stays 140. Body damage, headshot radius scales and trace settings are unchanged.",
+          "note": "v2.13 reduces configured headshot damage from 140 to 125; B19 stays 140. Body damage, headshot radius scales and trace settings are unchanged.",
           "stock": "125",
           "utplus": "125",
           "ncp": "125"
@@ -1033,7 +1070,7 @@
         "Normal hitscan has 10 UU of added allowance per side (20 UU full thickness). Body/headshot damage remains 70/125; firing interval remains 1.36 game seconds.",
         "All four headshot radius scales are 1.15×: stopped, slow, aimed and running. These are the shooter’s states. Victim movement does not select the weapon multiplier.",
         "B19 uses 1.65× for stopped/slow and 1.15× for aimed/running. Therefore 10K matches B19 aimed/running, while its stopped/slow head radius is about 30.3% smaller. B19’s extra stationary head allowance is not retained.",
-        "Compared with the previous 1.2× 10K setting, the configured head radius is 4.17% smaller. Radius scaling is separate from damage; v2.08 headshots deal 125 and the body capsule is unchanged.",
+        "Compared with the previous 1.2× 10K setting, the configured head radius is 4.17% smaller. Radius scaling is separate from damage; v2.13 headshots deal 125 and the body capsule is unchanged.",
         "For an illustrative 80-UU body capsule, the effective body-hit width is 100 UU: 80 + 2 × 10. B19 Sniper’s 15-UU trace gives 110 UU; 10K is 90.91% as wide in this example. These are body-hit allowances, not headshot area or hit probability.",
         "Stock, UT+ and NCP Sniper use zero added trace thickness; a line trace still hits the full target capsule. Headshot eligibility, obstruction and server overrides remain separate.",
         "The sniper tracer and lingering smoky streak are unchanged: original yellow effect, smoke length, lifetime, opacity and native fade."
@@ -1058,7 +1095,7 @@
         },
         {
           "key": "elite",
-          "label": "Elite10K v2.08"
+          "label": "Elite10K v2.13"
         }
       ],
       "variantScope": "Profiles: Stock BP_Sniper / BP_LightningRifle; standard UT+Sniper25 / UT+LightningGun; competitive NCP UTNPSniper / UTNPLightningGun. NCP means the competitive replacement profile, not NCStockWeapons’ stock-mode option. Server overrides and alternate UT+ presets can differ."
@@ -1313,7 +1350,7 @@
         },
         {
           "key": "elite",
-          "label": "Elite10K v2.08"
+          "label": "Elite10K v2.13"
         }
       ],
       "variantScope": "Profiles: Stock BP_Sniper / BP_LightningRifle; standard UT+Sniper25 / UT+LightningGun; competitive NCP UTNPSniper / UTNPLightningGun. NCP means the competitive replacement profile, not NCStockWeapons’ stock-mode option. Server overrides and alternate UT+ presets can differ."
@@ -1557,8 +1594,8 @@
         {
           "label": "Ground-dodge reset delay",
           "b19": "0.35 s",
-          "elite": "0.01 s",
-          "note": "",
+          "elite": "0.125 s",
+          "note": "Wall-dodge and dodge-jump reset delays remain 0.01 s.",
           "stock": "0.35 s",
           "utplus": "0.35 s",
           "ncp": "0.35 s"
@@ -1585,7 +1622,7 @@
           "label": "Ground acceleration",
           "b19": "3,200 UU/s²",
           "elite": "5,000 UU/s²",
-          "note": "MaxAcceleration: v2.08, final v2.0 and UT+ 5,000; Stock/B19 3,200 UU/s². Initial acceleration is a separate low-speed parameter.",
+          "note": "MaxAcceleration: v2.13, final v2.0 and UT+ 5,000; Stock/B19 3,200 UU/s². Initial acceleration is a separate low-speed parameter.",
           "stock": "3,200 UU/s²",
           "utplus": "5,000 UU/s²",
           "ncp": "3,200 UU/s²"
@@ -1594,7 +1631,7 @@
           "label": "Walking braking / deceleration",
           "b19": "520 UU/s²",
           "elite": "2,080 UU/s²",
-          "note": "Current v2.08 restores active and persistent walking braking to2,080 UU/s². The earlier UT+ assignment/native520 experiment is archived. This affects release braking and the neutral reversal gap; opposite-input acceleration uses separate ground friction.",
+          "note": "Current v2.13 restores active and persistent walking braking to2,080 UU/s². The earlier UT+ assignment/native520 experiment is archived. This affects release braking and the neutral reversal gap; opposite-input acceleration uses separate ground friction.",
           "stock": "520 UU/s²",
           "utplus": "520 persistent; helper assigns 2,000",
           "ncp": "520 UU/s²"
@@ -1655,7 +1692,7 @@
         }
       ],
       "notes": [
-        "Ground- and wall-dodge reset delays are 0.01 seconds instead of B19’s 0.35 and 0.20. You still need to complete the relevant movement and satisfy normal ground/wall requirements.",
+        "Ground-dodge reset is 0.125 seconds; wall-dodge reset remains 0.01 seconds (B19: 0.35 and 0.20). You still need to complete the relevant movement and satisfy normal ground/wall requirements.",
         "Acceleration is strongest when starting from low speed, then blends toward normal running acceleration. Ground friction affects steering; braking slows you when you release movement input or exceed the speed limit.",
         "Projectile interactions are adjusted to reduce accidental interception between weapons. Server mutators and saved settings can change the defaults shown here.",
         "The B19 column now gives explicit inherited stock defaults. The authoritative original B19 package has no overrides for these six movement settings. Current stock editor and dedicated-server native constructors agree on the values shown.",
@@ -1664,10 +1701,10 @@
         "UT+ applies its movement helper periodically. Its assigned2,000 braking value is transient because native movement restores the persistent520 default. Results model settled movement rather than the exceptional helper-application frame. NCP without an optional UT+ movement mutator retains stock core ground settings.",
         "Stock, NCP and B19 share every numeric movement setting shown, so they use one movement column and one calculator profile. Attack interactions remain separate below the movement table.",
         "Movement implementation: Stock/B19 use native character movement; NCP uses its TeamArena subclass with inherited core scalar defaults. UT+ and 10K use owner movement inventories; 10K retains its custom values and disables the UT+ sync-config override. Matching values do not mean these implementations are identical.",
-        "Current v2.08 uses2,080 UU/s² for both active and persistent walking braking. Initial56,000, normal5,000, transition200, releasefriction5 and factor2 are unchanged. The distance graph integrates absolute velocity, while position lanes retain signed displacement.",
+        "Current v2.13 uses2,080 UU/s² for both active and persistent walking braking. Initial56,000, normal5,000, transition200, releasefriction5 and factor2 are unchanged. The distance graph integrates absolute velocity, while position lanes retain signed displacement.",
         "Since final v1.98, the final movement changes are tuning of existing parameters: fast initial acceleration 100,000 → 56,000 UU/s² and active/persistent walking braking 20,000 → 2,080 UU/s². Normal acceleration 5,000, transition speed 200, ground friction 14, air/dodge-air control 0.7/0.7 and dodge cooldowns are unchanged. The existing owner initialization is retained; no new movement timer, periodic writer, branch or custom physics was added. An intermediate v2.05 test removed the persistent braking assignment; the final release restores it.",
         "The separate 10K Movement v0.1 mutator exposes server-authoritative shared settings via 10kMovementSettings (fallback: mutate 10kMovementSettings). Anyone can Apply under its current policy. Default restores the actual loaded profile, which can differ from Elite10K defaults. Paused/offline Apply and remote client/server Apply were tested; this guide models the selected package defaults or your custom inputs, not live server overrides.",
-        "v2.08 removes only the explicit fast-acceleration threshold assignment. Native inheritance still gives 200 UU/s. This does not remove the persistent braking setter or copy UT+ initial acceleration/braking values."
+        "v2.13 removes only the explicit fast-acceleration threshold assignment. Native inheritance still gives 200 UU/s. This does not remove the persistent braking setter or copy UT+ initial acceleration/braking values."
       ],
       "lab": null,
       "comparisonColumns": [
@@ -1681,7 +1718,7 @@
         },
         {
           "key": "elite",
-          "label": "Elite10K v2.08"
+          "label": "Elite10K v2.13"
         }
       ],
       "comparisonStyle": "movement",
@@ -1709,7 +1746,7 @@
           },
           {
             "key": "elite",
-            "label": "Elite10K v2.08"
+            "label": "Elite10K v2.13"
           }
         ],
         "rows": [
@@ -1753,7 +1790,7 @@
         {
           "label": "Full-screen HUD",
           "b19": "B19 / stock HUD",
-          "elite": "Separate optional Elite10K HUD v1.19",
+          "elite": "Separate optional Elite10K HUD v1.25",
           "note": "Weapons and HUD packages have independent versions."
         },
         {
@@ -1891,14 +1928,14 @@
         {
           "label": "Weapons compared",
           "b19": "Original Elite Weapons B19",
-          "elite": "Elite10K v2.08 · initial 56,000 / transition 200",
-          "note": "Current v2.08: initial 56,000, normal 5,000, braking 2,080; Flak ball 94%, normal rockets 91.5% of B19. Weapons, optional HUD v1.19 and movement settings v0.1 are separately versioned."
+          "elite": "Elite10K v2.13 · initial 56,000 / transition 200",
+          "note": "Current v2.13: initial 56,000, normal 5,000, braking 2,080; Flak ball 94%, normal rockets 92.5% of B19. Weapons, optional HUD v1.25 and movement settings v0.1 are separately versioned."
         },
         {
           "label": "Optional full-screen HUD",
           "b19": "B19 / stock HUD",
-          "elite": "Elite10K HUD v1.19 · settings and timing panels",
-          "note": "Independent optional package. Elite10K settings shortcut works without the optional dynamic game-speed mutator."
+          "elite": "Elite10K HUD v1.25 · independent companion",
+          "note": "Headshot feed icon uses sniper tint for the main skull and one shared victim-name color for bullet/fragments; v1.25 curves the exit-detail boundary. Existing settings/timing panels remain."
         },
         {
           "label": "Damage examples",
@@ -1915,29 +1952,29 @@
         {
           "label": "Local visual preferences",
           "b19": "Not available in original B19",
-          "elite": "10kSettings; persisted in Mod.ini",
+          "elite": "10kSettings or mutate 10KSettings; persisted in Mod.ini",
           "note": "Saved/Config/Mod.ini, section [Elite10K.Settings]. Default keys are omitted; custom values persist. Apply verifies save/reload; failed saves retain pending edits. Old .sav preferences are ignored."
         }
       ],
       "notes": [
-        "Preserved weapons package SHA256: E7D8F395D220786A34E43691B28556B56B45FCF65A29397FEE0507850EA1886D.",
+        "Preserved weapons package SHA256: C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F.",
         "Original Elite B19 remains the authoritative comparison reference. Optional HUD and native client DLL are separate releases.",
         "Server weapon replacements are separate from package defaults and are not part of the release balance shown here.",
         "Current Pure server pickup layout: UT+ Flak, 10K Rocket Launcher (replaces the former stock Flak slot), B19 Sniper, 10K Sniper, B19 Flak, 10K Flak and 10K Shock. Server replacements remain separate from package balance.",
-        "Optional HUD v1.19 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
+        "Optional HUD v1.25 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
         "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog."
       ],
       "lab": null
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "E7D8F395D220786A34E43691B28556B56B45FCF65A29397FEE0507850EA1886D",
-  "verifiedDate": "2026-11-21",
+  "packageSha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+  "verifiedDate": "2026-11-28",
   "assumptions": "Default settings; times are game seconds. Damage examples exclude armor and amplification. Stock UT means the base Unreal Tournament behavior used by B19 for that setting. Actual hits also depend on collision and line of sight.",
-  "hudVersion": "1.19",
-  "hudPackageSha256": "B9B68FCE5844F0006867DA2AF56D94BA0A057D5875C10A466E6519A9AA5C9990",
+  "hudVersion": "1.25",
+  "hudPackageSha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
   "shockVariantData": "shock-variants.js",
-  "revision": "Sniper headshot damage 125 (was 140); all other v2.07 changes preserved",
+  "revision": "Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved",
   "model": {
     "combo": {
       "max": 210,
@@ -1952,7 +1989,7 @@
     "shockSwitch": 0.15,
     "stinger": {
       "shots": 10,
-      "recovery": 0.475,
+      "recovery": 0.45,
       "gaps": [
         0.2,
         0.07,
@@ -2135,7 +2172,7 @@
           "brakeFriction": 5,
           "brakeFactor": 2,
           "stopThreshold": 10,
-          "groundReset": 0.01,
+          "groundReset": 0.125,
           "wallReset": 0.01,
           "dodgeJumpReset": 0.01,
           "airControl": 0.7,
@@ -2146,12 +2183,12 @@
         }
       ],
       "dt": 0.001,
-      "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.08 restores both active and persistent braking2,080; no periodic writer."
+      "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.13 restores both active and persistent braking2,080; no periodic writer."
     },
     "normalRocket": {
-      "initialSpeed": 2928,
-      "maximumSpeed": 4758,
-      "percentB19": 91.5,
+      "initialSpeed": 2960,
+      "maximumSpeed": 4810,
+      "percentB19": 92.5,
       "acceleration": 600
     },
     "switchColorSettings": {
@@ -2202,14 +2239,36 @@
     "sniperDamage": {
       "body": 70,
       "headshot": 125
+    },
+    "stingerAmmo": {
+      "normalAmmoPickup": 50,
+      "weaponPickup": 120,
+      "maximum": 200,
+      "primaryCost": 1,
+      "secondaryCost": 1
+    },
+    "shockCore": {
+      "initialSpeed": 2590,
+      "maximumSpeed": 2590,
+      "percentB19": 92.5
+    },
+    "qualifyingAwards": {
+      "minimumDistance": 1750,
+      "flakPacket": 95,
+      "rocketPacket": 100,
+      "maximumStrengthSplash": true,
+      "primaryOrOneRocketAlt": true,
+      "multiRocketLoads": false,
+      "delayedSeconds": 0.025,
+      "deathSnapshot": true
     }
   },
   "releaseSource": {
-    "receipt": "elite-v2.08/sniper-headshot125/report.json",
-    "artifact": "elite-v2.08/sniper-headshot125/Elite10K-WindowsNoEditor.pak.pending",
-    "baseSha256": "C343D1C8C0E183AA6740BD29841547597D1077CDA522B7D7898F4A742FFF75A2",
-    "verification": "Preserved artifact SHA256 verified against completed installed release report. Deployment receipts record matching client/server, startup, pickup and exact HTTP redirect checks. No new game runtime tests or editor recook performed for this guide update.",
-    "recordedRuntimeVerified": false,
+    "receipt": "elite-v2.13/death-awards/report.json",
+    "artifact": "G:\\CodexBuilds\\elite-v2.13\\death-awards\\Elite10K-WindowsNoEditor.pak.pending",
+    "baseSha256": "FD6E7BFDBB40953D222C7CC205EB205013862EBAC25D318F5541E30617A40C6C",
+    "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+    "recordedRuntimeVerified": true,
     "recordedRedirectDownloadVerified": true
   },
   "comboMovement": {
@@ -2275,7 +2334,7 @@
       "name": "HUD speed indicator",
       "range": "Off / On",
       "default": "Off",
-      "note": "Controls the optional HUD v1.19 speed indicator. The weapons settings menu has no hard dependency on the HUD package."
+      "note": "Controls the optional HUD v1.25 speed indicator. The weapons settings menu has no hard dependency on the HUD package."
     },
     {
       "command": "10kSettings",
@@ -2286,7 +2345,7 @@
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.08: Sniper headshots 125 (body 70); Flak ball 94% and normal rockets 91.5% of B19. Switch defaults: Stinger hue 237.5°, Shock 190° / 1× brightness. Fast-acceleration threshold inherits native 200 UU/s. Initial acceleration 56,000, normal 5,000 and active/persistent braking 2,080 remain. Optional HUD v1.19 and movement settings v0.1 are separate packages; server overrides and saved settings can differ.",
+  "releaseNotice": "v2.13: Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved. Optional HUD v1.25 and movement settings v0.1 are separate packages. Server overrides and saved preferences can differ.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2294,19 +2353,19 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "1.19",
-      "sha256": "B9B68FCE5844F0006867DA2AF56D94BA0A057D5875C10A466E6519A9AA5C9990",
-      "revision": "Show settings and game-speed panels during warm-up and ready screen; hide intro/countdown",
-      "source": "elite10k-hud-v0.1/settings-warmup/report.json",
+      "version": "1.25",
+      "sha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
+      "revision": "Curved exit-detail boundary follows adjacent skull silhouette; shared victim color retained",
+      "source": "elite10k-hud-v0.1/headshot-exit125-curved/report.json",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "recordedRuntimeVerified": true,
+      "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
       "version": "0.1",
-      "sha256": "CBDBA52DCA01D94C1F410C019BD9003B08601E7ED88334B4089166F56B740547",
-      "revision": "Direct authoritative offline Apply and pause-independent acknowledgement/status updates",
-      "source": "movement-settings-v0.1/server-global-offline-apply/report.json",
+      "sha256": "75201EADE383CDB8C7D8FD02A52702C1376A95231AAF1E0A9B3A2E70D867A08B",
+      "revision": "Separate input-aligned ranges and spaced cyan/gray/lavender profile references",
+      "source": "movement-settings-v0.1/latest-release.json",
       "filename": "10K-Movement-WindowsNoEditor.pak",
       "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true

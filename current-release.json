@@ -1,29 +1,29 @@
 {
-  "verifiedDate": "2026-11-21",
+  "verifiedDate": "2026-11-28",
   "components": {
     "weapons": {
-      "version": "2.08",
-      "sha256": "E7D8F395D220786A34E43691B28556B56B45FCF65A29397FEE0507850EA1886D",
-      "revision": "Sniper headshot damage 125 (was 140); all other v2.07 changes preserved",
-      "source": "elite-v2.08/sniper-headshot125/report.json",
+      "version": "2.13",
+      "sha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+      "revision": "Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved",
+      "source": "elite-v2.13/death-awards/report.json",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "recordedRuntimeVerified": false,
+      "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
     },
     "hud": {
-      "version": "1.19",
-      "sha256": "B9B68FCE5844F0006867DA2AF56D94BA0A057D5875C10A466E6519A9AA5C9990",
-      "revision": "Show settings and game-speed panels during warm-up and ready screen; hide intro/countdown",
-      "source": "elite10k-hud-v0.1/settings-warmup/report.json",
+      "version": "1.25",
+      "sha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
+      "revision": "Curved exit-detail boundary follows adjacent skull silhouette; shared victim color retained",
+      "source": "elite10k-hud-v0.1/headshot-exit125-curved/report.json",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "recordedRuntimeVerified": true,
+      "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
       "version": "0.1",
-      "sha256": "CBDBA52DCA01D94C1F410C019BD9003B08601E7ED88334B4089166F56B740547",
-      "revision": "Direct authoritative offline Apply and pause-independent acknowledgement/status updates",
-      "source": "movement-settings-v0.1/server-global-offline-apply/report.json",
+      "sha256": "75201EADE383CDB8C7D8FD02A52702C1376A95231AAF1E0A9B3A2E70D867A08B",
+      "revision": "Separate input-aligned ranges and spaced cyan/gray/lavender profile references",
+      "source": "movement-settings-v0.1/latest-release.json",
       "filename": "10K-Movement-WindowsNoEditor.pak",
       "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true

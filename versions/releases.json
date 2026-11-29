@@ -6407,5 +6407,1473 @@
         "headshot": 125
       }
     }
+  },
+  {
+    "version": "2.09",
+    "sha256": "30A21DDF388B5226D11C8F892B6D4AE3FA8DB76DDAC6AC7F67BAB96F21E226AF",
+    "revision": "Central glow default build definition and corrected settings default labels",
+    "source": {
+      "receipt": "elite-v2.09/glow-default-labels/report.json",
+      "artifact": "C:\\Users\\basee\\OneDrive\\Documents\\UnrealTournament\\Saved\\Paks\\DownloadedPaks\\elite-v2.09\\glow-default-labels\\Elite10K-WindowsNoEditor.pak.pending",
+      "baseSha256": "E7D8F395D220786A34E43691B28556B56B45FCF65A29397FEE0507850EA1886D",
+      "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+      "recordedRuntimeVerified": false,
+      "recordedRedirectDownloadVerified": false
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.475,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.01,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.09 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 2928,
+        "maximumSpeed": 4758,
+        "percentB19": 91.5,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      }
+    }
+  },
+  {
+    "version": "2.10",
+    "sha256": "C744A96C80C5681EFE6D4665BCDAA2E058A554378728B03E2919F43A1D4A881F",
+    "revision": "Remove only Flak primary hit momentum; ordinary and central shard Momentum=0",
+    "source": {
+      "receipt": "elite-v2.10/flak-primary-momentum0/report.json",
+      "artifact": "C:\\Users\\basee\\OneDrive\\Documents\\UnrealTournament\\Saved\\Paks\\DownloadedPaks\\elite-v2.10\\flak-primary-momentum0\\Elite10K-WindowsNoEditor.pak.pending",
+      "baseSha256": "9C36B5832BE170239C822C06B7728E4E81BD914151DF19FCA9ECE55315CF411F",
+      "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+      "recordedRuntimeVerified": false,
+      "recordedRedirectDownloadVerified": true
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.45,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.125,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.10 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 2960,
+        "maximumSpeed": 4810,
+        "percentB19": 92.5,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      },
+      "stingerAmmo": {
+        "normalAmmoPickup": 50,
+        "weaponPickup": 120,
+        "maximum": 200,
+        "primaryCost": 1,
+        "secondaryCost": 1
+      }
+    }
+  },
+  {
+    "version": "2.11",
+    "sha256": "AF5F943DB2662B265A792124EEC3B57AE9895A1A065F9EE101A0429457C07112",
+    "revision": "Precise allows primary and one-rocket alt loads; captured original load size excludes all two/three-load members",
+    "source": {
+      "receipt": "elite-v2.11/precise-alt-single/report.json",
+      "artifact": "C:\\Users\\basee\\OneDrive\\Documents\\UnrealTournament\\Saved\\Paks\\DownloadedPaks\\elite-v2.11\\precise-alt-single\\Elite10K-WindowsNoEditor.pak.pending",
+      "baseSha256": "9FCCDAFDEFBA27F7F098A3833BD9D9A70D749A1C6B17694FC852E0CB30B96619",
+      "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+      "recordedRuntimeVerified": false,
+      "recordedRedirectDownloadVerified": true
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.45,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.125,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.11 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 2960,
+        "maximumSpeed": 4810,
+        "percentB19": 92.5,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      },
+      "stingerAmmo": {
+        "normalAmmoPickup": 50,
+        "weaponPickup": 120,
+        "maximum": 200,
+        "primaryCost": 1,
+        "secondaryCost": 1
+      },
+      "shockCore": {
+        "initialSpeed": 2590,
+        "maximumSpeed": 2590,
+        "percentB19": 92.5
+      },
+      "qualifyingAwards": {
+        "minimumDistance": 1400,
+        "flakPacket": 95,
+        "rocketPacket": 100,
+        "maximumStrengthSplash": false,
+        "primaryOrOneRocketAlt": true,
+        "multiRocketLoads": false,
+        "delayedSeconds": 0.025,
+        "deathSnapshot": false
+      }
+    }
+  },
+  {
+    "version": "2.12",
+    "sha256": "FD6E7BFDBB40953D222C7CC205EB205013862EBAC25D318F5541E30617A40C6C",
+    "revision": "Maximum-damage splash awards at1750UU with latest reward-tracker cleanup preserved",
+    "source": {
+      "receipt": "elite-v2.12/max-splash-clean/report.json",
+      "artifact": "G:\\CodexBuilds\\elite-v2.12\\max-splash-clean\\Elite10K-WindowsNoEditor.pak.pending",
+      "baseSha256": "36A47B66A7D90A2A88F484012F0F72FB75C8F30662CA23FF45103D67D1E9C553",
+      "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+      "recordedRuntimeVerified": true,
+      "recordedRedirectDownloadVerified": true
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.45,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.125,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.12 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 2960,
+        "maximumSpeed": 4810,
+        "percentB19": 92.5,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      },
+      "stingerAmmo": {
+        "normalAmmoPickup": 50,
+        "weaponPickup": 120,
+        "maximum": 200,
+        "primaryCost": 1,
+        "secondaryCost": 1
+      },
+      "shockCore": {
+        "initialSpeed": 2590,
+        "maximumSpeed": 2590,
+        "percentB19": 92.5
+      },
+      "qualifyingAwards": {
+        "minimumDistance": 1750,
+        "flakPacket": 95,
+        "rocketPacket": 100,
+        "maximumStrengthSplash": true,
+        "primaryOrOneRocketAlt": true,
+        "multiRocketLoads": false,
+        "delayedSeconds": 0.025,
+        "deathSnapshot": false
+      }
+    }
+  },
+  {
+    "version": "2.13",
+    "sha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+    "revision": "Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved",
+    "source": {
+      "receipt": "elite-v2.13/death-awards/report.json",
+      "artifact": "G:\\CodexBuilds\\elite-v2.13\\death-awards\\Elite10K-WindowsNoEditor.pak.pending",
+      "baseSha256": "FD6E7BFDBB40953D222C7CC205EB205013862EBAC25D318F5541E30617A40C6C",
+      "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+      "recordedRuntimeVerified": true,
+      "recordedRedirectDownloadVerified": true
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.45,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.125,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.13 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 2960,
+        "maximumSpeed": 4810,
+        "percentB19": 92.5,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      },
+      "stingerAmmo": {
+        "normalAmmoPickup": 50,
+        "weaponPickup": 120,
+        "maximum": 200,
+        "primaryCost": 1,
+        "secondaryCost": 1
+      },
+      "shockCore": {
+        "initialSpeed": 2590,
+        "maximumSpeed": 2590,
+        "percentB19": 92.5
+      },
+      "qualifyingAwards": {
+        "minimumDistance": 1750,
+        "flakPacket": 95,
+        "rocketPacket": 100,
+        "maximumStrengthSplash": true,
+        "primaryOrOneRocketAlt": true,
+        "multiRocketLoads": false,
+        "delayedSeconds": 0.025,
+        "deathSnapshot": true
+      }
+    }
   }
 ]

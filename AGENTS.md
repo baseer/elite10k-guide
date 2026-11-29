@@ -8,7 +8,7 @@ build recipes belong there. The older chatgpt.site guide is historical.
 Only verified preserved release artifacts establish current game behavior.
 Installed client packages may have been overwritten by older server downloads.
 Keep weapons, optional HUD and movement settings versions/hashes separate.
-Current weapons v2.08, HUD v1.19 and movement v0.1 are recorded in current-release.json.
+Current weapons v2.13, HUD v1.25 and movement v0.1 are recorded in current-release.json.
 Original Elite means B19 SHA256 A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF.
 
 Update comparison-data.json, its JS wrapper, versions-data.js, the selected
@@ -31,3 +31,5 @@ is age-based; constant-speed distance is an approximation.
 Separate recorded runtime/deployment evidence from checks performed in this edit.
 When publication is requested, push the authorized changes, check GitHub Pages
 build status and verify live content. Never claim publication from a local test.
+
+Current v2.13 includes the Bullseye/Precise lethal settlement fix, 1,750-UU maximum-strength direct/splash eligibility, unchanged combo bonuses, Stinger recovery 0.45 s and ammo 50/120/200, zero Flak-primary/Bio momentum, and ground-dodge delay 0.125 s. See release-v213-evidence.json. All 51 prior snapshots remain unchanged.

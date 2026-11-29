@@ -1,7 +1,7 @@
 const fs=require('fs'),p=require('path'),vm=require('vm'),assert=require('assert');
 const root=__dirname,box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(root,'versions-data.js'),'utf8'),box);
 const versions=box.window.ELITE_VERSIONS,history=require('./release-history.js');let cases=0;
-assert.equal(Object.keys(versions).length,51);assert.equal(Object.keys(versions)[0],'1.57');assert.equal(Object.keys(versions).at(-1),'2.08');
+assert.equal(Object.keys(versions).length,56);assert.equal(Object.keys(versions)[0],'1.57');assert.equal(Object.keys(versions).at(-1),'2.13');
 for(const [v,d] of Object.entries(versions)){
  const m=d.model,c=m.combo;
  assert.equal(d.weapons.length,12);assert.equal(d.shared.length,3);assert(/^[A-F0-9]{64}$/.test(d.packageSha256));
@@ -43,7 +43,7 @@ for(const allowance of [0,5,7.5,10,15]){
 }
 assert.equal(Math.round(bodyGeometry(10).frontArea),21454);
 assert.equal(Math.round(bodyGeometry(10).surfaceArea),74142);
-console.log('PASS',cases,'release-model cases, 51 snapshots, body area geometry, rifle-column completeness, historical revisions and boundaries.');
+console.log('PASS',cases,'release-model cases, 56 snapshots, body area geometry, rifle-column completeness, historical revisions and boundaries.');
 fs.writeFileSync(p.join(root,'versions/verification.json'),JSON.stringify({passed:true,cases,versions:Object.keys(versions).length,releaseHashesVerified:true,normalV160RevisionVerified:true,diagnosticLightningV176Excluded:true,headshotScalesVerified:true,latestV182RevisionVerified:true,latestV183RevisionVerified:true},null,2)+'\n');
 
 assert.equal(versions['1.85'].model.hammer.shieldLifetime,.75);assert.equal(versions['1.84'].model.hammer.shieldLifetime,.5);assert.equal(versions['1.85'].packageSha256,'D4B1B5F6F89B53304631E1BCE47B6FF9E5003D2D175F86126FBC353245F0BF0D');
@@ -84,3 +84,5 @@ assert.equal(versions['2.05'].packageSha256,'136EA6054615AB626896BCC3450031D9769
 
 for(const v of ["2.06","2.07","2.08"]){assert.equal(versions[v].model.flakBall.percentB19,94);assert.equal(versions[v].model.normalRocket.percentB19,91.5);assert.equal(versions[v].model.switchColorSettings.shockDefaultBrightness,1);assert.equal(versions[v].model.switchColorSettings.defaultHues.stinger,237.5)}
 assert.equal(versions["2.08"].model.sniperDamage.headshot,125);assert.equal(versions["2.08"].weapons.find(w=>w.id==="sniper").rows.find(r=>r.label==="Headshot damage").elite,"125");assert.deepEqual(versions["2.08"].model.headshots,versions["2.07"].model.headshots);assert.deepEqual(versions["2.08"].model.groundMovement.profiles,versions["2.06"].model.groundMovement.profiles);assert.equal(versions["2.07"].model.fastAccelerationThresholdInitialization.explicitAssignment,false);
+
+assert.equal(versions["2.13"].model.qualifyingAwards.minimumDistance,1750);assert.equal(versions["2.13"].model.qualifyingAwards.deathSnapshot,true);assert.equal(versions["2.13"].model.stinger.recovery,.45);assert.equal(versions["2.13"].model.groundMovement.profiles[2].groundReset,.125);

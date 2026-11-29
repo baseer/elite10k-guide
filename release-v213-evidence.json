@@ -1,0 +1,55 @@
+{
+  "verifiedDate": "2026-11-28",
+  "sources": [
+    "elite-v2.09/glow-default-labels/report.json",
+    "elite-v2.10/flak-primary-momentum0/report.json",
+    "elite-v2.11/precise-alt-single/report.json",
+    "elite-v2.12/max-splash-clean/report.json",
+    "elite-v2.13/death-awards/report.json"
+  ],
+  "artifacts": [
+    {
+      "version": "2.09",
+      "sha256": "30A21DDF388B5226D11C8F892B6D4AE3FA8DB76DDAC6AC7F67BAB96F21E226AF",
+      "hashVerified": true
+    },
+    {
+      "version": "2.10",
+      "sha256": "C744A96C80C5681EFE6D4665BCDAA2E058A554378728B03E2919F43A1D4A881F",
+      "hashVerified": true
+    },
+    {
+      "version": "2.11",
+      "sha256": "AF5F943DB2662B265A792124EEC3B57AE9895A1A065F9EE101A0429457C07112",
+      "hashVerified": true
+    },
+    {
+      "version": "2.12",
+      "sha256": "FD6E7BFDBB40953D222C7CC205EB205013862EBAC25D318F5541E30617A40C6C",
+      "hashVerified": true
+    },
+    {
+      "version": "2.13",
+      "sha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+      "hashVerified": true
+    },
+    {
+      "version": "1.25",
+      "sha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
+      "hashVerified": true
+    },
+    {
+      "version": "0.1",
+      "sha256": "75201EADE383CDB8C7D8FD02A52702C1376A95231AAF1E0A9B3A2E70D867A08B",
+      "hashVerified": true
+    }
+  ],
+  "priorSnapshotsPreserved": 51,
+  "recordedV213Validation": {
+    "nativeCases": 61,
+    "vmCases": 208,
+    "networkChecksums": "Six native class checksums match v2.12; see death-awards/live-network.json",
+    "scope": "61 native combo/firing/award/splash/automatic game-pawn death cases;208VM cases including destroyed-target notification/feed dispatch and parent death veto. Actual client graphics/audio not verified for this release."
+  },
+  "guideUpdateScope": "Artifact hashes and reports checked. No fresh gameplay, rendering or audio validation. Companion versions are current independently of archived weapons snapshots."
+}
