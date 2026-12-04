@@ -3,9 +3,9 @@
 Authoritative public site: https://baseer.github.io/elite10k-guide/.
 Development repository: https://github.com/baseer/Elite10K (private).
 
-Current data tracks **weapons v2.13**, **optional HUD v1.25**, and separate
+Current data tracks **weapons v2.30**, **optional HUD v2.30**, and separate
 **movement settings v0.1**. Weapons SHA256:
-`C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F`.
+`32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F`.
 Flak ball speeds are 3,055 / 6,467.2 UU/s (94% B19); normal rocket speeds are
 2,960 / 4,810 UU/s (92.5% B19). Movement package defaults remain initial
 56,000 / normal 5,000 / transition 200 / braking 2,080; server overrides vary.
@@ -27,7 +27,7 @@ Visit http://localhost:8000/. No frontend build or npm installation is required
 for these numerical checks. Browser checks use separately installed Playwright:
 `node verify-current-browser.cjs http://localhost:8000/`.
 
-The archive covers 56 weapons releases from v1.57 through v2.13. Version labels
+The archive covers 57 weapons releases from v1.57 through v2.30. Version labels
 retain game spelling (v1.6, v1.7, v1.8 and v2.0). Historical same-version
 revisions are preserved under versions/VERSION/revisions. This update preserves
 all 47 pre-v2.05 snapshots unchanged and archives the previous v2.05 speed revision.
@@ -51,6 +51,8 @@ chatgpt.site deployment and old test counts there are historical provenance.
 
 Final v2.05 rocket-ring default opacity is 0.925 (92.5%); existing saved custom opacity values remain local preferences.
 
-v2.08 reduces Sniper headshots to 125 while retaining 70 body damage. v2.07 inherits the native 200 UU/s threshold; v2.06 sets Stinger hue237.5 and Shock hue190/brightness1×. Current HUD v1.25 includes the polished Elite10K settings shortcut and warm-up/ready-screen scoreboard panels. See release-v208-evidence.json for verification limits.
+v2.08 reduces Sniper headshots to 125 while retaining 70 body damage. v2.07 inherits the native 200 UU/s threshold; v2.06 sets Stinger hue237.5 and Shock hue190/brightness1×. Current HUD v2.30 includes the polished Elite10K settings shortcut and warm-up/ready-screen scoreboard panels. See release-v208-evidence.json for verification limits.
 
-Current v2.13 includes the Bullseye/Precise lethal settlement fix, 1,750-UU maximum-strength direct/splash eligibility, unchanged combo bonuses, Stinger recovery 0.45 s and ammo 50/120/200, zero Flak-primary/Bio momentum, and ground-dodge delay 0.125 s. See release-v213-evidence.json. All 51 prior snapshots remain unchanged.
+Archived v2.13 includes the Bullseye/Precise lethal settlement fix, 1,750-UU maximum-strength direct/splash eligibility, unchanged combo bonuses, Stinger recovery 0.45 s and ammo 50/120/200, zero Flak-primary/Bio momentum, and ground-dodge delay 0.125 s. See release-v213-evidence.json. All 51 prior snapshots remain unchanged.
+
+Current installed weapons v2.30 is recorded in release-v230-evidence.json. Spectacular requires score 32+ and separation of at least two reference dodges. The release uses the tabbed Custom weapon effects and independent Weapon switch colors UI; Shock beam/core are defaults and training prediction remains. Prior snapshots stay unchanged. Numerical fields outside this targeted update inherit the earlier guide model.

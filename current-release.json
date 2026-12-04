@@ -1,21 +1,21 @@
 {
-  "verifiedDate": "2026-11-28",
+  "verifiedDate": "2026-12-04",
   "components": {
     "weapons": {
-      "version": "2.13",
-      "sha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
-      "revision": "Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved",
-      "source": "elite-v2.13/death-awards/report.json",
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revision": "Full HUD rocket icon; Spectacular requires two dodge distances; shared award/prediction/training rule",
+      "source": "elite-v2.30/release-name-correction/deployment-report.json",
       "filename": "Elite10K-WindowsNoEditor.pak",
       "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
     },
     "hud": {
-      "version": "1.25",
-      "sha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
-      "revision": "Curved exit-detail boundary follows adjacent skull silhouette; shared victim color retained",
-      "source": "elite10k-hud-v0.1/headshot-exit125-curved/report.json",
+      "version": "2.30",
+      "sha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
+      "revision": "Headshot text restored",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+      "source": "elite10k-hud-v0.1/latest-release.json",
       "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },

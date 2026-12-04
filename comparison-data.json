@@ -1,5 +1,5 @@
 {
-  "version": "2.13",
+  "version": "2.30",
   "weapons": [
     {
       "id": "shock",
@@ -84,6 +84,12 @@
           "b19": "2,800 UU/s",
           "elite": "2,590 UU/s (92.5% B19)",
           "note": "Separate from core firing interval."
+        },
+        {
+          "label": "Spectacular minimum separation",
+          "b19": "Native award rules",
+          "elite": "2 reference dodge lengths (about 1,393 UU), plus score 32+",
+          "note": "Shooter-to-core separation at detonation; not blast-to-target distance. Award, hit prediction and predicted-core training use the same generated eligibility rule."
         }
       ],
       "notes": [
@@ -92,7 +98,10 @@
         "Own-core movement adds Nice +10, Amazing +15 or Spectacular +20, with a 210 cap. A foreign core receives no movement bonus.",
         "Core interval 0.49451 s; switching multiplier 0.15.",
         "Own-core notices use confirmed enemy health/armor loss. Credited kills show red, confirmed damage yellow, and live no-damage notices are suppressed.",
-        "Foreign-core notice: Anticombo!."
+        "Foreign-core notice: Anticombo!.",
+        "Spectacular requires score 32 or more AND at least two reference dodge lengths of shooter-to-core separation. Below that range, a sufficient score remains Amazing.",
+        "Predicted combo tier remains available for training. Custom Shock beam/core colors and their sharing switches were removed; those effects use their defaults. Combo-tier colors remain configurable.",
+        "The final-ammo Shock fix restores a missing beam after hitting a core and switching away, using the exact owned rifle. Existing crash-safe recovery is retained."
       ],
       "lab": "shock"
     },
@@ -306,7 +315,7 @@
           "label": "Bullseye award",
           "b19": "No custom award",
           "elite": "Bullseye",
-          "note": "At least 1,750 UU and full 95-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label.",
+          "note": "At least 1,400 UU and full 95-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label.",
           "stock": "Not separately verified",
           "utplus": "Not separately verified"
         }
@@ -318,7 +327,7 @@
         "Ordinary and central primary projectile assets are byte-for-byte identical to final v1.98. Stored damage is 10.4/20.8 (normally 10/20 applied before armor at full damage); the earlier 1–2-dodge decay revision is removed.",
         "Native flight-time decay starts at 0.0673077 s and reaches 4/8 floors near 0.1346154 s. At constant 13,000 UU/s this corresponds to 875–1,750 UU (1.25–2.5 tuning dodges of 700 UU); this is not accumulated path distance.",
         "Flak ball speed is 3,055/6,467.2 UU/s (94% of B19). The B19 trailing particle and component scale restoration remain, with the modified front glow preserved.",
-        "v2.13 saves committed lethal damage before the victim becomes invalid, so qualifying Bullseye kills survive delayed settlement."
+        "The death-settlement fix saves committed lethal damage before the victim becomes invalid, so qualifying Bullseye kills survive delayed settlement."
       ],
       "lab": "flak",
       "comparisonColumns": [
@@ -520,7 +529,7 @@
           "label": "Precise award",
           "b19": "No custom award",
           "elite": "Precise",
-          "note": "At least 1,750 UU and full 100-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Primary or one-rocket alt load qualifies; every member of two/three-rocket loads is excluded. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label. Existing Air Rocket priority is preserved.",
+          "note": "At least 1,400 UU and full 100-damage strength. Maximum-strength direct or splash; reduced splash excluded. Low-health kills retain eligibility. Confirmed damage is required. Primary or one-rocket alt load qualifies; every member of two/three-rocket loads is excluded. Nonkills: silent yellow notice. Kills: red animated notice, voice and kill-feed label. Existing Air Rocket priority is preserved.",
           "stock": "Not separately verified",
           "utplus": "Not separately verified"
         }
@@ -535,7 +544,7 @@
         "The configured launcher uses native B19 loading and firing with 1.05-second secondary refire, 0.41-second equip time, and a pending-switch retry after a completed volley. No custom firing deadline is added.",
         "Early-selected grenade volleys use 1.05 / 0.895 / 0.74 s recovery for 1 / 2 / 3 grenades. Late or uncertain selection falls back to 1.05 s; switching back to regular rockets restores regular timing. Real client/server checks passed at measured 312/624 ms with fixed delay; loss/jitter, queued switches and changing fire-rate cases remain unverified.",
         "Normal rockets use 2,960/4,810 UU/s, 92.5% of B19, with 600 UU/s² acceleration. Seeking rockets and rocket grenades are unchanged.",
-        "v2.13 applies the same death-settlement fix to Precise. Native parent death vetoes and all range/load/full-strength gates remain."
+        "The death-settlement fix applies the same death-settlement fix to Precise. Native parent death vetoes and all range/load/full-strength gates remain."
       ],
       "lab": "rocket",
       "comparisonColumns": [
@@ -917,9 +926,9 @@
           "b19": "1.36 s",
           "elite": "1.36 s",
           "note": "",
-          "stock": "1.30 s",
-          "utplus": "1.30 s",
-          "ncp": "1.30 s"
+          "stock": "2.30 s",
+          "utplus": "2.30 s",
+          "ncp": "2.30 s"
         },
         {
           "label": "Trace half-size",
@@ -1139,8 +1148,8 @@
           "elite": "1.36 s",
           "note": "",
           "stock": "0.90 s",
-          "utplus": "1.30 s",
-          "ncp": "1.30 s"
+          "utplus": "2.30 s",
+          "ncp": "2.30 s"
         },
         {
           "label": "Normal shot trace half-size",
@@ -1934,8 +1943,8 @@
         {
           "label": "Optional full-screen HUD",
           "b19": "B19 / stock HUD",
-          "elite": "Elite10K HUD v1.25 · independent companion",
-          "note": "Headshot feed icon uses sniper tint for the main skull and one shared victim-name color for bullet/fragments; v1.25 curves the exit-detail boundary. Existing settings/timing panels remain."
+          "elite": "Elite10K HUD v2.30 · independent companion",
+          "note": "Headshot text restored. Separate from the weapons package."
         },
         {
           "label": "Damage examples",
@@ -1957,24 +1966,24 @@
         }
       ],
       "notes": [
-        "Preserved weapons package SHA256: C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F.",
+        "Installed weapons package SHA256: 32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F.",
         "Original Elite B19 remains the authoritative comparison reference. Optional HUD and native client DLL are separate releases.",
         "Server weapon replacements are separate from package defaults and are not part of the release balance shown here.",
-        "Current Pure server pickup layout: UT+ Flak, 10K Rocket Launcher (replaces the former stock Flak slot), B19 Sniper, 10K Sniper, B19 Flak, 10K Flak and 10K Shock. Server replacements remain separate from package balance.",
         "Optional HUD v1.25 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
-        "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog."
+        "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog.",
+        "2.30 includes the tabbed Custom weapon effects menu, independent Weapon switch colors tabs, three-way explicit preferences, prominent dirty asterisks, live previews without redundant captions, default Shock beam/core effects and retained training prediction."
       ],
       "lab": null
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
-  "verifiedDate": "2026-11-28",
+  "packageSha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+  "verifiedDate": "2026-12-04",
   "assumptions": "Default settings; times are game seconds. Damage examples exclude armor and amplification. Stock UT means the base Unreal Tournament behavior used by B19 for that setting. Actual hits also depend on collision and line of sight.",
-  "hudVersion": "1.25",
-  "hudPackageSha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
+  "hudVersion": "2.30",
+  "hudPackageSha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
   "shockVariantData": "shock-variants.js",
-  "revision": "Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved",
+  "revision": "Full HUD rocket icon; Spectacular requires two dodge distances; shared award/prediction/training rule",
   "model": {
     "combo": {
       "max": 210,
@@ -2253,7 +2262,7 @@
       "percentB19": 92.5
     },
     "qualifyingAwards": {
-      "minimumDistance": 1750,
+      "minimumDistance": 1400,
       "flakPacket": 95,
       "rocketPacket": 100,
       "maximumStrengthSplash": true,
@@ -2261,13 +2270,23 @@
       "multiRocketLoads": false,
       "delayedSeconds": 0.025,
       "deathSnapshot": true
+    },
+    "comboEligibility": {
+      "dodgeUU": 696.3788452148438,
+      "spectacularMinDodges": 2,
+      "spectacularMinUU": 1392.7576904296875,
+      "scores": {
+        "nice": 8,
+        "amazing": 20,
+        "spectacular": 32
+      }
     }
   },
   "releaseSource": {
-    "receipt": "elite-v2.13/death-awards/report.json",
-    "artifact": "G:\\CodexBuilds\\elite-v2.13\\death-awards\\Elite10K-WindowsNoEditor.pak.pending",
-    "baseSha256": "FD6E7BFDBB40953D222C7CC205EB205013862EBAC25D318F5541E30617A40C6C",
-    "verification": "Preserved artifact SHA256 checked for this guide update. Runtime and deployment claims refer to existing release receipts; no new gameplay or audio/render test.",
+    "receipt": "elite-v2.30/release-name-correction/deployment-report.json",
+    "artifact": "Elite10K-WindowsNoEditor.v2.30.pak",
+    "baseSha256": "69790A921EFEF420164BF5E61B16E5C3C7E8EA20A65D56CC01FC0B78F7F22AA6",
+    "verification": "Preserved release artifact SHA256 verified. Only version-label payloads differ from the prior verified build; gameplay and UI payloads are unchanged. Guide numerical fields outside this targeted update inherit the preceding model. No fresh gameplay tests performed by this guide edit.",
     "recordedRuntimeVerified": true,
     "recordedRedirectDownloadVerified": true
   },
@@ -2286,11 +2305,18 @@
         "b19": "Speed weighting: 5 in air / 3 on ground",
         "elite": "3 on ground and in air",
         "note": "Controls the sideways-speed contribution to combo scoring."
+      },
+      {
+        "label": "Spectacular minimum separation",
+        "b19": "Native award rules",
+        "elite": "2 reference dodge lengths (about 1,393 UU), plus score 32+",
+        "note": "Shooter-to-core separation at detonation; not blast-to-target distance. Award, hit prediction and predicted-core training use the same generated eligibility rule."
       }
     ],
     "notes": [
       "Combo movement rewards sideways movement relative to the core’s flight. Running straight along its path contributes less than changing the angle. The score uses the same speed weighting on the ground and in the air.",
-      "Distance is shown in UU (Unreal Units) and approximate dodge lengths. One reference dodge length is about 696 UU. These describe distance, rather than how many dodge inputs to press."
+      "Distance is shown in UU (Unreal Units) and approximate dodge lengths. One reference dodge length is about 696 UU. These describe distance, rather than how many dodge inputs to press.",
+      "Spectacular requires score 32 or more AND at least two reference dodge lengths of shooter-to-core separation. Below that range, a sufficient score remains Amazing."
     ]
   },
   "localOptions": [
@@ -2310,20 +2336,6 @@
     },
     {
       "command": "10kSettings",
-      "name": "Weapon switch indicators",
-      "range": "0 (Off) or 1 (On)",
-      "default": "1 (On)",
-      "note": "Use the working On/Off pill, then Apply. Saved via Mod.ini; Close/Escape discard pending changes."
-    },
-    {
-      "command": "10kSettings",
-      "name": "Per-weapon switch color",
-      "range": "Hue 0–360°, saturation 0–100%, brightness 0–4×",
-      "default": "Flak hue 60°, Link 105°, Stinger 237.5°, Shock 190°; Shock 1× brightness, Stinger 0.5×, others 1×",
-      "note": "Choose a weapon to edit. Each component has its own Default; brightness 0 hides that weapon’s glow."
-    },
-    {
-      "command": "10kSettings",
       "name": "Stinger burst indicator scale",
       "range": "0–2×",
       "default": "1×",
@@ -2332,9 +2344,9 @@
     {
       "command": "10kSettings",
       "name": "HUD speed indicator",
-      "range": "Off / On",
+      "range": "On / Off / Default (Off)",
       "default": "Off",
-      "note": "Controls the optional HUD v1.25 speed indicator. The weapons settings menu has no hard dependency on the HUD package."
+      "note": "Optional HUD speed display; the menu title and preview spacing avoid clipped text. The weapons settings menu has no hard dependency on the HUD package."
     },
     {
       "command": "10kSettings",
@@ -2342,10 +2354,38 @@
       "range": "50–200%",
       "default": "80%",
       "note": "Separate scale slider/input with its own Default button. Takes effect in the optional HUD speed display."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Master sharing switch: share and view custom weapon effects",
+      "range": "On / Off / Default (On)",
+      "default": "On",
+      "note": "Located below Custom weapon effects. Shooter colors are used only when both players enable the master and applicable weapon sharing switches; otherwise the viewer uses their own colors."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Custom weapon effects",
+      "range": "Independent weapon tabs",
+      "default": "Per-setting defaults",
+      "note": "Use colored HUD weapon-bar icons in HUD order. Flak, Link, Rocket, Stinger, Shock combo, Sniper and Goo have their applicable controls and previews. Shock beam/core use default effects; predicted combo tier is retained for training."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Weapon switch colors",
+      "range": "Independent weapon tabs; hue 0–360°, saturation 0–100%, brightness 0–4×",
+      "default": "Per-weapon defaults",
+      "note": "Independent selection from Custom weapon effects. Icons keep their HUD proportions; the full rocket silhouette is restored. Brightness 0 hides the glow."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Three-way choices and pending changes",
+      "range": "On / Off / Default (resolved value)",
+      "default": "Default follows the package default",
+      "note": "Explicit On or Off stays explicit even when it matches today’s default. Large white asterisks mark tabs with pending changes. Apply saves; Close becomes Discard while edits are pending. Discard or Escape leaves saved settings unchanged."
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.13: Save committed lethal awards in parent-respecting PreventDeath callback; delayed notifications survive destroyed pawns; combo forwarding preserved. Optional HUD v1.25 and movement settings v0.1 are separate packages. Server overrides and saved preferences can differ.",
+  "releaseNotice": "v2.30: Spectacular requires score 32+ and two reference dodge lengths. Full HUD rocket icon restored. Includes the 2.29 settings UI and crash-safe final-ammo beam recovery. Recent releases are 2.28, 2.29 and 2.30; earlier 1.x labels were mistakes.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2353,11 +2393,11 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "1.25",
-      "sha256": "644B6739C5B626F24EA12CED58B12EFE4B6C005831EEC66BE0F6D3B253698D67",
-      "revision": "Curved exit-detail boundary follows adjacent skull silhouette; shared victim color retained",
-      "source": "elite10k-hud-v0.1/headshot-exit125-curved/report.json",
+      "version": "2.30",
+      "sha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
+      "revision": "Headshot text restored",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+      "source": "elite10k-hud-v0.1/latest-release.json",
       "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },

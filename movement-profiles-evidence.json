@@ -74,12 +74,12 @@
     "method": "Native subclass constructor and velocity methods inspected; no scalar ground acceleration/friction/braking/speed overrides. Packed TeamArena pawn has no corresponding ground scalar overrides. If UTPlus mutator is stacked, its movement helper can change these values."
   },
   "elite": {
-    "pakSha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+    "pakSha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
     "movementAsset": "Elite10K/Movement194/OwnerInitialization/UT+MovementInventory",
-    "source": "elite-v2.13/death-awards/report.json",
-    "selectedRelease": "2.13",
-    "comparisonRelease": "2.08",
-    "method": "Preserved releases checked; ground-dodge reset now 0.125 s. Ground acceleration/braking curves unchanged. No new gameplay test.",
+    "source": "elite-v2.30/rules-icons/deployment-report.json",
+    "selectedRelease": "2.30",
+    "comparisonRelease": "2.13",
+    "method": "Ground model inherited from previously verified guide data; this targeted guide update does not add a fresh movement audit.",
     "movementRevisionSource": "elite-v2.04/braking2080-after-test/report.json",
     "parameterChangeSummary": {
       "fromVersion": "1.98",
@@ -927,6 +927,69 @@
     },
     "2.13": {
       "pakSha256": "C8D5588588024D7AF9D38E18783D80876BA6016B302997DD6FD76C170CCA570F",
+      "profiles": [
+        {
+          "id": "stock",
+          "name": "Stock / NCP / B19",
+          "maxSpeed": 940,
+          "acceleration": 3200,
+          "fastAcceleration": 12000,
+          "fastThreshold": 200,
+          "friction": 10.5,
+          "braking": 520,
+          "brakeFriction": 5,
+          "brakeFactor": 2,
+          "stopThreshold": 10,
+          "groundReset": 0.35,
+          "wallReset": 0.2,
+          "dodgeJumpReset": 0.35,
+          "airControl": 0.55,
+          "dodgeAirControl": 0.41
+        },
+        {
+          "id": "utplus",
+          "name": "UT+",
+          "maxSpeed": 940,
+          "acceleration": 5000,
+          "fastAcceleration": 12000,
+          "fastThreshold": 200,
+          "friction": 14,
+          "braking": 520,
+          "brakeFriction": 5,
+          "brakeFactor": 2,
+          "stopThreshold": 10,
+          "groundReset": 0.35,
+          "wallReset": 0.2,
+          "dodgeJumpReset": 0.35,
+          "airControl": 0.7,
+          "dodgeAirControl": 0.7,
+          "assignedBraking": 2000
+        },
+        {
+          "id": "elite",
+          "name": "Elite10K",
+          "maxSpeed": 940,
+          "acceleration": 5000,
+          "fastAcceleration": 56000,
+          "fastThreshold": 200,
+          "friction": 14,
+          "braking": 2080,
+          "brakeFriction": 5,
+          "brakeFactor": 2,
+          "stopThreshold": 10,
+          "groundReset": 0.125,
+          "wallReset": 0.01,
+          "dodgeJumpReset": 0.01,
+          "airControl": 0.7,
+          "dodgeAirControl": 0.7,
+          "assignedBraking": 2080,
+          "persistentBrakingOverride": true,
+          "brakingAssignmentScope": "existing 10K owner initialization"
+        }
+      ]
+    },
+    "2.30": {
+      "pakSha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
       "profiles": [
         {
           "id": "stock",

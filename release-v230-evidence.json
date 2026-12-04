@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "receipt": {
+    "version": "2.30",
+    "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+    "matching_client_server": true,
+    "public_downloads": 15,
+    "public_download_bytes": 541224527,
+    "verified_at_utc": "2026-12-04T07:31:05.017780+00:00"
+  },
+  "rules": {
+    "dodge_uu": 696.3788452148438,
+    "spectacular_min_dodges": 2.0,
+    "spectacular_min_uu": 1392.7576904296875
+  },
+  "validation": {
+    "packaged_boundary_cases": 63,
+    "native_authoritative_boundary_cases": 3,
+    "native_training_cases": 3,
+    "unchanged_other_functions": 54,
+    "last_ammo_helpers_preserved": true
+  },
+  "centralSource": "elite-v2.26/shock-awards/award_rules.py",
+  "priorGuideSnapshotsPreserved": 56,
+  "scope": "Targeted installed-release update: shared Spectacular rule, UI, previews, sharing, final-ammo recovery and projectile award range. Other numerical fields inherit prior guide data; no fresh gameplay tests performed by this guide edit.",
+  "labelCorrection": {
+    "1.28": "2.28",
+    "1.29": "2.29",
+    "1.30": "2.30"
+  },
+  "correctedArtifact": "Elite10K-WindowsNoEditor.v2.30.pak",
+  "correctedSha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+  "guideBrowserValidation": {
+    "passed": true,
+    "widths": [
+      1440,
+      390
+    ],
+    "boundaryBelow": "Amazing",
+    "boundaryEqual": "Spectacular",
+    "shareableURLReload": true,
+    "historical213Unchanged": true,
+    "errors": []
+  }
+}
