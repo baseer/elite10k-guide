@@ -1,5 +1,5 @@
 {
-  "version": "2.30",
+  "version": "2.63",
   "weapons": [
     {
       "id": "shock",
@@ -1937,14 +1937,14 @@
         {
           "label": "Weapons compared",
           "b19": "Original Elite Weapons B19",
-          "elite": "Elite10K v2.13 · initial 56,000 / transition 200",
-          "note": "Current v2.13: initial 56,000, normal 5,000, braking 2,080; Flak ball 94%, normal rockets 92.5% of B19. Weapons, optional HUD v1.25 and movement settings v0.1 are separately versioned."
+          "elite": "Elite10K v2.63",
+          "note": "Artifact hash verified. Numerical comparisons inherit v2.30; not revalidated for this release."
         },
         {
           "label": "Optional full-screen HUD",
           "b19": "B19 / stock HUD",
-          "elite": "Elite10K HUD v2.30 · independent companion",
-          "note": "Headshot text restored. Separate from the weapons package."
+          "elite": "Elite10K HUD v1.33 · independent companion",
+          "note": "Muted creator title and chat clearance. Cross-map persistence is not installed."
         },
         {
           "label": "Damage examples",
@@ -1966,24 +1966,25 @@
         }
       ],
       "notes": [
-        "Installed weapons package SHA256: 32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F.",
+        "Preserved weapons artifact SHA256: BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133.",
         "Original Elite B19 remains the authoritative comparison reference. Optional HUD and native client DLL are separate releases.",
         "Server weapon replacements are separate from package defaults and are not part of the release balance shown here.",
         "Optional HUD v1.25 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
         "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog.",
-        "2.30 includes the tabbed Custom weapon effects menu, independent Weapon switch colors tabs, three-way explicit preferences, prominent dirty asterisks, live previews without redundant captions, default Shock beam/core effects and retained training prediction."
+        "2.30 includes the tabbed Custom weapon effects menu, independent Weapon switch colors tabs, three-way explicit preferences, prominent dirty asterisks, live previews without redundant captions, default Shock beam/core effects and retained training prediction.",
+        "v2.63: Restore inherited movement-tier combo explosion path; preserve local corpse tints. Calculator values and unmodified comparison rows inherit the v2.30 guide snapshot; they are not verified release-specific values. Companion HUD labels also inherit that snapshot unless separately recorded."
       ],
       "lab": null
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
-  "verifiedDate": "2026-12-04",
-  "assumptions": "Default settings; times are game seconds. Damage examples exclude armor and amplification. Stock UT means the base Unreal Tournament behavior used by B19 for that setting. Actual hits also depend on collision and line of sight.",
-  "hudVersion": "2.30",
-  "hudPackageSha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
+  "packageSha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+  "verifiedDate": "2026-12-05",
+  "assumptions": "Numerical model inherited from guide v2.30; not revalidated for v2.63. Default settings; times are game seconds. Damage examples exclude armor and amplification. Stock UT means the base Unreal Tournament behavior used by B19 for that setting. Actual hits also depend on collision and line of sight.",
+  "hudVersion": "1.33",
+  "hudPackageSha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
   "shockVariantData": "shock-variants.js",
-  "revision": "Full HUD rocket icon; Spectacular requires two dodge distances; shared award/prediction/training rule",
+  "revision": "Restore inherited movement-tier combo explosion path; preserve local corpse tints",
   "model": {
     "combo": {
       "max": 210,
@@ -2283,12 +2284,10 @@
     }
   },
   "releaseSource": {
-    "receipt": "elite-v2.30/release-name-correction/deployment-report.json",
-    "artifact": "Elite10K-WindowsNoEditor.v2.30.pak",
-    "baseSha256": "69790A921EFEF420164BF5E61B16E5C3C7E8EA20A65D56CC01FC0B78F7F22AA6",
-    "verification": "Preserved release artifact SHA256 verified. Only version-label payloads differ from the prior verified build; gameplay and UI payloads are unchanged. Guide numerical fields outside this targeted update inherit the preceding model. No fresh gameplay tests performed by this guide edit.",
-    "recordedRuntimeVerified": true,
-    "recordedRedirectDownloadVerified": true
+    "receipt": "elite-v2.63/combo-parent/final-install-verification.json",
+    "artifact": "elite-v2.63/combo-parent/Elite10K-WindowsNoEditor.pak.pending",
+    "verification": "Artifact SHA256 freshly verified against preserved release record. Numerical model inherited, not newly extracted or gameplay-tested.",
+    "recordedRuntimeVerified": true
   },
   "comboMovement": {
     "id": "combo-movement",
@@ -2385,7 +2384,7 @@
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.30: Spectacular requires score 32+ and two reference dodge lengths. Full HUD rocket icon restored. Includes the 2.29 settings UI and crash-safe final-ammo beam recovery. Recent releases are 2.28, 2.29 and 2.30; earlier 1.x labels were mistakes.",
+  "releaseNotice": "v2.63: Restore inherited movement-tier combo explosion path; preserve local corpse tints. Calculator values and unmodified comparison rows inherit the v2.30 guide snapshot; they are not verified release-specific values. Companion HUD labels also inherit that snapshot unless separately recorded.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2393,12 +2392,12 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "2.30",
-      "sha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
-      "revision": "Headshot text restored",
+      "version": "1.33",
+      "sha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
+      "revision": "Muted creator title, matching settings width and live chat clearance",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "source": "elite10k-hud-v0.1/latest-release.json",
-      "recordedRuntimeVerified": false,
+      "source": "elite10k-hud-v0.1/chat-clearance/final-install-verification.json",
+      "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
@@ -2411,5 +2410,10 @@
       "recordedRedirectDownloadVerified": true
     }
   },
-  "settingsStorageNote": "Preferences persist locally across restarts. Current switch and HUD speed preferences use the Elite10K settings config; settings notes describe the applicable storage."
+  "settingsStorageNote": "Preferences persist locally across restarts. Current switch and HUD speed preferences use the Elite10K settings config; settings notes describe the applicable storage.",
+  "modelProvenance": {
+    "version": "2.30",
+    "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+    "revalidatedForSelectedRelease": false
+  }
 }

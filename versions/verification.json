@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "cases": 627456,
-  "versions": 57,
+  "cases": 1166848,
+  "versions": 106,
   "releaseHashesVerified": true,
   "normalV160RevisionVerified": true,
   "diagnosticLightningV176Excluded": true,

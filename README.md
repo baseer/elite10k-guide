@@ -1,3 +1,7 @@
+Archive coverage: 106 selectable versions, including every v2.0–v2.63 release. Newly restored entries use freshly hash-checked artifacts and preserved receipts; modelProvenance identifies inherited calculator data, explicitly disclosed on every section. All 57 previously published snapshots are preserved.
+
+v2.63 is selectable and the default guide version. Its numerical model explicitly inherits v2.30 without new gameplay validation; all 57 prior snapshots remain unchanged.
+
 Latest installed status (2026-12-05): weapons v2.63, optional HUD v1.33, movement v0.1. See current-release.json and the v263/HUD-v133 evidence. Calculators retain the historical v2.30 snapshot; earlier descriptions below concern that model. Cross-map creator persistence is investigation-only, not installed.
 
 # Elite10K field guide
