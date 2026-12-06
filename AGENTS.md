@@ -1,3 +1,5 @@
+Latest installed status (2026-12-05): weapons v2.63, optional HUD v1.33, movement v0.1. See current-release.json and the v263/HUD-v133 evidence. Calculators retain the historical v2.30 snapshot; earlier descriptions below concern that model. Cross-map creator persistence is investigation-only, not installed.
+
 # Elite10K guide agent instructions
 
 Read README.md, docs/ONBOARDING.md and current-release.json before editing.

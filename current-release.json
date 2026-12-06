@@ -1,22 +1,22 @@
 {
-  "verifiedDate": "2026-12-04",
+  "verifiedDate": "2026-12-05",
   "components": {
     "weapons": {
-      "version": "2.30",
-      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
-      "revision": "Full HUD rocket icon; Spectacular requires two dodge distances; shared award/prediction/training rule",
-      "source": "elite-v2.30/release-name-correction/deployment-report.json",
+      "version": "2.63",
+      "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+      "revision": "Inherited movement-tier combo processing restored; local Shock corpse tints retained",
+      "source": "elite-v2.63/combo-parent/final-install-verification.json",
       "filename": "Elite10K-WindowsNoEditor.pak",
       "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
     },
     "hud": {
-      "version": "2.30",
-      "sha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
-      "revision": "Headshot text restored",
+      "version": "1.33",
+      "sha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
+      "revision": "Muted creator title, matching settings width and live chat clearance",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "source": "elite10k-hud-v0.1/latest-release.json",
-      "recordedRuntimeVerified": false,
+      "source": "elite10k-hud-v0.1/chat-clearance/final-install-verification.json",
+      "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
@@ -31,5 +31,32 @@
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Preserved package hashes verified; runtime and deployment fields describe existing component receipts. No fresh editor recook or new runtime tests."
+  "scope": "Component identities follow recorded installation receipts and freshly checked artifact hashes. Calculators retain historical v2.30 data. No new gameplay testing.",
+  "calculatorSnapshot": {
+    "version": "2.30",
+    "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+    "hudVersion": "2.30",
+    "companionComponents": {
+      "hud": {
+        "version": "2.30",
+        "sha256": "93D14C7F432207309EA68F2600CBD8A69CB73671EF9DACF757519672024AC141",
+        "revision": "Headshot text restored",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "source": "elite10k-hud-v0.1/latest-release.json",
+        "recordedRuntimeVerified": false,
+        "recordedRedirectDownloadVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "75201EADE383CDB8C7D8FD02A52702C1376A95231AAF1E0A9B3A2E70D867A08B",
+        "revision": "Separate input-aligned ranges and spaced cyan/gray/lavender profile references",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "recordedRuntimeVerified": true,
+        "recordedRedirectDownloadVerified": true
+      }
+    },
+    "scope": "Historical v2.30 model; not revalidated against v2.63."
+  },
+  "releaseReady": false
 }

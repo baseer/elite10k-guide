@@ -1,0 +1,175 @@
+{
+  "user_client_launched_by_agent": false,
+  "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+  "explicit_install_requested": true,
+  "server_restarts": 1,
+  "server_pid": 41868,
+  "retired_server_package": "C:\\Users\\basee\\OneDrive\\Documents\\UnrealTournament\\Saved\\Paks\\DownloadedPaks\\elite-v2.63\\combo-parent\\Elite10K-WindowsNoEditor.pak.retired-server-before-v263-20261205-211243.disabled",
+  "version": "2.63",
+  "new_native_download_join_verified": false,
+  "independent_packages_verified": 14,
+  "server_backup": "C:\\Users\\basee\\OneDrive\\Documents\\UnrealTournament\\Saved\\Paks\\DownloadedPaks\\elite-v2.63\\combo-parent\\Elite10K-WindowsNoEditor.pak.server-before-20261205-211243.disabled",
+  "scope": "server_only",
+  "server_installed": true,
+  "user_client_closed_by_agent": false,
+  "verified_at": "2026-12-05T21:13:23.3108108-05:00",
+  "old_server_pid": 24004,
+  "client_installed": false,
+  "client_files_after": {
+    "Elite10K-DummyTargets-WindowsNoEditor.pak": "8C2BE9EAB5B0237760C4A87BA52270DA595B9D1BE9576C8D0740DE43A35433A6",
+    "Elite10K-HUD-WindowsNoEditor.pak": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
+    "Elite10K-LoadedTest-WindowsNoEditor.pak": "86DFE2434C9F8E5562DE150CC74972082498092F103E8DEE619C1650D1F4436C",
+    "Elite10K-LocalInstantTest-WindowsNoEditor.pak": "E11670F93D6061ABF21FBCEF4CA4E8558120E7AC1A4C1044DE8CAFAAD1802939",
+    "Elite10K-WindowsNoEditor.pak": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133"
+  },
+  "filename": "Elite10K-WindowsNoEditor.pak",
+  "client_files_unchanged": false,
+  "client_changed_by_agent": false,
+  "user_preferences_changed": false,
+  "public_download_count": 15,
+  "public_download_bytes": 537386048,
+  "pickups": 9,
+  "weapon_classes": 9,
+  "bot_fill": 6,
+  "force_no_bots": true,
+  "live_hit_tint_class_verified": true,
+  "game_mode": "/Script/UnrealTournament.UTDMGameMode",
+  "map": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery",
+  "game_speed": 1.100000023841858,
+  "hud_sha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
+  "native_dll_modified": false,
+  "passed": false,
+  "release_ready": false,
+  "live_combo_parent_verified": {
+    "class": "/Game/ERWpn263/ShockRifle/ShockBallLORD.ShockBallLORD_C",
+    "class_parent": "/Game/R2638214f2ef/ComboTiers/BP_ComboThreeTiers.BP_ComboThreeTiers_C",
+    "explode": "/Game/ERWpn263/ShockRifle/ShockBallLORD.ShockBallLORD_C.Explode",
+    "explode_parent": "/Game/R2638214f2ef/ComboTiers/BP_ComboThreeTiers.BP_ComboThreeTiers_C.Explode",
+    "capture_present": true,
+    "parent_emit_present": true,
+    "pid": 41868,
+    "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+    "passed": true
+  },
+  "bot_population_restoration": {
+    "before": {
+      "bots": 0,
+      "fill": 6,
+      "players": 0
+    },
+    "added": 6,
+    "bots": 6,
+    "fill": 6,
+    "players": 0,
+    "force_no_bots": true,
+    "pid": 41868
+  },
+  "observed_bots": 0,
+  "client_auto_download_verified": true,
+  "client_auto_download_evidence": {
+    "native_download_log": [
+      "[2026.12.06-02.15.37:229][929]UT4UUDownload: Ended download for http://70.27.124.222:7796/Elite10K-WindowsNoEditor.pak",
+      "[2026.12.06-02.15.37:367][929]UT4UUDownload: File saved",
+      "[2026.12.06-02.15.37:460][929]LogLoad: LoadMap: 70.27.124.222:7796//Game/RestrictedAssets/Maps/DM-1on1-Roughinery?RankCheck=0?SpectatorOnly=0?Character=?Team=255?PartySize=0?PartyLeader=INVALID?Name=Player?VersionCheck=1?Rank=0?game=/Script/UnrealTournament.UTDMGameMode",
+      "[2026.12.06-02.15.48:688][936]LogNetPackageMap:Warning: GetObjectFromNetGUID: Async loading package. Path: /Game/ERWpn263/Sniper/Sniper-Elite, NetGUID: 169",
+      "[2026.12.06-02.15.48:688][936]LogNetPackageMap:Warning: GetObjectFromNetGUID: Async loading package. Path: /Game/ERWpn263/RocketLauncher/RocketLauncher-Elite, NetGUID: 175",
+      "[2026.12.06-02.16.04:176][937]LogNetPackageMap:Warning: AsyncPackageCallback: Package loaded. Path: /Game/ERWpn263/RocketLauncher/RocketLauncher-Elite, NetGUID: 175",
+      "[2026.12.06-02.16.04:176][937]LogNetPackageMap:Warning: AsyncPackageCallback: Package loaded. Path: /Game/ERWpn263/Sniper/Sniper-Elite, NetGUID: 169"
+    ],
+    "expected_sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+    "agent_changed_client": false,
+    "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133"
+  },
+  "post_install_runtime_snapshot": {
+    "world": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery",
+    "game_mode": "/Script/UnrealTournament.UTDMGameMode",
+    "fill": 11,
+    "force_no_bots": true,
+    "bots": 5,
+    "players": 1,
+    "game_speed": 1.100000023841858,
+    "pickups": [
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase2",
+        "weapon": "/Game/ERWpn263/Sniper/Sniper-Elite.Sniper-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase3",
+        "weapon": "/Game/ERWpn263/RocketLauncher/RocketLauncher-Elite.RocketLauncher-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase4",
+        "weapon": "/Game/ERWpn263/LinkGun/LinkGun-Elite.LinkGun-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase5",
+        "weapon": "/Game/ERWpn263/FlakCanon/FlakCannon-Elite.FlakCannon-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase6",
+        "weapon": "/Game/ERWpn263/ShockRifle/ShockRifle-Elite.ShockRifle-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase7",
+        "weapon": "/Game/ERWpn263/BioRifle/BioRifle-EW.BioRifle-EW_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase8",
+        "weapon": "/Game/ERWpn263/GrenadeLauncher/GrenadeLauncher-Elite.GrenadeLauncher-Elite_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase9",
+        "weapon": "/Game/R2632949179890a9e/BP_LightningHitscan70.BP_LightningHitscan70_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.WeaponBase",
+        "weapon": "/Game/ERWpn263/Minigun/StingerMinigun-Elite.StingerMinigun-Elite_C"
+      }
+    ],
+    "mutators": [
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.BP_SplashSettingsx_C",
+        "class": "/Game/SplashTest/BP_SplashSettingsx.BP_SplashSettingsx_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.BP_MoveSettingsxxx_C",
+        "class": "/Game/MoveTestUI/BP_MoveSettingsxxx.BP_MoveSettingsxxx_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.BP_Elite10KHUD_C",
+        "class": "/Game/Elite10KHUD/V01/BP_Elite10KHUD.BP_Elite10KHUD_C",
+        "creator": "bullet10k",
+        "creatorFieldPresent": true
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.EliteRefined-Weapons-MutV070_C",
+        "class": "/Game/ERMutatorV07/EliteRefined-Weapons-MutV070.EliteRefined-Weapons-MutV070_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.GameSpeedDynamic_C",
+        "class": "/Game/Gamespeeddynamic.GameSpeedDynamic_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.MutHitsounds_C",
+        "class": "/Game/Hitsounds/MutHitsounds.MutHitsounds_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.hostcommands_C",
+        "class": "/Game/hostcommands.hostcommands_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.Mutator_AddImpactHammer_C",
+        "class": "/Game/RestrictedAssets/Blueprints/Mutator_AddImpactHammer.Mutator_AddImpactHammer_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.Mutator_Dummies_C",
+        "class": "/Game/ProMode/mutator_dummies.Mutator_Dummies_C"
+      },
+      {
+        "actor": "/Game/RestrictedAssets/Maps/DM-1on1-Roughinery.DM-1on1-Roughinery.PersistentLevel.TunnelcastMutator",
+        "class": "/Script/Tunnelcast.TunnelcastMutator"
+      }
+    ],
+    "pid": 41868
+  }
+}
