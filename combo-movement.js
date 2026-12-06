@@ -16,7 +16,7 @@ window.ComboMovement = (() => {
  }
  function update(angle,speed,separation) {
   const $ = id => document.getElementById(id), n = value => Number(value.toFixed(2)).toLocaleString('en-US');
-  const a=angle*Math.PI/180, x=100+98*Math.sin(a),y=60+98*Math.cos(a),anglePoints=100*(1-Math.cos(a)),speedPoints=3*speed/1000,factor=Math.max(1,Math.min(2,separation));
+  const a=angle*Math.PI/180, x=100+98*Math.sin(a),y=60+98*Math.cos(a),anglePoints=100*(1-Math.cos(a)),speedPoints=3*speed/1000,factor=window.ComboRules.distanceFactor(separation);
   $('cm-sight').setAttribute('d',`M${x} ${y}L100 60`);
   $('cm-angle-player').setAttribute('transform',`translate(${x} ${y}) rotate(${-angle})`);
   $('cm-player-label').setAttribute('x',x+14);$('cm-player-label').setAttribute('y',y+5);

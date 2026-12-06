@@ -6,11 +6,14 @@
   splash(distance,profile,legacy=false){const [max,min,inner,outer]=profile;if(distance>outer)return 0;const raw=max+(min-max)*clamp((distance-inner)/(outer-inner),0,1);return legacy&&raw<40?0:raw;},
   activate(data){const m=data.model,c=m.combo;Object.assign(root.ShockVariants.models.elite10k,{name:'Elite10K v'+data.version,min:c.min,max:c.max,inner:c.inner,outer:c.outer,falloff:c.falloff,baseBoost:c.baseBoost,coreInterval:m.shockInterval,source:{sha256:data.packageSha256}});},
   comboCopy(html){const d=root.ELITE_GUIDE,m=d.model.combo,box=document.createElement('div');box.innerHTML=html;
+   const rules=d.model.comboEligibility,tiers=root.ComboRules.thresholds(rules),maxFactor=rules?.movementDistanceMaxDodges??2;
    const formula=`Raw damage: ${m.min} + ${m.max-m.min} × (1 − clamp((r − ${m.inner}) / ${m.outer-m.inner}, 0, 1))^${m.falloff}. Full damage inside ${m.inner} UU; zero outside ${m.outer} UU.`;
    for(const el of box.querySelectorAll('p,li,.formula,.source')){
     if(el.children.length&&el.matches('p,li')&&el.querySelector('ul,section'))continue;
     const t=el.textContent;
-    if(el.matches('.formula')&&t.includes('t = clamp'))el.textContent=formula;
+    if(el.matches('.formula')&&t.includes('distance factor =')){el.innerHTML='angle points = 100 × (1 − cos θ)<br>speed points = 3 × sideways speed / 1000<br>distance factor = clamp(distance / '+(rules?.dodgeUU??696.3788452148438)+' UU, 1, '+maxFactor+')<br><b>score = (angle points + speed points) × distance factor</b>';}
+    else if(t.includes('the complete angle-plus-speed score')){el.textContent='Distance: the complete angle-plus-speed score is multiplied by the separation in reference dodge lengths, clamped from 1× to '+maxFactor+'×. The factor is 1× through one reference dodge, 2× at two, and '+maxFactor+'× from '+maxFactor+' reference dodges onward. These are current 3D distances between shooter and core, not a count of dodge inputs.';}
+    else if(el.matches('.formula')&&t.includes('t = clamp'))el.textContent=formula;
     else if(el.matches('.formula')&&t.includes('base = raw'))el.textContent=(m.baseBoost?'Base = raw + 10 × clamp((210 − raw) / 170, 0, 1).':'Base = raw; no separate boost.')+' Own-core movement: Nice +10, Amazing +15, Spectacular +20. Final = min(210, trunc(base + movement + 0.0001)).';
     else if(t.includes('For Elite10K and B19, raw damage'))el.textContent=formula+' B19 retains 40–210, 77/390 UU and falloff 1.5.';
     else if(t.includes('Elite10K’s combo damage falls'))el.textContent=`Elite10K v${d.version} raw damage falls from ${m.max} to ${m.min} with exponent ${m.falloff}. `+(m.baseBoost?'A tapered boost adds up to 10 before movement.':'There is no separate base boost.')+' Movement bonuses are fixed at +10/+15/+20, with a 210 cap.';

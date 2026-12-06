@@ -23160,7 +23160,12 @@
     "modelProvenance": {
       "version": "2.30",
       "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
-      "revalidatedForSelectedRelease": false
+      "revalidatedForSelectedRelease": false,
+      "verifiedScopes": [
+        "comboMovementScore",
+        "comboTierEligibility"
+      ],
+      "evidence": "combo-v263-bytecode-evidence.json"
     },
     "status": "Preserved artifact",
     "model": {
@@ -23452,13 +23457,15 @@
       },
       "comboEligibility": {
         "dodgeUU": 696.3788452148438,
-        "spectacularMinDodges": 2,
-        "spectacularMinUU": 1392.7576904296875,
+        "spectacularMinDodges": 0,
+        "spectacularMinUU": 0,
         "scores": {
           "nice": 8,
           "amazing": 20,
-          "spectacular": 32
-        }
+          "spectacular": 40
+        },
+        "movementDistanceMinDodges": 1,
+        "movementDistanceMaxDodges": 2.5
       }
     }
   }

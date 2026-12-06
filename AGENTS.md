@@ -1,3 +1,5 @@
+v2.63 combo scoring corrected: thresholds 8/20/40, 1–2.5× distance factor, no separate minimum separation. Verified against preserved v2.63 bytecode; see combo-v263-bytecode-evidence.json. Other inherited numerical fields remain outside that check. Earlier notes below are historical.
+
 Archive coverage: 106 selectable versions, including every v2.0–v2.63 release. Newly restored entries use freshly hash-checked artifacts and preserved receipts; modelProvenance identifies inherited calculator data, explicitly disclosed on every section. All 57 previously published snapshots are preserved.
 
 v2.63 is selectable and the default guide version. Its numerical model explicitly inherits v2.30 without new gameplay validation; all 57 prior snapshots remain unchanged.

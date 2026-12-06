@@ -59,7 +59,7 @@
   document.getElementById('content').prepend(panel);
   }
   // Explain inherited calculator models on every section, not only the overview.
-  if(current.modelProvenance){const notice=document.createElement('p');notice.className='scope';notice.setAttribute('role','status');notice.textContent='v'+version+' release record: '+current.revision+'. Numerical comparisons and calculators inherit v'+current.modelProvenance.version+' and have not been revalidated for v'+version+'. '+(current.releaseStatus||'');document.getElementById('content').prepend(notice);}
+  if(current.modelProvenance){const notice=document.createElement('p');notice.className='scope';notice.setAttribute('role','status');notice.textContent=(current.modelProvenance.verifiedScopes?.includes('comboMovementScore')?'v'+version+' combo movement scoring and tier eligibility are checked against packaged bytecode. Other numerical fields inherit v'+current.modelProvenance.version+' and remain outside that check. ':'v'+version+' release record: '+current.revision+'. Numerical comparisons and calculators inherit v'+current.modelProvenance.version+' and have not been revalidated for v'+version+'. '+(current.releaseStatus||''));document.getElementById('content').prepend(notice);}
   // Existing tools share unchanged models; update visible release labels without touching scripts.
   for(const container of document.querySelectorAll('.side-foot,footer,#sources')){const walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode())n.textContent=n.textContent.replace(/v(?:1\.78|2\.0)\b/g,'v'+version);}
   document.querySelector('footer span').innerHTML=`Elite10K v${version} · Compared with authoritative B19<br>Package defaults, not a promise about every server.`;

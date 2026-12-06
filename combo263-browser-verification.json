@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "widths": [
+    1440,
+    390
+  ],
+  "checks": [
+    {
+      "width": 1440,
+      "score": 7.999,
+      "tier": "No movement bonus"
+    },
+    {
+      "width": 1440,
+      "score": 8,
+      "tier": "Nice combo"
+    },
+    {
+      "width": 1440,
+      "score": 19.999,
+      "tier": "Nice combo"
+    },
+    {
+      "width": 1440,
+      "score": 20,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 1440,
+      "score": 32,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 1440,
+      "score": 39.999,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 1440,
+      "score": 40,
+      "tier": "Spectacular combo"
+    },
+    {
+      "width": 1440,
+      "score": 40.001,
+      "tier": "Spectacular combo"
+    },
+    {
+      "width": 390,
+      "score": 7.999,
+      "tier": "No movement bonus"
+    },
+    {
+      "width": 390,
+      "score": 8,
+      "tier": "Nice combo"
+    },
+    {
+      "width": 390,
+      "score": 19.999,
+      "tier": "Nice combo"
+    },
+    {
+      "width": 390,
+      "score": 20,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 390,
+      "score": 32,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 390,
+      "score": 39.999,
+      "tier": "Amazing combo"
+    },
+    {
+      "width": 390,
+      "score": 40,
+      "tier": "Spectacular combo"
+    },
+    {
+      "width": 390,
+      "score": 40.001,
+      "tier": "Spectacular combo"
+    }
+  ],
+  "distanceCap": 2.5,
+  "noMinimumSeparation": true,
+  "applyPreservesPrecision": true,
+  "sharedURLReload": true,
+  "historical230Preserved": true,
+  "pageErrors": []
+}

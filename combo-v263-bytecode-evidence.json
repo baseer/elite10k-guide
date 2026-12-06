@@ -1,0 +1,2361 @@
+{
+  "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
+  "functions": [
+    {
+      "package": "Content/R2638214f2ef/ComboTiers/BP_ComboMovementTiers.uasset",
+      "function": "ExecuteUbergraph_BP_ComboMovementTiers",
+      "rows": [
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_SelectFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_VSize_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Dot_VectorVector",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Normal_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Normal_ReturnValue2",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": null,
+              "token": 30,
+              "value": 100.0,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Subtract_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Add_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "CallFunc_Multiply_FloatFloat_ReturnValue2",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": "CallFunc_Divide_FloatFloat_ReturnValue",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": "FClamp",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Divide_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "VSize",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Subtract_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "K2Node_DynamicCast_AsUTCharacter",
+                                  "token": 0,
+                                  "value": null,
+                                  "children": []
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 696.3788452148438,
+                      "children": []
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 2.5,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "FClamp",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Divide_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "VSize",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "Subtract_VectorVector",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                          "token": 0,
+                          "value": null,
+                          "children": []
+                        },
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "K2Node_DynamicCast_AsUTCharacter",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": "K2_GetActorLocation",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 696.3788452148438,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 2.5,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "Content/R2638214f2ef/ComboTiers/BP_ComboThreeTiers.uasset",
+      "function": "ExecuteUbergraph_BP_ComboThreeTiers",
+      "rows": [
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_SelectFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_VSize_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Dot_VectorVector",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Normal_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Normal_ReturnValue2",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": null,
+              "token": 30,
+              "value": 100.0,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Subtract_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Add_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "CallFunc_Multiply_FloatFloat_ReturnValue2",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": "CallFunc_Divide_FloatFloat_ReturnValue",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": "FClamp",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Divide_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "VSize",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Subtract_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "K2Node_DynamicCast_AsUTCharacter",
+                                  "token": 0,
+                                  "value": null,
+                                  "children": []
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 696.3788452148438,
+                      "children": []
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 2.5,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "FClamp",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Divide_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "VSize",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "Subtract_VectorVector",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                          "token": 0,
+                          "value": null,
+                          "children": []
+                        },
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "K2Node_DynamicCast_AsUTCharacter",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": "K2_GetActorLocation",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 696.3788452148438,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 2.5,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_SelectFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_VSize_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Dot_VectorVector",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Normal_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Normal_ReturnValue2",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": null,
+              "token": 30,
+              "value": 100.0,
+              "children": []
+            },
+            {
+              "call": "CallFunc_Subtract_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Add_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "CallFunc_Multiply_FloatFloat_ReturnValue2",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": "CallFunc_Divide_FloatFloat_ReturnValue",
+                  "token": 0,
+                  "value": null,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": "FClamp",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Divide_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "VSize",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Subtract_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "K2Node_DynamicCast_AsUTCharacter",
+                                  "token": 0,
+                                  "value": null,
+                                  "children": []
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 696.3788452148438,
+                      "children": []
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 2.5,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "FClamp",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Divide_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "VSize",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "Subtract_VectorVector",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "CallFunc_K2_GetActorLocation_ReturnValue",
+                          "token": 0,
+                          "value": null,
+                          "children": []
+                        },
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "K2Node_DynamicCast_AsUTCharacter",
+                              "token": 0,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": "K2_GetActorLocation",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 696.3788452148438,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 2.5,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "CallFunc_Add_FloatFloat_ReturnValue",
+              "token": 0,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "Content/ERWpn263/ShockRifle/ShockRifle-Elite.uasset",
+      "function": "OnHitScanDamage",
+      "rows": [
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Add_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Multiply_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 100.0,
+                      "children": []
+                    },
+                    {
+                      "call": "Subtract_FloatFloat",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 30,
+                          "value": 1.0,
+                          "children": []
+                        },
+                        {
+                          "call": "Dot_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "Normal",
+                              "token": 104,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 25,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": "ShockBallLORD_C",
+                                      "token": 46,
+                                      "value": null,
+                                      "children": []
+                                    },
+                                    {
+                                      "call": "GetVelocity",
+                                      "token": 28,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": "Normal",
+                              "token": 104,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "Subtract_VectorVector",
+                                  "token": 104,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 25,
+                                      "value": null,
+                                      "children": []
+                                    },
+                                    {
+                                      "call": "GetFireStartLoc",
+                                      "token": 28,
+                                      "value": null,
+                                      "children": []
+                                    },
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": "Multiply_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 0.003000000026077032,
+                      "children": []
+                    },
+                    {
+                      "call": "VSize",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Cross_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "UTOwner",
+                                  "token": 1,
+                                  "value": null,
+                                  "children": []
+                                },
+                                {
+                                  "call": "GetVelocity",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": "Normal",
+                              "token": 104,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 25,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": "ShockBallLORD_C",
+                                      "token": 46,
+                                      "value": null,
+                                      "children": []
+                                    },
+                                    {
+                                      "call": "GetVelocity",
+                                      "token": 28,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": "FClamp",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Divide_FloatFloat",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "VSize",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Subtract_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "ShockBallLORD_C",
+                                  "token": 46,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": "LocalAwardHit219",
+                                      "token": 1,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "UTOwner",
+                                  "token": 1,
+                                  "value": null,
+                                  "children": []
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 30,
+                      "value": 696.3788452148438,
+                      "children": []
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 2.5,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": null,
+              "token": 30,
+              "value": 100.0,
+              "children": []
+            },
+            {
+              "call": "Subtract_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "call": "Dot_VectorVector",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "Normal",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "ShockBallLORD_C",
+                              "token": 46,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "LocalAwardHit219",
+                                  "token": 1,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": "GetVelocity",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": "Normal",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "Subtract_VectorVector",
+                          "token": 104,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": null,
+                              "token": 25,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "ShockBallLORD_C",
+                                  "token": 46,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": "LocalAwardHit219",
+                                      "token": 1,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "call": "K2_GetActorLocation",
+                                  "token": 28,
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "call": null,
+                                      "token": 22,
+                                      "value": null,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "call": "GetFireStartLoc",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 36,
+                                  "value": 255,
+                                  "children": []
+                                },
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Dot_VectorVector",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Normal",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": null,
+                  "token": 25,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "ShockBallLORD_C",
+                      "token": 46,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "LocalAwardHit219",
+                          "token": 1,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": "GetVelocity",
+                      "token": 28,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": "Normal",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Subtract_VectorVector",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": null,
+                      "token": 25,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "ShockBallLORD_C",
+                          "token": 46,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "LocalAwardHit219",
+                              "token": 1,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "call": "K2_GetActorLocation",
+                          "token": 28,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "call": "GetFireStartLoc",
+                      "token": 28,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 36,
+                          "value": 255,
+                          "children": []
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "Multiply_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": null,
+              "token": 30,
+              "value": 0.003000000026077032,
+              "children": []
+            },
+            {
+              "call": "VSize",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "Cross_VectorVector",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": null,
+                      "token": 25,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": "UTOwner",
+                          "token": 1,
+                          "value": null,
+                          "children": []
+                        },
+                        {
+                          "call": "GetVelocity",
+                          "token": 28,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": null,
+                              "token": 22,
+                              "value": null,
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "call": "Normal",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "ShockBallLORD_C",
+                              "token": 46,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "LocalAwardHit219",
+                                  "token": 1,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": "GetVelocity",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "FClamp",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "Divide_FloatFloat",
+              "token": 104,
+              "value": null,
+              "children": [
+                {
+                  "call": "VSize",
+                  "token": 104,
+                  "value": null,
+                  "children": [
+                    {
+                      "call": "Subtract_VectorVector",
+                      "token": 104,
+                      "value": null,
+                      "children": [
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "ShockBallLORD_C",
+                              "token": 46,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": "LocalAwardHit219",
+                                  "token": 1,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "call": "K2_GetActorLocation",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 25,
+                          "value": null,
+                          "children": [
+                            {
+                              "call": "UTOwner",
+                              "token": 1,
+                              "value": null,
+                              "children": []
+                            },
+                            {
+                              "call": "K2_GetActorLocation",
+                              "token": 28,
+                              "value": null,
+                              "children": [
+                                {
+                                  "call": null,
+                                  "token": 22,
+                                  "value": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "call": null,
+                          "token": 22,
+                          "value": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "call": null,
+                      "token": 22,
+                      "value": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "call": null,
+                  "token": 30,
+                  "value": 696.3788452148438,
+                  "children": []
+                },
+                {
+                  "call": null,
+                  "token": 22,
+                  "value": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 2.5,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "LocalAwardScore219",
+              "token": 1,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 40.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "LocalAwardScore219",
+              "token": 1,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 20.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "call": "GreaterEqual_FloatFloat",
+          "token": 104,
+          "value": null,
+          "children": [
+            {
+              "call": "LocalAwardScore219",
+              "token": 1,
+              "value": null,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 30,
+              "value": 8.0,
+              "children": []
+            },
+            {
+              "call": null,
+              "token": 22,
+              "value": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

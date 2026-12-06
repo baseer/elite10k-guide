@@ -31,7 +31,7 @@
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Component identities follow recorded installation receipts and freshly checked artifact hashes. Calculators retain historical v2.30 data. No new gameplay testing.",
+  "scope": "Installed component identities follow preserved installation receipts. v2.63 combo movement score and tier eligibility checked directly against preserved packaged bytecode; other numerical fields inherit the historical v2.30 model. No new runtime or full-match tests.",
   "calculatorSnapshot": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
@@ -58,5 +58,16 @@
     },
     "scope": "Historical v2.30 model; not revalidated against v2.63."
   },
-  "releaseReady": false
+  "releaseReady": false,
+  "calculatorScopes": {
+    "comboMovementScore": {
+      "version": "2.63",
+      "verifiedAgainst": "Preserved packaged Blueprint bytecode",
+      "evidence": "combo-v263-bytecode-evidence.json"
+    },
+    "otherNumericalFields": {
+      "inheritedFrom": "2.30",
+      "revalidated": false
+    }
+  }
 }

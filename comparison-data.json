@@ -88,8 +88,8 @@
         {
           "label": "Spectacular minimum separation",
           "b19": "Native award rules",
-          "elite": "2 reference dodge lengths (about 1,393 UU), plus score 32+",
-          "note": "Shooter-to-core separation at detonation; not blast-to-target distance. Award, hit prediction and predicted-core training use the same generated eligibility rule."
+          "elite": "None; movement score 40+ qualifies",
+          "note": "Separation contributes to movement score, not a separate tier gate. One reference dodge is 696.378845 UU; distance factor is clamped to 1–2.5."
         }
       ],
       "notes": [
@@ -99,7 +99,7 @@
         "Core interval 0.49451 s; switching multiplier 0.15.",
         "Own-core notices use confirmed enemy health/armor loss. Credited kills show red, confirmed damage yellow, and live no-damage notices are suppressed.",
         "Foreign-core notice: Anticombo!.",
-        "Spectacular requires score 32 or more AND at least two reference dodge lengths of shooter-to-core separation. Below that range, a sufficient score remains Amazing.",
+        "Spectacular requires movement score 40 or more, with no separate shooter-to-core separation minimum. The distance factor scales smoothly from 1× to 2.5×.",
         "Predicted combo tier remains available for training. Custom Shock beam/core colors and their sharing switches were removed; those effects use their defaults. Combo-tier colors remain configurable.",
         "The final-ammo Shock fix restores a missing beam after hitting a core and switching away, using the exact owned rifle. Existing crash-safe recovery is retained."
       ],
@@ -1938,7 +1938,7 @@
           "label": "Weapons compared",
           "b19": "Original Elite Weapons B19",
           "elite": "Elite10K v2.63",
-          "note": "Artifact hash verified. Numerical comparisons inherit v2.30; not revalidated for this release."
+          "note": "v2.63 combo scoring and eligibility checked against preserved packaged bytecode. Other comparison values retain the inherited v2.30 model."
         },
         {
           "label": "Optional full-screen HUD",
@@ -1972,7 +1972,7 @@
         "Optional HUD v1.25 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
         "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog.",
         "2.30 includes the tabbed Custom weapon effects menu, independent Weapon switch colors tabs, three-way explicit preferences, prominent dirty asterisks, live previews without redundant captions, default Shock beam/core effects and retained training prediction.",
-        "v2.63: Restore inherited movement-tier combo explosion path; preserve local corpse tints. Calculator values and unmodified comparison rows inherit the v2.30 guide snapshot; they are not verified release-specific values. Companion HUD labels also inherit that snapshot unless separately recorded."
+        "v2.63: Nice 8+, Amazing 20+, Spectacular 40+. Shooter-to-core separation scales the angle-plus-speed score from 1× to 2.5×; there is no separate minimum separation for Spectacular. Combo processing and local corpse tints are restored/preserved. Other numerical fields retain their inherited model."
       ],
       "lab": null
     }
@@ -1980,7 +1980,7 @@
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "packageSha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
   "verifiedDate": "2026-12-05",
-  "assumptions": "Numerical model inherited from guide v2.30; not revalidated for v2.63. Default settings; times are game seconds. Damage examples exclude armor and amplification. Stock UT means the base Unreal Tournament behavior used by B19 for that setting. Actual hits also depend on collision and line of sight.",
+  "assumptions": "v2.63 combo movement scoring and tier eligibility checked against preserved packaged Blueprint bytecode. Other numerical fields inherit v2.30 and remain outside this check. Times are game seconds; damage examples exclude armor, amplification and network effects.",
   "hudVersion": "1.33",
   "hudPackageSha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
   "shockVariantData": "shock-variants.js",
@@ -2274,13 +2274,15 @@
     },
     "comboEligibility": {
       "dodgeUU": 696.3788452148438,
-      "spectacularMinDodges": 2,
-      "spectacularMinUU": 1392.7576904296875,
+      "spectacularMinDodges": 0,
+      "spectacularMinUU": 0,
       "scores": {
         "nice": 8,
         "amazing": 20,
-        "spectacular": 32
-      }
+        "spectacular": 40
+      },
+      "movementDistanceMinDodges": 1,
+      "movementDistanceMaxDodges": 2.5
     }
   },
   "releaseSource": {
@@ -2296,8 +2298,8 @@
       {
         "label": "Movement tier thresholds",
         "b19": "Standard UT combo awards (no damage bonus)",
-        "elite": "8 / 20 / 32",
-        "note": "Elite10K scores 8/20/32 earn Nice/Amazing/Spectacular damage bonuses."
+        "elite": "8 / 20 / 40",
+        "note": "Nice: 8 to below 20; Amazing: 20 to below 40; Spectacular: 40 or more."
       },
       {
         "label": "Airborne score weighting",
@@ -2308,14 +2310,20 @@
       {
         "label": "Spectacular minimum separation",
         "b19": "Native award rules",
-        "elite": "2 reference dodge lengths (about 1,393 UU), plus score 32+",
-        "note": "Shooter-to-core separation at detonation; not blast-to-target distance. Award, hit prediction and predicted-core training use the same generated eligibility rule."
+        "elite": "None; movement score 40+ qualifies",
+        "note": "Separation contributes to movement score, not a separate tier gate. One reference dodge is 696.378845 UU; distance factor is clamped to 1–2.5."
+      },
+      {
+        "label": "Shooter-to-core distance multiplier",
+        "b19": "Native award rules",
+        "elite": "clamp(separation / 696.378845 UU, 1, 2.5)",
+        "note": "1× through one reference dodge; 2× at two; 2.5× from 2.5 onward (about 1,740.947 UU). Separation is measured in 3D at detonation."
       }
     ],
     "notes": [
-      "Combo movement rewards sideways movement relative to the core’s flight. Running straight along its path contributes less than changing the angle. The score uses the same speed weighting on the ground and in the air.",
-      "Distance is shown in UU (Unreal Units) and approximate dodge lengths. One reference dodge length is about 696 UU. These describe distance, rather than how many dodge inputs to press.",
-      "Spectacular requires score 32 or more AND at least two reference dodge lengths of shooter-to-core separation. Below that range, a sufficient score remains Amazing."
+      "Score = (100 × (1 − cos θ) + 3 × sideways speed / 1000) × clamp(shooter-to-core separation / 696.378845 UU, 1, 2.5).",
+      "Sideways speed is velocity perpendicular to core flight, with the same weighting on the ground and in the air. Separation is current 3D distance at detonation, not distance traveled or a count of dodge inputs.",
+      "Nice requires 8 points, Amazing 20, Spectacular 40. No separate shooter-to-core separation minimum applies. Victim distance from the blast controls radial damage separately."
     ]
   },
   "localOptions": [
@@ -2384,7 +2392,7 @@
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.63: Restore inherited movement-tier combo explosion path; preserve local corpse tints. Calculator values and unmodified comparison rows inherit the v2.30 guide snapshot; they are not verified release-specific values. Companion HUD labels also inherit that snapshot unless separately recorded.",
+  "releaseNotice": "v2.63: Nice 8+, Amazing 20+, Spectacular 40+. Shooter-to-core separation scales the angle-plus-speed score from 1× to 2.5×; there is no separate minimum separation for Spectacular. Combo processing and local corpse tints are restored/preserved. Other numerical fields retain their inherited model.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2414,6 +2422,11 @@
   "modelProvenance": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
-    "revalidatedForSelectedRelease": false
+    "revalidatedForSelectedRelease": false,
+    "verifiedScopes": [
+      "comboMovementScore",
+      "comboTierEligibility"
+    ],
+    "evidence": "combo-v263-bytecode-evidence.json"
   }
 }
