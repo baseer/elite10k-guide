@@ -1,3 +1,7 @@
+Archive updated 2026-12-07: 126 selectable versions through v2.84. Default guide and latest confirmed server install v2.84; independent HUD v1.35 and Combo Tiers v0.10. All intervening releases and same-version revisions were freshly hash-checked. See release-v264-v284-evidence.json. All 106 pre-update snapshots remain unchanged. Earlier notes below are historical.
+
+Current guide: weapons v2.82 / Combo Tiers v0.10 / HUD v1.35 (2026-12-07). Server-only recorded installation. Defaults 8/15/38, angle cap 30°, lifetime speed cap 1000, obstruction bonus 200%, movement/obstruction R=2; damage +10/+20/+30. See current-release.json and release-v282-evidence.json. The 106 prior snapshots are preserved; other numerical fields inherit v2.30. Earlier status notes below are historical.
+
 v2.63 combo scoring corrected: thresholds 8/20/40, 1–2.5× distance factor, no separate minimum separation. Verified against preserved v2.63 bytecode; see combo-v263-bytecode-evidence.json. Other inherited numerical fields remain outside that check. Earlier notes below are historical.
 
 Archive coverage: 106 selectable versions, including every v2.0–v2.63 release. Newly restored entries use freshly hash-checked artifacts and preserved receipts; modelProvenance identifies inherited calculator data, explicitly disclosed on every section. All 57 previously published snapshots are preserved.

@@ -1,0 +1,11 @@
+{
+  "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
+  "version": "1.35",
+  "source": "elite-v2.79/hud-speed/final-install-verification.json",
+  "choices": {
+    "0": "Default (Horizontal)",
+    "1": "Horizontal (X/Y)",
+    "2": "3D (X/Y/Z)"
+  },
+  "scope": "Preserved isolated tests and server installation; no new client installation."
+}

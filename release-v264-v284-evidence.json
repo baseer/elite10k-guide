@@ -1,0 +1,777 @@
+{
+  "verifiedDate": "2026-12-07",
+  "scope": "Latest confirmed server install and documented release v2.84. Release artifacts freshly hash-checked; scoring rules/defaults transcribed from preserved build records. Unrelated numerical models inherit v2.30. No new gameplay tests in this guide update.",
+  "historicalSnapshotsUnchanged": {
+    "1.57": "830F62B3A92E844CF7E7F2466318C3814EC1EBC73F4F5AB79A4988A91FCA1F90",
+    "1.58": "0E5BA4BD40E6DDA855313FEA42356927C61D5AC8D4C63AB50A17AD8E35B1C332",
+    "1.59": "A6DBC4A3C188F526ECCD27955285F49CBB7B426DB0EC93E037566D7B1D0E197C",
+    "1.6": "AAFBA6D681CB649569CB05DFBEAE356F018202A858B195904BF7A9EB79112ECB",
+    "1.61": "BE8B4CFC0B813DDF1769F65A0AC5DA7147DD42BEB9533C4CC801E4BD6C78A4E0",
+    "1.62": "9077F705E1DECB1F7A864C5539BE760DAC213ABD7B9D4201394B8F94A8B4B32F",
+    "1.63": "5B1A77509086D4F3DB9EE9083A7A8F767AE11428DEE34B2B6C9EE90237F95FF7",
+    "1.64": "5C0C75E196F1FAC4E16CFA340F77221E1A736ABB5A80DFA1C55DD45A6CC83D6E",
+    "1.65": "49A17A872E6332900E4C08470987C443D95A714E8B025137E19ED9B272703719",
+    "1.66": "53295CF5552632FFDF4B1F563C4711505315C75DAC4A06C30732E35D4309AD61",
+    "1.67": "7EF03CF6B15D2CC11369727135C4EC878BDCF7E1C5A80C255432457B2B54D8B2",
+    "1.68": "F81CEE998DB854361B07D7E1D45B15F34FFCA1E5D9064A9B6A51E0FD331114A6",
+    "1.69": "4679275BA187F256FB3E200F541C6481ADD706FB7A1A096BFB7C6FBF73743C9D",
+    "1.7": "D3D20CA648B3CE55079F7D23D22DDCB81E828F445A88D1765ACBC7584195793B",
+    "1.71": "1EA9928344829C9BFFCE5C08CA9066A5F78AAE9723DBE69B749C5674B1B8A7C6",
+    "1.72": "A60BF1FB46BB5FAAB15104E4A67B27F8CEC50C35143DB6A3A44DB544FB4A0A86",
+    "1.73": "506181A233B592DB144DCA1C4F2ADE23CFD874F5BDB80F975E85595860ACD75F",
+    "1.74": "EEDC8277505F77846DBB74B5043DA09A4C9A49B616DA77967167AF19655AC997",
+    "1.75": "DA79398D3DD9B27603FD0920AAEB84E0EB86E95DFA1B05614E29B44C7D2759D9",
+    "1.76": "C651C1357B9B21FA6B2B06083862DCDCF2146BA4E7EAAF87622DD5C1615DD9E4",
+    "1.77": "CED83F1FB1C1E8C689FA0E0ABD33ECFF3DCD8993CBFE1B9B54A95EFFCCEFFDE4",
+    "1.78": "671C2E4DFB58C9E25A8929B2ED0BF58037698916C9D269CF9A93768017C5A284",
+    "1.79": "359BB665A462381A136DC70DC7AAC206AB30E5FE40DFE41DF0AD677632DE3419",
+    "1.8": "9E55125C208DB7BB325A83DF66E76346AB2DD832AF01C22034AB22F1040E25EB",
+    "1.81": "310DDF53607C06C7D91B3A990404EFFC86AEE273720AC016B05821550ED67C5C",
+    "1.82": "C721DEADEC5D6F1F536A3D527817A66E65C5927FD67D8E78DA58E747A75D653D",
+    "1.83": "75D8D3470B4EA2226689F1749115EAB2E81A47BE10F98588A10FF73A64A11FA1",
+    "1.84": "0D199EDC52A49905E08D2299B438F90A73BC8809EFADB9E3C46A6EDF976D31B7",
+    "1.85": "4043CE998F1982AB77B31E822B74AB07348369278AA18AF9055518982F417A76",
+    "1.86": "31674B63CE9B50B8347DDF32259F0F1D646636A16019B41ABCBF8657BACAAB15",
+    "1.87": "58B549E7AB75C3F655EA0B06DBFB0DCFD741FA31904221E3B91BB5A7558F19E3",
+    "1.88": "8036B3A3AD4AA723DB345FB054E971C9CC0032CDD71C7EBC762C8A941ACF9260",
+    "1.89": "05B73857DBD589A70BE2E09644A3E1038FE6A2259A3DA33C81CBA924DCEE9D16",
+    "1.90": "8FD2B26DA9C804D27058127E66F54A7CD122530D3C76A72E5F4FC2AC5F8C525E",
+    "1.91": "80BE62A9697BEA1E768A0F90A3DF8D07965DB4D0857D3F2F0084F6C91617615F",
+    "1.92": "4346E28F0B0F104B52C7155FD280AFC93B0E2A06288DD02FC665EA341C419420",
+    "1.93": "588A5BC6CD8B39FA6E9335F5224E556935829E0E5BDEFB1D553A0716E5188A31",
+    "1.94": "0DC5C80C5DD200334C2ADC22F70A8EA283C32BCE98B3F413108319C73E1E4CE1",
+    "1.95": "1DAF75E582E50D5DDA3FC9EC36C814768E1E2D562B812C630630DD282E3B3D99",
+    "1.96": "627F694A8D8E3EB8C7522A192F0DA0A99604C37CE0D645BB41725069A0CF7340",
+    "1.97": "8208B9DDE303413A76086ED100354CAB5D01A430325A809D336C6E9D885FD1CB",
+    "1.98": "4AD381171C21D45F552358275634C7408ACB3A90CDAF956DB3FC09484326EC4F",
+    "2.0": "9E7FC4A965F0304C3998CBED1AA48D184B22CDA69259C0BC98FC962C65F08B5F",
+    "2.01": "513E527E18A2F8701BB299A17C2F31E21B303F23A6E9C82C9E7CBBAD34409817",
+    "2.02": "8E7A8D99101ECB186E2766353F74D4A5BCA0C301F58E706D82D7D49EAB3B8B95",
+    "2.03": "FB53DA63110A0A872F9C0B2988BC33EDB19799F3E5B2B00CA2DFA4973AD3D137",
+    "2.04": "480D0912B456CAC9CFF7CF72AAAD0B10912EB6A154B3B52001A5E38D4E7382ED",
+    "2.05": "80B8880D64CA7DD5CE594C47694E66DC9D835FEF8A677D3ACE088F09C5346C2F",
+    "2.06": "01FDDD1344F4F3E182439A1AC8F7DC3C697E91145E0235CA46D20DF77C824D4D",
+    "2.07": "FB5FDC4291F76EEEC613B40666B2AE119337A879CB5DFC829A97271AA355D157",
+    "2.08": "5785BE0B0D07DC385A1022B12B8F85EC352EE8CCB5CBA6AD4CFEB52611C5EF98",
+    "2.09": "D1E4DCD0A7783480E620C3D08F20B5E619054595F2FDABE0ACC6A2E00168CD20",
+    "2.10": "6F1DAAE833A4E99E3E39E706759376E9A4332500A15325EEF425D3D760E433F6",
+    "2.11": "318EB58C8C02AA07349872A39A2326C09014B511B082422A5BACF6330E6BC0F6",
+    "2.12": "83002FC5AD255D20E2CB640B971D6A00B017679B4821EE833F850BB2201C4126",
+    "2.13": "B41F70293BE6155735DF83E307624F7EB93F49DFF58A4D2185ED27B88A62FBE9",
+    "2.14": "9F7DD8FDFFD9564C8697F0712FC14B088FB36C4A60E7553FC81F825D27C90C06",
+    "2.15": "FBDEC2ADB0808089BC5A03FB6DB9809FDB0EAFAC84827BEA86B9D65F7199B32A",
+    "2.16": "AD96CF715E16C53E4C0CA1EB09D295662D48D3CEC7348DE660E5C9C67D537949",
+    "2.17": "E353218B6B4E30591D4B5C6D804F9FD931A1667C9591D2B2642EC9D7793B4AA6",
+    "2.18": "83E3E8895BE2A3D9E8FFCAA35C92FD0A6CC9779CB4B3051F41194BAF82003D79",
+    "2.19": "F3806CDD4CDBB93020445D2E1377ACC1B536EAF9D92294DA2CFBE7E0523FA971",
+    "2.20": "7B4AF8642F5E5CB03C771664D3A00A546AD38336B381031ECC122AE6AC7B15C8",
+    "2.21": "225A6DDAA4A5530A6A317805B57CB6482938E859043BF191EDC8EA522319660A",
+    "2.22": "E81F8B40F9C77BF11D2016A75BEA435E2A3168C580C7AEB295C549802E9D5A2D",
+    "2.23": "9DD8460B5AF7A02A8724969AE0D48B09740396512AA6DB5F20B40A4FD3F4AA22",
+    "2.24": "3638B107507EE0893F2622AC3644E7E8C2025AD4FB9C0D6A6904DB2895CCD332",
+    "2.25": "B3618C358B622D78CBEBC42F36421C53FBF43006A84B70A28A0B04B82F424983",
+    "2.26": "C63B5446689B3C3E67583E39C75E857F0B1D31E64D7D757794844BA0E3C46921",
+    "2.27": "2DBFDF218428BB0AF3FC938E845263966AA57CD5CD7F4F7A5D2949AB53F47B4C",
+    "2.28": "436777E4827D6A289D4EA9D1236A5E719442D5B0F46F07E3D5CDBD910F8FB49C",
+    "2.29": "3CA5CC13C3B5D963BC076E23276CE2FFFEDAA2D84E3402BBADB901EEC26C54F9",
+    "2.30": "9EDA5C1546466EA3B0D598C0E615DB0FADBE47D18124B23CDE17FE37CC4F020F",
+    "2.31": "9601EB7CB3451DBC2F1131DAA02C4A1A0ACC2143944AE32879AEFFB141C192B8",
+    "2.32": "2F481FB929FA3744DFC36E9FE98DDFFAD7BC32824C43D9E08A029AAADB929807",
+    "2.33": "A0785443A268AAD8E6B3F05EE158CD7493BCE1C96E038260BFDBB88CB2557061",
+    "2.34": "E49E009F343415CA3A542C8FD5E4085503726E0B7473E60F5CC5F717E3E696EA",
+    "2.35": "04FD5EFBAFE52EDDE98C043818C227909A5777B02DA24154C598622903945AD3",
+    "2.36": "B11E56AA2B3C215E5C1C79F116DDB3E82D2A0FDC73686C7374CE15DEA95B538E",
+    "2.37": "DC78E4096BC5C8C716DE1FBF7883FC1CF4170A5F152EC7897A553BCE34A42D16",
+    "2.38": "48613C71903C42F5BF543A1CD6C80F1A4D31C45FEA4AC918F31076307B017120",
+    "2.39": "15B43F1F2063F2DD83BAADEA8A8D7494D1BE89187581AD8BECCEBC59ECE5DDA4",
+    "2.40": "334F6338651152A76046CD0AC5F960531C82E49467D50DDE80F26DD091A5C749",
+    "2.41": "8A5B72C8505FD941710043A3B2D41B8E56DE29B26074B4F3FBB10F0D326057BE",
+    "2.42": "CB5CF11F6976A297510DCADEB2159A62B104277169D3DB2031BEB4333C9222C5",
+    "2.43": "EDF5E239847E59E69A11472B8EBE6D3BA0C53519AA71CF7A4A4842828037590D",
+    "2.44": "AC405D8C86A696AFD4ABD3D64C3ADCBDA47281BB9CB94B437C4A2F618708D706",
+    "2.45": "DB2F683ECA7133AD42BA32B89E46F031F3C9829B2C2C62357E02535CD3ADF863",
+    "2.46": "0A2ABB997AB08B7D8C04DB9C393AB7422ED08F8CA0BBB2A90A76B57DC73943FD",
+    "2.47": "71DA769AD6092B4DD3F81D9C85677A14CC2218FFC6986E53322133FF055DA889",
+    "2.48": "44A13D0CDD79B071DF275CAAC9B5C1942DA10AE7B1F4306CB162E76E902F6192",
+    "2.49": "009A39A939A8A552ECD454B7D9F72ED103DA0457EDA6B8804952823861BA8C9E",
+    "2.50": "57CF22857CF31F47FADA948933E31ABEE9E838FE9E750DC9AB6FD7939B317F36",
+    "2.51": "423DBA72F5DD97C6265EE563716963DBEC7C416BE5C59B43830286EBBC5C6486",
+    "2.52": "E8D1F88560DAA518F75CBA78DF8F6D0AB542A6315137621F0091005AB85CBA5E",
+    "2.53": "C33C83C8B7AE7A144D01841ACB944085141F0509BC6F070FBC2E44242056DA9D",
+    "2.54": "E28159128E240E57D68C8DF0E0EDA9FB831C209E772F657AF1775D997ED5A180",
+    "2.55": "5BF8BD7B1B4F515BEDEBEACE4AF126B21B835A25D94F2981D9AFE9958AB0BB5E",
+    "2.56": "CDC1D842F4E08ACD4CD30DE087B5A9CC6D11D5836A42908AFB0ACD5A49797835",
+    "2.57": "3580D2CC20766AFAE3643F3D9EF160F233BB4973718C7D1415B8FC04AFBBF1C3",
+    "2.58": "C219FB2339CD18EA57A21A175F5C788A2654CEA9AED7A186CC3720E057F3A165",
+    "2.59": "D17A601595091D066EEC6ED3EBE10820BD046CF7887B546318AD9E57FA196D40",
+    "2.60": "B76BB0CF2B611623197E8DA1F52CEBC5E59FB91AF576A37594505B32C30622D1",
+    "2.61": "55C2BDD96E8094ADA3F93856A4B2ED195650FE438EA83C921BBFA3D079EFF2A7",
+    "2.62": "0C2BDCA7E701673BF91B0AE881520F1E968DD89F3C280BA864F0506FF231A781",
+    "2.63": "224F8E46A0A123D31EBC45A68292A8F600A593D31A1D75F3E66A2583B8052488"
+  },
+  "versions": [
+    {
+      "version": "2.64",
+      "selected": "622086D6B815106564F4C4263E82D3E253157F1E1B5A73B0D49EB880B296F77E",
+      "revisions": [
+        {
+          "version": "2.64",
+          "sha256": "622086D6B815106564F4C4263E82D3E253157F1E1B5A73B0D49EB880B296F77E",
+          "revision": "Correct v2.64 Default (On) dialog labels and tooltips for Shock beam/core sharing and predicted tier",
+          "source": "elite-v2.64/dialog-labels/candidate.json",
+          "artifact": "elite-v2.64/dialog-labels/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.64/dialog-labels/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.64",
+          "sha256": "1B8ECEB5C7F437DC3151DE7E6056D5BC00260095468D954403B4032564D19450",
+          "revision": "Shared Shock beam/core colors and predicted combo tier enabled by default",
+          "source": "elite-v2.64/shared-defaults/candidate.json",
+          "artifact": "elite-v2.64/shared-defaults/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.64/shared-defaults/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.65",
+      "selected": "F5F3813A5F61607F8B08B57EBF095FEE4019DE43BEF5674DC3DA507DBAFE88B0",
+      "revisions": [
+        {
+          "version": "2.65",
+          "sha256": "F5F3813A5F61607F8B08B57EBF095FEE4019DE43BEF5674DC3DA507DBAFE88B0",
+          "revision": "All flying Shock core palettes retain the shared softened normal DarkBG; skip redundant tint MID",
+          "source": "elite-v2.65/shared-core-darkbg/candidate.json",
+          "artifact": "elite-v2.65/shared-core-darkbg/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.65/shared-core-darkbg/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.66",
+      "selected": "598AB7B492D1D4B0A4F73330E24C990F54CD2AB3166DB89E811DF4EFFDBF049E",
+      "revisions": [
+        {
+          "version": "2.66",
+          "sha256": "598AB7B492D1D4B0A4F73330E24C990F54CD2AB3166DB89E811DF4EFFDBF049E",
+          "revision": "Shared softened stock DarkBG and uninterrupted particles across core hue/tier changes; preserve tuned stock reflection/rim values",
+          "source": "elite-v2.66/core-background/candidate.json",
+          "artifact": "elite-v2.66/core-background/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.66/core-background/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.67",
+      "selected": "4DCD9D15520DDAD0DB80295258C24D56A118E17AD6EA4EDA537B988D39C2CF20",
+      "revisions": [
+        {
+          "version": "2.67",
+          "sha256": "4DCD9D15520DDAD0DB80295258C24D56A118E17AD6EA4EDA537B988D39C2CF20",
+          "revision": "Core hue continuity: reflection easing, stock arc baselines, and smooth light/ring hue near neutral; retain softened DarkBG and tuned reflections",
+          "source": "elite-v2.67/core-continuity/candidate.json",
+          "artifact": "elite-v2.67/core-continuity/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.67/core-continuity/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.68",
+      "selected": "52F512F2966684EF3F4CDC1249292F12DB65993BC10C8D038F57387914EBEAF9",
+      "revisions": [
+        {
+          "version": "2.68",
+          "sha256": "C0C56E73A3F672CBD5ED0D1388799714E364F9A61221F1D25CAC11558EE5E58C",
+          "revision": "Shared angular speed / projected hittable area algorithm for authoritative combos, local beam awards and predicted core tiers",
+          "source": "elite-v2.68/angular-combo/candidate.json",
+          "artifact": "elite-v2.68/angular-combo/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.68/angular-combo/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.68",
+          "sha256": "11DF2A7B2451511ADB50CF246DE9F27FFF99EBEF7F6A5F163D7CBEAC2525F9F3",
+          "revision": "Same v2.68: shared angular speed divided by projected clickable diameter, removing the unbounded distance reward",
+          "source": "elite-v2.68/diameter-combo/candidate.json",
+          "artifact": "elite-v2.68/diameter-combo/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.68/diameter-combo/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.68",
+          "sha256": "52F512F2966684EF3F4CDC1249292F12DB65993BC10C8D038F57387914EBEAF9",
+          "revision": "Same v2.68: Amazing .6 and Spectacular .8; Nice .4 and diameter scoring unchanged",
+          "source": "elite-v2.68/easier-tiers/candidate.json",
+          "artifact": "elite-v2.68/easier-tiers/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.68/easier-tiers/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.69",
+      "selected": "17CB02B2A3A4D318FD663DC8890769AE38FA6EFA49F5D80CC8880128D8A36CB2",
+      "revisions": [
+        {
+          "version": "2.69",
+          "sha256": "17CB02B2A3A4D318FD663DC8890769AE38FA6EFA49F5D80CC8880128D8A36CB2",
+          "revision": "Predicted core tiers follow native equipped Shock weapon readiness and earliest-fire deadline; no fixed delay",
+          "source": "elite-v2.69/core-readiness/candidate.json",
+          "artifact": "elite-v2.69/core-readiness/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.69/core-readiness/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.70",
+      "selected": "8ADFBA0B6C76B8FC2A6B42092C2E7F4AE1896E63A121DB0BDA8D745C62DBBA38",
+      "revisions": [
+        {
+          "version": "2.70",
+          "sha256": "C9F4BA0ABBB68C2C7EDBBE759A5551F1258AF7A2AEABDD70E779670AE607B672",
+          "revision": "Shared half-second angular-speed and diagonalness averages; P1–1.5",
+          "source": "elite-v2.70/movement-history/candidate.json",
+          "artifact": "elite-v2.70/movement-history/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.70/movement-history/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.70",
+          "sha256": "8ADFBA0B6C76B8FC2A6B42092C2E7F4AE1896E63A121DB0BDA8D745C62DBBA38",
+          "revision": "Same v2.70: Nice .4 / Amazing1 / Spectacular1.5; movement history and readiness unchanged",
+          "source": "elite-v2.70/tier-thresholds/candidate.json",
+          "artifact": "elite-v2.70/tier-thresholds/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.70/tier-thresholds/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.71",
+      "selected": "3FB209A3FE0CEBED8F1F19D32829BA092F31E9E30FE98D757605D799DBB2372F",
+      "revisions": [
+        {
+          "version": "2.71",
+          "sha256": "3FB209A3FE0CEBED8F1F19D32829BA092F31E9E30FE98D757605D799DBB2372F",
+          "revision": "dialog routing",
+          "source": "elite-v2.71/dialog-routing/candidate.json",
+          "artifact": "elite-v2.71/combo-settings/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.71/dialog-routing/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 0.4,
+            "Amazing": 1,
+            "Spectacular": 1.5,
+            "Window": 0.5,
+            "HalfLife": 0.15,
+            "PMin": 1,
+            "PMax": 1.5,
+            "Scale": 1,
+            "RefDistance": 1000,
+            "RefSpeed": 1000,
+            "RefRadius": 48.6875
+          },
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.72",
+      "selected": "3B519B0A16A0DF66012B4B769A8474DCED7F20711E6EDA3B03973C61A436F372",
+      "revisions": [
+        {
+          "version": "2.72",
+          "sha256": "3B519B0A16A0DF66012B4B769A8474DCED7F20711E6EDA3B03973C61A436F372",
+          "revision": "virtual area",
+          "source": "elite-v2.72/virtual-area/candidate.json",
+          "artifact": "elite-v2.72/virtual-area/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.72/virtual-area/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 0.4,
+            "Amazing": 1,
+            "Spectacular": 1.5,
+            "Window": 0.5,
+            "HalfLife": 0.15,
+            "Scale": 1,
+            "CoreSpeed": 2590,
+            "ReadyDelay": 0.49450549483299255,
+            "RefRadius": 48.6875,
+            "RefSpeed": 1000
+          },
+          "formula": "Scale * averagedOmega * calibration / lerp(ovalArea, circleArea, averagedDiagonalness)",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.73",
+      "selected": "44EA075AA51B39F53C912B04043CEC7E0CED924892F2D1368CD3147EE551AC66",
+      "revisions": [
+        {
+          "version": "2.73",
+          "sha256": "44EA075AA51B39F53C912B04043CEC7E0CED924892F2D1368CD3147EE551AC66",
+          "revision": "combo breakdown",
+          "source": "elite-v2.73/combo-breakdown/candidate.json",
+          "artifact": "elite-v2.73/combo-breakdown/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.73/combo-breakdown/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 0.4,
+            "Amazing": 1,
+            "Spectacular": 1.5,
+            "Window": 0.5,
+            "HalfLife": 0.15,
+            "Scale": 1,
+            "CoreSpeed": 2590,
+            "ReadyDelay": 0.49450549483299255,
+            "RefRadius": 48.6875,
+            "RefSpeed": 1000
+          },
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.74",
+      "selected": "53F57E3B3388B1F5DEBAA084E586163D0F24F9402443F4A541833D9D888A67B7",
+      "revisions": [
+        {
+          "version": "2.74",
+          "sha256": "53F57E3B3388B1F5DEBAA084E586163D0F24F9402443F4A541833D9D888A67B7",
+          "revision": "diagonal factor",
+          "source": "elite-v2.74/diagonal-factor/candidate.json",
+          "artifact": "elite-v2.74/diagonal-factor/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.74/diagonal-factor/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 0.4,
+            "Amazing": 1,
+            "Spectacular": 1.5,
+            "Window": 0.5,
+            "HalfLife": 0.15,
+            "DiagonalStrength": 1,
+            "Scale": 1,
+            "CoreSpeed": 2590,
+            "ReadyDelay": 0.49450549483299255,
+            "RefRadius": 48.6875,
+            "RefSpeed": 1000
+          },
+          "formula": "K * weightedOmega / actualArea / (1 + B * (1 - weightedDiagonalness))",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.75",
+      "selected": "C9CD880FE05942503998E04F2ACEEA912DD3579E3E23961BD2970657B07BF2AF",
+      "revisions": [
+        {
+          "version": "2.75",
+          "sha256": "C9CD880FE05942503998E04F2ACEEA912DD3579E3E23961BD2970657B07BF2AF",
+          "revision": "legacy combo",
+          "source": "elite-v2.75/legacy-combo/candidate.json",
+          "artifact": "elite-v2.75/legacy-combo/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.75/legacy-combo/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Scale": 1
+          },
+          "formula": "Scale * [AngleWeight * (1-cos(theta)) + SideWeight * perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.76",
+      "selected": "DC4314C5C64C5B153F95FB6F845BC34BFAD8442127E45142BA1F3A15E8B22C25",
+      "revisions": [
+        {
+          "version": "2.76",
+          "sha256": "40CEEA1C3146CC0D842BAE71B6C577CEAD2235416A7D90DCFD0160C1E45F44F2",
+          "revision": "angle cap",
+          "source": "elite-v2.76/angle-cap/candidate.json",
+          "artifact": "elite-v2.76/angle-cap/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.76/angle-cap/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Scale": 1
+          },
+          "formula": "Scale * [AngleWeight*(1-cos(min(theta,AngleCap))) + SideWeight*perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.76",
+          "sha256": "DC4314C5C64C5B153F95FB6F845BC34BFAD8442127E45142BA1F3A15E8B22C25",
+          "revision": "combo damage",
+          "source": "elite-v2.76/combo-damage/candidate.json",
+          "artifact": "elite-v2.76/combo-damage/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.76/combo-damage/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Scale": 1
+          },
+          "formula": "Scale * [AngleWeight*(1-cos(min(theta,AngleCap))) + SideWeight*perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        },
+        {
+          "version": "2.76",
+          "sha256": "0CAAFB4D2E18CB6025BF473ACCD32E85249FEF1F186E242F43CBB507B30023B5",
+          "revision": "diagnostic toggle",
+          "source": "elite-v2.76/diagnostic-toggle/candidate.json",
+          "artifact": "elite-v2.76/diagnostic-toggle/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": null,
+          "status": "Staged only; not installed",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Scale": 1
+          },
+          "formula": "Scale * [AngleWeight * (1-cos(theta)) + SideWeight * perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.77",
+      "selected": "E1C2DB31C6725A546100C834159A11B6DFE15FF9A82070BA4EDA79155683CA0E",
+      "revisions": [
+        {
+          "version": "2.77",
+          "sha256": "E1C2DB31C6725A546100C834159A11B6DFE15FF9A82070BA4EDA79155683CA0E",
+          "revision": "lifetime speed",
+          "source": "elite-v2.77/lifetime-speed/candidate.json",
+          "artifact": "elite-v2.77/lifetime-speed/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.77/lifetime-speed/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * normalizedLifetimeWeightedPerpendicularSpeed] * cappedDistanceMultiplier",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.78",
+      "selected": "22D8CBD0DAFB7BAD0E1D0F10C7ADAF39CC6D5198105A208C8392FCA2AFAA78D6",
+      "revisions": [
+        {
+          "version": "2.78",
+          "sha256": "22D8CBD0DAFB7BAD0E1D0F10C7ADAF39CC6D5198105A208C8392FCA2AFAA78D6",
+          "revision": "obstruction",
+          "source": "elite-v2.78/obstruction/candidate.json",
+          "artifact": "elite-v2.78/obstruction/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.78/obstruction/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "SpeedCap": 0,
+            "ObstructionBonus": 35,
+            "ObstructionRecency": 3,
+            "ObstructionInterval": 0.1,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.79",
+      "selected": "6F6000E9D683DC6729E723DBEE3B5C67525B8EEB78644490EAA637627FF48536",
+      "revisions": [
+        {
+          "version": "2.79",
+          "sha256": "6F6000E9D683DC6729E723DBEE3B5C67525B8EEB78644490EAA637627FF48536",
+          "revision": "2.78 combo scoring plus configurable horizontal/3D HUD speed",
+          "source": "elite-v2.79/hud-speed/candidate.json",
+          "artifact": "elite-v2.79/hud-speed/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.79/hud-speed/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "SpeedCap": 0,
+            "ObstructionBonus": 35,
+            "ObstructionRecency": 3,
+            "ObstructionInterval": 0.1,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+          "packageVerified": false,
+          "fullRoundtripVerified": false,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.80",
+      "selected": "E39358D4F3B8F16640B559185A29EF65EB59F294786AE0418F19B09CC3F8A900",
+      "revisions": [
+        {
+          "version": "2.80",
+          "sha256": "E39358D4F3B8F16640B559185A29EF65EB59F294786AE0418F19B09CC3F8A900",
+          "revision": "Obstruction bonus configurable range expanded to 0–200%; default remains35%",
+          "source": "elite-v2.80/obstruction-range/candidate.json",
+          "artifact": "elite-v2.80/obstruction-range/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.80/obstruction-range/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "SpeedCap": 0,
+            "ObstructionBonus": 35,
+            "ObstructionRecency": 3,
+            "ObstructionInterval": 0.1,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.81",
+      "selected": "9711B584145E2D045B13F570653605E87243E99F852EF99FC733CA3D804CA50C",
+      "revisions": [
+        {
+          "version": "2.81",
+          "sha256": "9711B584145E2D045B13F570653605E87243E99F852EF99FC733CA3D804CA50C",
+          "revision": "history initialization",
+          "source": "elite-v2.81/history-initialization/candidate.json",
+          "artifact": "elite-v2.81/history-initialization/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.81/history-initialization/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 20,
+            "Spectacular": 40,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "SpeedCap": 0,
+            "ObstructionBonus": 35,
+            "ObstructionRecency": 3,
+            "ObstructionInterval": 0.1,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.82",
+      "selected": "CA072A2537E67ED54B048F6C07EC5CD18F88EBD860C6D0E17666BBEB1BB6F507",
+      "revisions": [
+        {
+          "version": "2.82",
+          "sha256": "CA072A2537E67ED54B048F6C07EC5CD18F88EBD860C6D0E17666BBEB1BB6F507",
+          "revision": "Player settings become defaults; scoring and 2.81 history fix preserved",
+          "source": "elite-v2.82/player-defaults/candidate.json",
+          "artifact": "elite-v2.82/player-defaults/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.82/player-defaults/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": {
+            "Nice": 8,
+            "Amazing": 15,
+            "Spectacular": 38,
+            "AngleWeight": 100,
+            "AngleCap": 30,
+            "SideWeight": 0.003,
+            "DistanceRef": 696.3788452148438,
+            "DistanceCap": 2.5,
+            "Recency": 2,
+            "SpeedCap": 1000,
+            "ObstructionBonus": 200,
+            "ObstructionRecency": 2,
+            "ObstructionInterval": 0.1,
+            "Scale": 1
+          },
+          "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    },
+    {
+      "version": "2.84",
+      "selected": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+      "revisions": [
+        {
+          "version": "2.84",
+          "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+          "revision": "Configurable lightning effects and cooldown hue; resolution-correct hammer ring",
+          "source": "elite-v2.84/lightning-tint/candidate.json",
+          "artifact": "elite-v2.84/lightning-tint/Elite10K-WindowsNoEditor.pak.pending",
+          "installationReceipt": "elite-v2.84/lightning-tint/final-install-verification.json",
+          "status": "Installed server only",
+          "parameters": null,
+          "formula": null,
+          "packageVerified": true,
+          "fullRoundtripVerified": true,
+          "releaseReady": false
+        }
+      ]
+    }
+  ],
+  "independentHud": {
+    "version": "1.35",
+    "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
+    "artifact": "elite10k-hud-v0.1/speed-dimension/hud/Elite10K-HUD-WindowsNoEditor.pak.pending"
+  },
+  "limitations": [
+    "Archived alternative same-version revisions retain package identity and recorded metadata; calculators use the selected final revision.",
+    "Unchanged weapon calculator values are inherited, not newly extracted from bytecode."
+  ]
+}

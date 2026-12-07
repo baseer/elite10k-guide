@@ -1,0 +1,72 @@
+{
+  "recordedInstall": {
+    "version": "2.84",
+    "verified_at": "2026-12-07T15:46:06.9280580-05:00",
+    "scope": "server_only",
+    "server_installed": true,
+    "client_installed": false,
+    "server_restarts": 1,
+    "independent_packages_verified": 15,
+    "public_download_count": 16,
+    "public_download_bytes": 539806325,
+    "live_combo_settings_preserved": true,
+    "live_lightning_and_hammer_verified": true,
+    "live_geometry_cases": 12,
+    "combo_first_order_verified": true,
+    "warmup_inventory_present": true,
+    "targeted_install_verification_passed": true,
+    "runtime_verified": false,
+    "passed": false,
+    "release_ready": false,
+    "fullmatch_verified": false,
+    "fps_verified": false,
+    "user_client_touched": false,
+    "user_preferences_changed": false,
+    "components": [
+      {
+        "component": "weapons",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+        "md5": "686797993B84C1F0C5E27C1978EB0274",
+        "old_sha256": "CA072A2537E67ED54B048F6C07EC5CD18F88EBD860C6D0E17666BBEB1BB6F507"
+      }
+    ]
+  },
+  "source": "elite-v2.84/lightning-tint/final-install-verification.json",
+  "featureChecks": {
+    "packageVerified": true,
+    "fullRoundtripVerified": true,
+    "vmFunctions": 2950,
+    "nativeFunctionReferences": 242,
+    "settings": true,
+    "themes": true,
+    "sharingControls": true,
+    "pageIsolation": true,
+    "beamMuzzleImpactMaterials": true,
+    "cooldownColors": true,
+    "hammerResolutions": [
+      [
+        1280,
+        720
+      ],
+      [
+        1920,
+        1080
+      ],
+      [
+        2560,
+        1440
+      ],
+      [
+        3840,
+        2160
+      ],
+      [
+        3440,
+        1440
+      ]
+    ],
+    "unchangedInheritedPayloads": 2139
+  },
+  "scope": "Preserved isolated feature tests and recorded server-only installation; the guide update runs website checks, not new gameplay tests. Public native join, end-to-end network sharing, full match and FPS are not newly verified."
+}

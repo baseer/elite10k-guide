@@ -1,0 +1,67 @@
+{
+  "recordedInstall": {
+    "version": "2.82",
+    "verified_at": "2026-12-07T14:26:30.7736390-05:00",
+    "scope": "server_only",
+    "server_installed": true,
+    "client_installed": false,
+    "server_restarts": 1,
+    "independent_packages_verified": 14,
+    "public_download_count": 16,
+    "public_download_bytes": 535370156,
+    "live_geometry_cases": 12,
+    "combo_first_order_verified": true,
+    "warmup_inventory_present": true,
+    "targeted_install_verification_passed": true,
+    "runtime_verified": false,
+    "passed": false,
+    "release_ready": false,
+    "fullmatch_verified": false,
+    "fps_verified": false,
+    "user_client_touched": false,
+    "user_preferences_changed": false,
+    "components": [
+      {
+        "component": "weapons",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "CA072A2537E67ED54B048F6C07EC5CD18F88EBD860C6D0E17666BBEB1BB6F507",
+        "md5": "BEC23933F7D09C50BF6639B7C7099654",
+        "old_sha256": "9711B584145E2D045B13F570653605E87243E99F852EF99FC733CA3D804CA50C"
+      },
+      {
+        "component": "combo",
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak",
+        "sha256": "7A247BC1EA023565EE575B5F753F3DC58AF55849C1DE31F1BED3176FB0C4A4FE",
+        "md5": "626104AEB48D0F6683A814D322B8F467",
+        "old_sha256": "93FDC403C586C5D8DF2C8D6FDEDE78D9B6C94BA0A21D69BEE7D913B455E2ECF3"
+      }
+    ]
+  },
+  "defaults": {
+    "dodgeUU": 696.3788452148438,
+    "spectacularMinDodges": 0,
+    "spectacularMinUU": 0,
+    "scores": {
+      "nice": 8,
+      "amazing": 15,
+      "spectacular": 38
+    },
+    "movementDistanceMinDodges": 1,
+    "movementDistanceMaxDodges": 2.5,
+    "angleCap": 30,
+    "speedCap": 1000,
+    "recency": 2,
+    "obstructionBonus": 200,
+    "obstructionRecency": 2,
+    "obstructionInterval": 0.1
+  },
+  "sources": [
+    "elite-v2.82/player-defaults/verification.json",
+    "elite-v2.81/history-initialization/verification.json",
+    "elite-v2.78/obstruction/verification.json",
+    "elite-v2.77/lifetime-speed/verification.json",
+    "elite-v2.76/combo-damage/verification.json"
+  ],
+  "scope": "Server-only installation recorded in preserved receipts; 16 full public downloads matched. Targeted scoring/default/provider checks passed. No new public native join, full match or FPS verification; release_ready false. Other numerical fields inherit v2.30.",
+  "guideEditRunsNewGameplayTests": false
+}

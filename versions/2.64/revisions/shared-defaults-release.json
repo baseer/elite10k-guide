@@ -1,0 +1,14 @@
+{
+  "version": "2.64",
+  "sha256": "1B8ECEB5C7F437DC3151DE7E6056D5BC00260095468D954403B4032564D19450",
+  "revision": "Shared Shock beam/core colors and predicted combo tier enabled by default",
+  "source": "elite-v2.64/shared-defaults/candidate.json",
+  "artifact": "elite-v2.64/shared-defaults/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": "elite-v2.64/shared-defaults/final-install-verification.json",
+  "status": "Installed server only",
+  "parameters": null,
+  "formula": null,
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}

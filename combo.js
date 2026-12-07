@@ -7,7 +7,7 @@ const ShockMath=(()=>{
  const tierForScore=(score,dodges=Infinity)=>(typeof module!=='undefined'&&module.exports?require('./combo-rules.js'):window.ComboRules).tier(score,dodges);
  function rawAtDistance(distance,minimum,outer,falloff=1.5,inner=SharedShockVariants.models.b19.inner,maximum=SharedShockVariants.models.b19.max){const r=Math.max(0,Number(distance)||0);if(r>outer)return 0;if(r<=inner)return maximum;const t=clamp(div(sub(f(r),f(inner)),f(outer-inner)),0,1);return add(f(minimum),mul(f(maximum-minimum),f(Math.pow(sub(f(1),t),falloff))));}
  function calculateRaw(initial,tier='none'){
-  const model=SharedShockVariants.models.elite10k,d=clamp(Number(initial)||model.min,model.min,model.max),t=tiers[tier]||tiers.none,baseExtra=mul(f(model.baseBoost||0),clamp(div(sub(f(210),f(d)),f(170)),0,1)),afterBase=add(f(d),baseExtra),movementExtra=f(t.high),beforeInteger=add(afterBase,movementExtra),final=Math.min(model.max,Math.trunc(add(beforeInteger,f(.0001)))),beforeMovement=Math.min(model.max,Math.trunc(add(afterBase,f(.0001))));
+  const model=SharedShockVariants.models.elite10k,d=clamp(Number(initial)||model.min,model.min,model.max),t=tiers[tier]||tiers.none,baseExtra=mul(f(model.baseBoost||0),clamp(div(sub(f(210),f(d)),f(170)),0,1)),afterBase=add(f(d),baseExtra),movementExtra=f(model.bonuses?.[tier]??t.high),beforeInteger=add(afterBase,movementExtra),final=Math.min(model.max,Math.trunc(add(beforeInteger,f(.0001)))),beforeMovement=Math.min(model.max,Math.trunc(add(afterBase,f(.0001))));
   return {initial:d,baseExtra,afterBase,movementExtra,beforeInteger,final,beforeMovement,capped:beforeInteger>model.max,tier:tiers[tier]?tier:'none'};
  }
  function calculate(distance,tier='none'){

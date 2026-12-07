@@ -2,7 +2,8 @@ const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('ass
 const load=p=>JSON.parse(fs.readFileSync(path.join(__dirname,p),'utf8'));
 const current=load('current-release.json'),d=load('comparison-data.json'),box={window:{}};
 for(const name of ['comparison-data.js','versions-data.js'])vm.runInNewContext(fs.readFileSync(path.join(__dirname,name),'utf8'),box);
-assert.equal(d.packageSha256,current.components.weapons.sha256);
+assert.equal(d.packageSha256,current.latestDocumented.sha256);
+assert.equal(d.version,current.defaultGuideVersion);
 assert.deepStrictEqual(JSON.parse(JSON.stringify(box.window.ELITE_GUIDE)),d);
 assert.deepStrictEqual(JSON.parse(JSON.stringify(box.window.ELITE_VERSIONS[d.version])),d);
 assert.deepStrictEqual(load(`versions/${d.version}/comparison-data.json`),d);
@@ -17,6 +18,6 @@ assert.equal(load('movement-profiles-evidence.json').elite.pakSha256,d.modelProv
 assert.equal(d.modelProvenance.revalidatedForSelectedRelease,false);
 console.log(JSON.stringify({passed:true,version:d.version,sha256:d.packageSha256,componentIdentities:3,synchronizedRepresentations:5}));
 
-assert.equal(current.components.weapons.sha256,load('release-v263-evidence.json').sha256);
-assert.equal(current.components.hud.sha256,load('release-hud-v133-evidence.json').sha256);
+assert.equal(current.components.weapons.sha256,load('release-v284-evidence.json').recordedInstall.components.find(x=>x.component==='weapons').sha256);
+assert.equal(current.components.hud.sha256,load('release-hud-v135-evidence.json').sha256);
 assert.equal(current.releaseReady,false);

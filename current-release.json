@@ -1,22 +1,23 @@
 {
-  "verifiedDate": "2026-12-05",
+  "verifiedDate": "2026-12-07",
   "components": {
     "weapons": {
-      "version": "2.63",
-      "sha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
-      "revision": "Inherited movement-tier combo processing restored; local Shock corpse tints retained",
-      "source": "elite-v2.63/combo-parent/final-install-verification.json",
+      "version": "2.84",
+      "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "recordedRuntimeVerified": true,
-      "recordedRedirectDownloadVerified": true
+      "source": "elite-v2.84/lightning-tint/final-install-verification.json",
+      "revision": "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
+      "recordedRuntimeVerified": false,
+      "recordedRedirectDownloadVerified": true,
+      "recordedTargetedInstallVerified": true
     },
     "hud": {
-      "version": "1.33",
-      "sha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
-      "revision": "Muted creator title, matching settings width and live chat clearance",
+      "version": "1.35",
+      "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "source": "elite10k-hud-v0.1/chat-clearance/final-install-verification.json",
-      "recordedRuntimeVerified": true,
+      "source": "elite10k-hud-v0.1/latest-release.json",
+      "revision": "Horizontal or 3D speed display; default Horizontal",
+      "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
@@ -27,11 +28,20 @@
       "filename": "10K-Movement-WindowsNoEditor.pak",
       "recordedRuntimeVerified": true,
       "recordedRedirectDownloadVerified": true
+    },
+    "combo": {
+      "version": "0.10",
+      "sha256": "7A247BC1EA023565EE575B5F753F3DC58AF55849C1DE31F1BED3176FB0C4A4FE",
+      "filename": "10K-ComboTiers-WindowsNoEditor.pak",
+      "source": "elite-v2.82/player-defaults/final-install-verification.json",
+      "revision": "Player combo defaults",
+      "recordedRuntimeVerified": false,
+      "recordedRedirectDownloadVerified": true
     }
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Installed component identities follow preserved installation receipts. v2.63 combo movement score and tier eligibility checked directly against preserved packaged bytecode; other numerical fields inherit the historical v2.30 model. No new runtime or full-match tests.",
+  "scope": "Latest confirmed server install and documented release v2.84. Release artifacts freshly hash-checked; scoring rules/defaults transcribed from preserved build records. Unrelated numerical models inherit v2.30. No new gameplay tests in this guide update.",
   "calculatorSnapshot": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
@@ -60,14 +70,20 @@
   },
   "releaseReady": false,
   "calculatorScopes": {
-    "comboMovementScore": {
-      "version": "2.63",
-      "verifiedAgainst": "Preserved packaged Blueprint bytecode",
-      "evidence": "combo-v263-bytecode-evidence.json"
+    "comboRules": {
+      "source": "release-v264-v284-evidence.json",
+      "verification": "Preserved build records; guide formula tests only"
     },
     "otherNumericalFields": {
       "inheritedFrom": "2.30",
       "revalidated": false
     }
-  }
+  },
+  "latestDocumented": {
+    "version": "2.84",
+    "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+    "status": "Installed server only",
+    "source": "elite-v2.84/lightning-tint/candidate.json"
+  },
+  "defaultGuideVersion": "2.84"
 }

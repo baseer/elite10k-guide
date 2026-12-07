@@ -1,7 +1,7 @@
 const fs=require('fs'),p=require('path'),vm=require('vm'),assert=require('assert');
 const root=__dirname,box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(root,'versions-data.js'),'utf8'),box);
 const versions=box.window.ELITE_VERSIONS,history=require('./release-history.js');let cases=0;
-assert.equal(Object.keys(versions).length,106);assert.equal(Object.keys(versions)[0],'1.57');assert.equal(Object.keys(versions).at(-1),'2.63');
+assert.equal(Object.keys(versions).length,126);assert.equal(Object.keys(versions)[0],'1.57');assert.equal(Object.keys(versions).at(-1),'2.84');
 for(const [v,d] of Object.entries(versions)){
  const m=d.model,c=m.combo;
  assert.equal(d.weapons.length,12);assert.equal(d.shared.length,3);assert(/^[A-F0-9]{64}$/.test(d.packageSha256));
@@ -9,7 +9,7 @@ for(const [v,d] of Object.entries(versions)){
  for(const w of [...d.weapons,...d.shared]){assert(w.notes.length);for(const r of w.rows){assert(r.label&&r.elite&&r.b19,v+' '+w.id+' '+r.label);for(const col of w.comparisonColumns||[])assert(r[col.key],v+' '+w.id+' '+col.key);}}
  const variants=require('./shock-variants.js');Object.assign(variants.models.elite10k,c);variants.models.elite10k.name='Elite10K v'+v;
  const ctx={module:{exports:{}},require:()=>variants};vm.runInNewContext(fs.readFileSync(p.join(root,'combo.js'),'utf8'),ctx);const math=ctx.module.exports;
- for(let dist=0;dist<=550;dist+=.25)for(const [tier,bonus]of [['none',0],['nice',10],['amazing',15],['spectacular',20]]){
+ for(let dist=0;dist<=550;dist+=.25)for(const [tier,bonus]of Object.entries({none:0,nice:10,amazing:15,spectacular:20,...c.bonuses})){
   const r=math.calculate(dist,tier),raw=dist>c.outer?0:dist<=c.inner?c.max:c.min+(c.max-c.min)*(1-(dist-c.inner)/(c.outer-c.inner))**c.falloff;
   const expected=dist>c.outer?0:Math.min(210,Math.trunc(raw+(c.baseBoost||0)*Math.max(0,Math.min(1,(210-raw)/170))+bonus+.0001));
   assert(Math.abs(r.raw-raw)<.0001,v+' raw '+dist);assert(Math.abs(r.final-expected)<=1,v+' final '+dist);assert(r.final>=0&&r.final<=210);if(dist>c.outer)assert.equal(r.final,0);cases++;
@@ -43,7 +43,7 @@ for(const allowance of [0,5,7.5,10,15]){
 }
 assert.equal(Math.round(bodyGeometry(10).frontArea),21454);
 assert.equal(Math.round(bodyGeometry(10).surfaceArea),74142);
-console.log('PASS',cases,'release-model cases, 106 snapshots, body area geometry, rifle-column completeness, historical revisions and boundaries.');
+console.log('PASS',cases,'release-model cases, 126 snapshots, body area geometry, rifle-column completeness, historical revisions and boundaries.');
 fs.writeFileSync(p.join(root,'versions/verification.json'),JSON.stringify({passed:true,cases,versions:Object.keys(versions).length,releaseHashesVerified:true,normalV160RevisionVerified:true,diagnosticLightningV176Excluded:true,headshotScalesVerified:true,latestV182RevisionVerified:true,latestV183RevisionVerified:true},null,2)+'\n');
 
 assert.equal(versions['1.85'].model.hammer.shieldLifetime,.75);assert.equal(versions['1.84'].model.hammer.shieldLifetime,.5);assert.equal(versions['1.85'].packageSha256,'D4B1B5F6F89B53304631E1BCE47B6FF9E5003D2D175F86126FBC353245F0BF0D');

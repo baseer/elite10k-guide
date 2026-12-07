@@ -1,5 +1,5 @@
 {
-  "version": "2.63",
+  "version": "2.84",
   "weapons": [
     {
       "id": "shock",
@@ -16,7 +16,7 @@
         {
           "label": "Movement damage bonuses",
           "b19": "None",
-          "elite": "Nice +10 / Amazing +15 / Spectacular +20 damage",
+          "elite": "Nice +10 / Amazing +20 / Spectacular +30 damage",
           "note": "Constant eligible own-core additions to raw damage, capped at 210."
         },
         {
@@ -88,20 +88,43 @@
         {
           "label": "Spectacular minimum separation",
           "b19": "Native award rules",
-          "elite": "None; movement score 40+ qualifies",
-          "note": "Separation contributes to movement score, not a separate tier gate. One reference dodge is 696.378845 UU; distance factor is clamped to 1–2.5."
+          "elite": "No separate minimum; score 38+",
+          "note": "Use the release-specific scoring model, thresholds and saved server settings."
+        },
+        {
+          "label": "Combo scoring model",
+          "b19": "Native award rules",
+          "elite": "obstruction-lifetime",
+          "note": "Documented package defaults; saved server settings can differ."
+        },
+        {
+          "label": "Movement tier thresholds",
+          "b19": "Native award rules",
+          "elite": "8 / 15 / 38",
+          "note": "Documented package defaults; saved server settings can differ."
+        },
+        {
+          "label": "Shock beam/core color sharing",
+          "b19": "Native award rules",
+          "elite": "Default On",
+          "note": "Documented package defaults; saved server settings can differ."
+        },
+        {
+          "label": "Predicted tier readiness",
+          "b19": "Native award rules",
+          "elite": "Native equipped-weapon earliest-fire deadline",
+          "note": "Documented package defaults; saved server settings can differ."
         }
       ],
       "notes": [
         "Raw combo damage ranges from 50 to 210 within 390 UU, with full damage inside 77 UU and falloff exponent 1.5.",
-        "No separate base boost is applied.",
-        "Own-core movement adds Nice +10, Amazing +15 or Spectacular +20, with a 210 cap. A foreign core receives no movement bonus.",
-        "Core interval 0.49451 s; switching multiplier 0.15.",
-        "Own-core notices use confirmed enemy health/armor loss. Credited kills show red, confirmed damage yellow, and live no-damage notices are suppressed.",
-        "Foreign-core notice: Anticombo!.",
-        "Spectacular requires movement score 40 or more, with no separate shooter-to-core separation minimum. The distance factor scales smoothly from 1× to 2.5×.",
-        "Predicted combo tier remains available for training. Custom Shock beam/core colors and their sharing switches were removed; those effects use their defaults. Combo-tier colors remain configurable.",
-        "The final-ammo Shock fix restores a missing beam after hitting a core and switching away, using the exact owned rifle. Existing crash-safe recovery is retained."
+        "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
+        "Own-core bonuses: +10/+20/+30; cap 210. Foreign cores receive no movement bonus.",
+        "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+        "Normalized lifetime-weighted 3D player-perpendicular speed",
+        "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81.",
+        "Victim distance from the explosion controls radial damage separately. Historical angular/area models are documented here; the classic movement explorer is unavailable for those releases.",
+        "Shared Shock beam/core colors and predicted tiers default on; personal overrides remain separate."
       ],
       "lab": "shock"
     },
@@ -1330,6 +1353,42 @@
           "b19": "800 UU · native chain",
           "elite": "800 UU from hit location",
           "note": "Nearby eligible targets must pass the native visibility and target checks. This is charged chain damage, not a conventional explosive splash profile. The radius is unchanged by headshot removal."
+        },
+        {
+          "label": "Lightning effect hue defaults",
+          "b19": "Native award rules",
+          "elite": "Beam 0° / Impact 0° / Share On",
+          "note": "0 preserves authored colors; 1–360 selects a hue, with 360 red. Rifle body unchanged.",
+          "stock": "Not documented for this profile",
+          "utplus": "Not documented for this profile",
+          "ncp": "Not documented for this profile"
+        },
+        {
+          "label": "Lightning team themes",
+          "b19": "Native award rules",
+          "elite": "Configurable Standard / Red / Blue banks",
+          "note": "Documented package defaults; saved server settings can differ.",
+          "stock": "Not documented for this profile",
+          "utplus": "Not documented for this profile",
+          "ncp": "Not documented for this profile"
+        },
+        {
+          "label": "Lightning cooldown hue",
+          "b19": "Native award rules",
+          "elite": "Follows selected beam hue",
+          "note": "Documented package defaults; saved server settings can differ.",
+          "stock": "Not documented for this profile",
+          "utplus": "Not documented for this profile",
+          "ncp": "Not documented for this profile"
+        },
+        {
+          "label": "Release status",
+          "b19": "Native award rules",
+          "elite": "Installed server only",
+          "note": "Documented package defaults; saved server settings can differ.",
+          "stock": "Not documented for this profile",
+          "utplus": "Not documented for this profile",
+          "ncp": "Not documented for this profile"
         }
       ],
       "notes": [
@@ -1337,7 +1396,8 @@
         "All four existing headshot radius multipliers are zero. This disables the separate native head-sphere acceptance test; it does not shrink the body capsule or the 10-UU shot trace.",
         "Charge timing and native chain damage are preserved. Charged chaining searches up to 800 UU from the hit location (about 1.14 of the 700-UU tuning dodge distances); visibility and native eligibility still matter.",
         "The area effect is charged chain damage to nearby targets, rather than ordinary explosive splash. Removing headshots does not remove charging or the charged body-damage bonus.",
-        "Earlier releases shown in the version selector can still have charged Lightning headshots. This installed v2.0 revision uses zero headshot scales."
+        "Earlier releases shown in the version selector can still have charged Lightning headshots. This installed v2.0 revision uses zero headshot scales.",
+        "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved."
       ],
       "lab": null,
       "comparisonColumns": [
@@ -1435,6 +1495,12 @@
           "b19": "0.50 s",
           "elite": "0.75 s",
           "note": "Lifetime of each shield in game seconds. Secondary refire remains 0.66 s."
+        },
+        {
+          "label": "Charge ring sizing",
+          "b19": "Native award rules",
+          "elite": "Resolution-correct screen-space sizing",
+          "note": "Preserved Hammer charge and damage rules."
         }
       ],
       "notes": [
@@ -1924,7 +1990,8 @@
         "If 10kSettings is unrecognized, equip a 10K weapon or use the updated 10K HUD. B19/stock weapons do not provide the 10K weapon command. The visible version number alone does not distinguish early and final v1.98 packages.",
         "Preferences use Saved/Config/Mod.ini under [Elite10K.Settings]. Default-valued keys are removed individually so future defaults are followed; old .sav settings are ignored. Apply verifies saved values before changing live effects.",
         "The switch pill and clickable button now share position (480,344) and size 96×36; this fixes the prior 260-unit hit-target offset.",
-        "The final pulse correction changes only seven halo materials; all settled body materials are byte-identical. Verified with 168 native real-mesh captures and six actual behindview switches. Scene lighting and bloom still participate in normal additive composition."
+        "The final pulse correction changes only seven halo materials; all settled body materials are byte-identical. Verified with 168 native real-mesh captures and six actual behindview switches. Scene lighting and bloom still participate in normal additive composition.",
+        "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved."
       ],
       "lab": null
     },
@@ -1937,14 +2004,14 @@
         {
           "label": "Weapons compared",
           "b19": "Original Elite Weapons B19",
-          "elite": "Elite10K v2.63",
-          "note": "v2.63 combo scoring and eligibility checked against preserved packaged bytecode. Other comparison values retain the inherited v2.30 model."
+          "elite": "Elite10K v2.84",
+          "note": "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification."
         },
         {
           "label": "Optional full-screen HUD",
           "b19": "B19 / stock HUD",
-          "elite": "Elite10K HUD v1.33 · independent companion",
-          "note": "Muted creator title and chat clearance. Cross-map persistence is not installed."
+          "elite": "Elite10K HUD v1.35 · independent companion",
+          "note": "Horizontal (X/Y) or 3D (X/Y/Z) speed display; default Horizontal."
         },
         {
           "label": "Damage examples",
@@ -1966,25 +2033,19 @@
         }
       ],
       "notes": [
-        "Preserved weapons artifact SHA256: BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133.",
-        "Original Elite B19 remains the authoritative comparison reference. Optional HUD and native client DLL are separate releases.",
-        "Server weapon replacements are separate from package defaults and are not part of the release balance shown here.",
-        "Optional HUD v1.25 shows Elite10K settings and game-speed panels while the scoreboard is open during warm-up, the pre-match Start Match screen, normal play and overtime. Intro, countdown, loading, intermission and post-match screens remain hidden; hidden click targets collapse immediately.",
-        "Elite10K settings uses the cyan sliders icon, sharp native weapon-name font rendering and equal 32-unit panel gaps. Both shortcuts have a brighter cyan pressed state without content movement. The speed heading requires the separate dynamic game-speed mutator and replaces its previous dialog with one fresh dialog.",
-        "2.30 includes the tabbed Custom weapon effects menu, independent Weapon switch colors tabs, three-way explicit preferences, prominent dirty asterisks, live previews without redundant captions, default Shock beam/core effects and retained training prediction.",
-        "v2.63: Nice 8+, Amazing 20+, Spectacular 40+. Shooter-to-core separation scales the angle-plus-speed score from 1× to 2.5×; there is no separate minimum separation for Spectacular. Combo processing and local corpse tints are restored/preserved. Other numerical fields retain their inherited model."
+        "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification."
       ],
       "lab": null
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "BC9D789976BF5EE0F0E38F53D309AA6DAFBE50C82EB541D661E2F8F225190133",
-  "verifiedDate": "2026-12-05",
-  "assumptions": "v2.63 combo movement scoring and tier eligibility checked against preserved packaged Blueprint bytecode. Other numerical fields inherit v2.30 and remain outside this check. Times are game seconds; damage examples exclude armor, amplification and network effects.",
-  "hudVersion": "1.33",
-  "hudPackageSha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
+  "packageSha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+  "verifiedDate": "2026-12-07",
+  "assumptions": "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification.",
+  "hudVersion": "1.35",
+  "hudPackageSha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
   "shockVariantData": "shock-variants.js",
-  "revision": "Restore inherited movement-tier combo explosion path; preserve local corpse tints",
+  "revision": "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
   "model": {
     "combo": {
       "max": 210,
@@ -1992,7 +2053,12 @@
       "inner": 77,
       "outer": 390,
       "falloff": 1.5,
-      "baseBoost": 0
+      "baseBoost": 0,
+      "bonuses": {
+        "nice": 10,
+        "amazing": 20,
+        "spectacular": 30
+      }
     },
     "trace": 10,
     "shockInterval": 0.49451,
@@ -2278,18 +2344,60 @@
       "spectacularMinUU": 0,
       "scores": {
         "nice": 8,
-        "amazing": 20,
-        "spectacular": 40
+        "amazing": 15,
+        "spectacular": 38
       },
       "movementDistanceMinDodges": 1,
-      "movementDistanceMaxDodges": 2.5
+      "movementDistanceMaxDodges": 2.5,
+      "angleCap": 30,
+      "speedCap": 1000,
+      "angleWeight": 100,
+      "sideWeight": 0.003,
+      "scale": 1,
+      "obstructionBonus": 200
+    },
+    "comboRelease": {
+      "family": "obstruction-lifetime",
+      "parameters": {
+        "Nice": 8,
+        "Amazing": 15,
+        "Spectacular": 38,
+        "AngleWeight": 100,
+        "AngleCap": 30,
+        "SideWeight": 0.003,
+        "DistanceRef": 696.3788452148438,
+        "DistanceCap": 2.5,
+        "Recency": 2,
+        "SpeedCap": 1000,
+        "ObstructionBonus": 200,
+        "ObstructionRecency": 2,
+        "ObstructionInterval": 0.1,
+        "Scale": 1
+      },
+      "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+      "bonuses": {
+        "nice": 10,
+        "amazing": 20,
+        "spectacular": 30
+      },
+      "interactive": true,
+      "speedMeaning": "Normalized lifetime-weighted 3D player-perpendicular speed",
+      "knownLimitations": "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81."
     }
   },
   "releaseSource": {
-    "receipt": "elite-v2.63/combo-parent/final-install-verification.json",
-    "artifact": "elite-v2.63/combo-parent/Elite10K-WindowsNoEditor.pak.pending",
-    "verification": "Artifact SHA256 freshly verified against preserved release record. Numerical model inherited, not newly extracted or gameplay-tested.",
-    "recordedRuntimeVerified": true
+    "version": "2.84",
+    "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+    "revision": "Configurable lightning effects and cooldown hue; resolution-correct hammer ring",
+    "source": "elite-v2.84/lightning-tint/candidate.json",
+    "artifact": "elite-v2.84/lightning-tint/Elite10K-WindowsNoEditor.pak.pending",
+    "installationReceipt": "elite-v2.84/lightning-tint/final-install-verification.json",
+    "status": "Installed server only",
+    "parameters": null,
+    "formula": null,
+    "packageVerified": true,
+    "fullRoundtripVerified": true,
+    "releaseReady": false
   },
   "comboMovement": {
     "id": "combo-movement",
@@ -2297,33 +2405,150 @@
     "rows": [
       {
         "label": "Movement tier thresholds",
-        "b19": "Standard UT combo awards (no damage bonus)",
-        "elite": "8 / 20 / 40",
-        "note": "Nice: 8 to below 20; Amazing: 20 to below 40; Spectacular: 40 or more."
-      },
-      {
-        "label": "Airborne score weighting",
-        "b19": "Speed weighting: 5 in air / 3 on ground",
-        "elite": "3 on ground and in air",
-        "note": "Controls the sideways-speed contribution to combo scoring."
-      },
-      {
-        "label": "Spectacular minimum separation",
         "b19": "Native award rules",
-        "elite": "None; movement score 40+ qualifies",
-        "note": "Separation contributes to movement score, not a separate tier gate. One reference dodge is 696.378845 UU; distance factor is clamped to 1–2.5."
+        "elite": "8 / 15 / 38",
+        "note": "Documented package defaults; saved server settings can differ."
       },
       {
-        "label": "Shooter-to-core distance multiplier",
+        "label": "Scoring model",
         "b19": "Native award rules",
-        "elite": "clamp(separation / 696.378845 UU, 1, 2.5)",
-        "note": "1× through one reference dodge; 2× at two; 2.5× from 2.5 onward (about 1,740.947 UU). Separation is measured in 3D at detonation."
+        "elite": "obstruction-lifetime",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Scoring formula",
+        "b19": "Native award rules",
+        "elite": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Movement damage bonuses",
+        "b19": "Native award rules",
+        "elite": "Nice +10 / Amazing +20 / Spectacular +30",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Nice",
+        "b19": "Native award rules",
+        "elite": "8",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Amazing",
+        "b19": "Native award rules",
+        "elite": "15",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Spectacular",
+        "b19": "Native award rules",
+        "elite": "38",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "AngleWeight",
+        "b19": "Native award rules",
+        "elite": "100",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "AngleCap",
+        "b19": "Native award rules",
+        "elite": "30",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "SideWeight",
+        "b19": "Native award rules",
+        "elite": "0.003",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "DistanceRef",
+        "b19": "Native award rules",
+        "elite": "696.3788452148438",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "DistanceCap",
+        "b19": "Native award rules",
+        "elite": "2.5",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Recency",
+        "b19": "Native award rules",
+        "elite": "2",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "SpeedCap",
+        "b19": "Native award rules",
+        "elite": "1000",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "ObstructionBonus",
+        "b19": "Native award rules",
+        "elite": "200",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "ObstructionRecency",
+        "b19": "Native award rules",
+        "elite": "2",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "ObstructionInterval",
+        "b19": "Native award rules",
+        "elite": "0.1",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Scale",
+        "b19": "Native award rules",
+        "elite": "1",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Diagnostic combo HUD",
+        "b19": "Native award rules",
+        "elite": "Personal On / Off / Default (Off)",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Diagnostic hold / fade",
+        "b19": "Native award rules",
+        "elite": "8 s / 2 s",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Obstruction bonus range",
+        "b19": "Native award rules",
+        "elite": "0–200%",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Visibility sampling",
+        "b19": "Native award rules",
+        "elite": "25 collision samples; any clear sample means visible",
+        "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Initial visible/stationary history",
+        "b19": "Native award rules",
+        "elite": "Corrected to exactly zero",
+        "note": "Documented package defaults; saved server settings can differ."
       }
     ],
     "notes": [
-      "Score = (100 × (1 − cos θ) + 3 × sideways speed / 1000) × clamp(shooter-to-core separation / 696.378845 UU, 1, 2.5).",
-      "Sideways speed is velocity perpendicular to core flight, with the same weighting on the ground and in the air. Separation is current 3D distance at detonation, not distance traveled or a count of dodge inputs.",
-      "Nice requires 8 points, Amazing 20, Spectacular 40. No separate shooter-to-core separation minimum applies. Victim distance from the blast controls radial damage separately."
+      "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
+      "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+      "Normalized lifetime-weighted 3D player-perpendicular speed",
+      "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81.",
+      "Victim distance from the explosion controls radial damage separately. Historical angular/area models are documented here; the classic movement explorer is unavailable for those releases.",
+      "For lifetime T and recency R: mean = [I0 + (R−1)*I1/T] / [T*(1+R)/2], with I0 = integral(value dt), I1 = integral(t*value dt). Movement and obstruction have separate means. Speed is 3D player velocity perpendicular to core flight. Zero-duration speed uses the instantaneous fallback; invalid stopped cores score zero."
     ]
   },
   "localOptions": [
@@ -2389,10 +2614,24 @@
       "range": "On / Off / Default (resolved value)",
       "default": "Default follows the package default",
       "note": "Explicit On or Off stays explicit even when it matches today’s default. Large white asterisks mark tabs with pending changes. Apply saves; Close becomes Discard while edits are pending. Discard or Escape leaves saved settings unchanged."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Diagnostic combo scoring",
+      "range": "On / Off / Default (Off)",
+      "default": "Off",
+      "note": "Personal owner-only latest report; 8-second hold and 2-second fade."
+    },
+    {
+      "command": "10kSettings",
+      "name": "HUD speed dimension",
+      "range": "Horizontal (X/Y) / 3D (X/Y/Z) / Default (Horizontal)",
+      "default": "Horizontal",
+      "note": "Personal display choice below speed scale; Apply saves and Discard preserves the existing setting. Separate HUD v1.35."
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.63: Nice 8+, Amazing 20+, Spectacular 40+. Shooter-to-core separation scales the angle-plus-speed score from 1× to 2.5×; there is no separate minimum separation for Spectacular. Combo processing and local corpse tints are restored/preserved. Other numerical fields retain their inherited model.",
+  "releaseNotice": "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2400,12 +2639,12 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "1.33",
-      "sha256": "A981E33C99C0EF2D48ABF9D7544DAE1B5EAE9457BE2AE66B84B443B091AF294C",
-      "revision": "Muted creator title, matching settings width and live chat clearance",
+      "version": "1.35",
+      "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "source": "elite10k-hud-v0.1/chat-clearance/final-install-verification.json",
-      "recordedRuntimeVerified": true,
+      "source": "elite10k-hud-v0.1/latest-release.json",
+      "revision": "Horizontal or 3D speed display; default Horizontal",
+      "recordedRuntimeVerified": false,
       "recordedRedirectDownloadVerified": true
     },
     "movement": {
@@ -2423,10 +2662,11 @@
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
     "revalidatedForSelectedRelease": false,
-    "verifiedScopes": [
-      "comboMovementScore",
-      "comboTierEligibility"
+    "documentedScopes": [
+      "releaseIdentity",
+      "comboRulesAndDefaults"
     ],
-    "evidence": "combo-v263-bytecode-evidence.json"
-  }
+    "evidence": "release-v264-v284-evidence.json"
+  },
+  "releaseStatus": "Installed server only"
 }

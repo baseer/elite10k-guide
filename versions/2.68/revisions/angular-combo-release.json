@@ -1,0 +1,14 @@
+{
+  "version": "2.68",
+  "sha256": "C0C56E73A3F672CBD5ED0D1388799714E364F9A61221F1D25CAC11558EE5E58C",
+  "revision": "Shared angular speed / projected hittable area algorithm for authoritative combos, local beam awards and predicted core tiers",
+  "source": "elite-v2.68/angular-combo/candidate.json",
+  "artifact": "elite-v2.68/angular-combo/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": "elite-v2.68/angular-combo/final-install-verification.json",
+  "status": "Installed server only",
+  "parameters": null,
+  "formula": null,
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}

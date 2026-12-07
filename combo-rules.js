@@ -4,8 +4,9 @@
  const thresholds=(rules=selected())=>({nice:8,amazing:20,spectacular:32,...rules?.scores});
  const distanceFactor=(dodges,rules=selected())=>Math.max(rules?.movementDistanceMinDodges??1,Math.min(rules?.movementDistanceMaxDodges??2,dodges));
  const api={thresholds,distanceFactor,
-  movement(angle,speed,dodges,rules=selected()){
-   return (100*(1-Math.cos(angle*Math.PI/180))+3*speed/1000)*distanceFactor(dodges,rules);
+  movement(angle,speed,dodges,rules=selected(),hidden=0){
+   const a=Math.min(angle,rules?.angleCap??180),v=rules?.speedCap>0?Math.min(speed,rules.speedCap):speed;
+   return (rules?.scale??1)*((rules?.angleWeight??100)*(1-Math.cos(a*Math.PI/180))+(rules?.sideWeight??.003)*v)*distanceFactor(dodges,rules)*(1+(rules?.obstructionBonus??0)/100*Math.max(0,Math.min(1,hidden)));
   },
   tier(score,dodges=Infinity,rules=selected()){
    const scores=thresholds(rules);

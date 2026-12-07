@@ -1,0 +1,24 @@
+{
+  "version": "2.76",
+  "sha256": "40CEEA1C3146CC0D842BAE71B6C577CEAD2235416A7D90DCFD0160C1E45F44F2",
+  "revision": "angle cap",
+  "source": "elite-v2.76/angle-cap/candidate.json",
+  "artifact": "elite-v2.76/angle-cap/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": "elite-v2.76/angle-cap/final-install-verification.json",
+  "status": "Installed server only",
+  "parameters": {
+    "Nice": 8,
+    "Amazing": 20,
+    "Spectacular": 40,
+    "AngleWeight": 100,
+    "AngleCap": 30,
+    "SideWeight": 0.003,
+    "DistanceRef": 696.3788452148438,
+    "DistanceCap": 2.5,
+    "Scale": 1
+  },
+  "formula": "Scale * [AngleWeight*(1-cos(min(theta,AngleCap))) + SideWeight*perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}

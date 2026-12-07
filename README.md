@@ -1,66 +1,26 @@
-v2.63 combo scoring corrected: thresholds 8/20/40, 1–2.5× distance factor, no separate minimum separation. Verified against preserved v2.63 bytecode; see combo-v263-bytecode-evidence.json. Other inherited numerical fields remain outside that check. Earlier notes below are historical.
-
-Archive coverage: 106 selectable versions, including every v2.0–v2.63 release. Newly restored entries use freshly hash-checked artifacts and preserved receipts; modelProvenance identifies inherited calculator data, explicitly disclosed on every section. All 57 previously published snapshots are preserved.
-
-v2.63 is selectable and the default guide version. Its numerical model explicitly inherits v2.30 without new gameplay validation; all 57 prior snapshots remain unchanged.
-
-Latest installed status (2026-12-05): weapons v2.63, optional HUD v1.33, movement v0.1. See current-release.json and the v263/HUD-v133 evidence. Calculators retain the historical v2.30 snapshot; earlier descriptions below concern that model. Cross-map creator persistence is investigation-only, not installed.
-
 # Elite10K field guide
 
-Authoritative public site: https://baseer.github.io/elite10k-guide/.
-Development repository: https://github.com/baseer/Elite10K (private).
+Public site: https://baseer.github.io/elite10k-guide/. Development repository: https://github.com/baseer/Elite10K.
 
-Current data tracks **weapons v2.30**, **optional HUD v2.30**, and separate
-**movement settings v0.1**. Weapons SHA256:
-`32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F`.
-Flak ball speeds are 3,055 / 6,467.2 UU/s (94% B19); normal rocket speeds are
-2,960 / 4,810 UU/s (92.5% B19). Movement package defaults remain initial
-56,000 / normal 5,000 / transition 200 / braking 2,080; server overrides vary.
-See current-release.json for separate component identities and verification scope.
+The guide defaults to **weapons v2.84**, the latest recorded server-only install on December 7, 2026. Independent companions remain **HUD v1.35**, **Combo Tiers v0.10**, and **movement v0.1**. Component identities and verification limits are in current-release.json; v2.84 installation/feature evidence is in release-v284-evidence.json. This website update does not install or test the game.
 
-New contributors and agents: read AGENTS.md and [onboarding](docs/ONBOARDING.md).
-The mod repository provides package reconstruction, editor setup and current
-recipe/source locations. This repository owns the static guide and publication.
+There are **126 selectable versions**. Every release from v2.64 through v2.82 and v2.84 is included; v2.83 is omitted by request. All 106 previously published snapshots are unchanged. Alternative same-version builds are retained under versions/VERSION/revisions and indexed in release-v264-v284-evidence.json. Earlier README notes are preserved in docs/README-before-v284.md.
+
+v2.84 adds configurable Lightning beam/muzzle and independent impact hues, Standard/Red/Blue banks and sharing controls; the cooldown follows beam hue. Hue 0 preserves authored colors and 360 is red. The Hammer charge ring retains consistent proportions across resolutions. Rifle body, combo scoring and damage are preserved.
+
+The current combo defaults are Nice 8+, Amazing 15+, Spectacular 38+, with +10/+20/+30 eligible own-core damage. Angle points cap at 30°, normalized lifetime-weighted perpendicular speed caps at 1000 UU/s, and weighted fully-hidden history can add up to 200%; movement and obstruction recency default to 2. Saved server settings can override defaults. Visibility uses collision samples rather than shader opacity. The explorer accepts already weighted lifetime means. Historical angular/area releases document their own rules and disable the classic movement explorer; their damage calculator accepts a known score. Unchanged weapon models inherit v2.30 and are explicitly outside this edit's gameplay validation.
+
+Read AGENTS.md and docs/ONBOARDING.md before editing. After data changes run:
 
 ```powershell
 node verify-history.cjs
 node verify-movement.cjs
 node verify-neutral-gap.cjs
 node verify-current-release.cjs
-python -m http.server 8000
+node verify-release-archive.cjs
+node verify-archive-browser.cjs
 ```
 
-Visit http://localhost:8000/. No frontend build or npm installation is required
-for these numerical checks. Browser checks use separately installed Playwright:
-`node verify-current-browser.cjs http://localhost:8000/`.
+The browser check uses Playwright and Edge on Windows. Set PLAYWRIGHT_MODULE when Playwright is installed outside the checkout. It serves its own local HTTP preview, checks all newly added versions at desktop/mobile widths, and saves screenshots and archive-browser-verification.json. To check the deployed site, pass its URL as the first argument.
 
-The archive covers 57 weapons releases from v1.57 through v2.30. Version labels
-retain game spelling (v1.6, v1.7, v1.8 and v2.0). Historical same-version
-revisions are preserved under versions/VERSION/revisions. This update preserves
-all 47 pre-v2.05 snapshots unchanged and archives the previous v2.05 speed revision.
-
-comparison-data.json and its JS wrapper contain current defaults; versions-data.js
-supplies selected models; versions/releases.json indexes provenance and parameters.
-See docs/ONBOARDING.md for the complete source map and synchronized-data workflow.
-Native Flak decay uses age: distance figures assume constant speed and are not
-accumulated flight-distance measurements. Runtime claims follow recorded release
-receipts; this site update does not run new game tests or a full source recook.
-
-Sections have real directory entry points generated by `node build-routes.cjs`
-from index.html. Regenerate them after root-shell changes. Relative base paths
-support both local preview and the /elite10k-guide/ GitHub Pages prefix. Tools
-preserve their inputs and selected profiles in shareable URLs; test that behavior
-when changing navigation. GitHub Pages publishes main. Check the Pages build
-and live content after an authorized push.
-
-Earlier detailed update notes are preserved in docs/HISTORICAL_NOTES.md. The old
-chatgpt.site deployment and old test counts there are historical provenance.
-
-Final v2.05 rocket-ring default opacity is 0.925 (92.5%); existing saved custom opacity values remain local preferences.
-
-v2.08 reduces Sniper headshots to 125 while retaining 70 body damage. v2.07 inherits the native 200 UU/s threshold; v2.06 sets Stinger hue237.5 and Shock hue190/brightness1×. Current HUD v2.30 includes the polished Elite10K settings shortcut and warm-up/ready-screen scoreboard panels. See release-v208-evidence.json for verification limits.
-
-Archived v2.13 includes the Bullseye/Precise lethal settlement fix, 1,750-UU maximum-strength direct/splash eligibility, unchanged combo bonuses, Stinger recovery 0.45 s and ammo 50/120/200, zero Flak-primary/Bio momentum, and ground-dodge delay 0.125 s. See release-v213-evidence.json. All 51 prior snapshots remain unchanged.
-
-Current installed weapons v2.30 is recorded in release-v230-evidence.json. Spectacular requires score 32+ and separation of at least two reference dodges. The release uses the tabbed Custom weapon effects and independent Weapon switch colors UI; Shock beam/core are defaults and training prediction remains. Prior snapshots stay unchanged. Numerical fields outside this targeted update inherit the earlier guide model.
+After index.html changes run node build-routes.cjs and commit generated section entry points. Keep relative paths compatible with /elite10k-guide/. GitHub Pages publishes main; verify the deployment and live content after a push, then sync the development repository's guide/dist mirror with the guide commit and per-file hashes. Full-match, FPS, new native public-join and exhaustive network checks remain unverified; release readiness remains false.

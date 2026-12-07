@@ -1,0 +1,14 @@
+{
+  "version": "2.70",
+  "sha256": "C9F4BA0ABBB68C2C7EDBBE759A5551F1258AF7A2AEABDD70E779670AE607B672",
+  "revision": "Shared half-second angular-speed and diagonalness averages; P1–1.5",
+  "source": "elite-v2.70/movement-history/candidate.json",
+  "artifact": "elite-v2.70/movement-history/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": "elite-v2.70/movement-history/final-install-verification.json",
+  "status": "Installed server only",
+  "parameters": null,
+  "formula": null,
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}

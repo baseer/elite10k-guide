@@ -1,0 +1,14 @@
+{
+  "version": "2.68",
+  "sha256": "11DF2A7B2451511ADB50CF246DE9F27FFF99EBEF7F6A5F163D7CBEAC2525F9F3",
+  "revision": "Same v2.68: shared angular speed divided by projected clickable diameter, removing the unbounded distance reward",
+  "source": "elite-v2.68/diameter-combo/candidate.json",
+  "artifact": "elite-v2.68/diameter-combo/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": "elite-v2.68/diameter-combo/final-install-verification.json",
+  "status": "Installed server only",
+  "parameters": null,
+  "formula": null,
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}

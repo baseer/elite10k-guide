@@ -34,7 +34,7 @@ window.GuideURL=(()=>{
   for(const [key,param]of Object.entries(customParams))put(param,state.custom[key],defaults.custom[key]);
   write(values);
  }
- function comboScoring(){if(section()!=='combo')return;const params=new URLSearchParams(location.search);if(['angle','side-speed','separation'].some(k=>params.has(k)))document.getElementById('movement-info').open=true;for(const key of ['angle','side-speed','separation']){const n=document.getElementById(key+'-number'),s=document.getElementById(key+'-slider');if(!n||!s)continue;const v=number(key,+s.min,+s.max,+s.value);s.value=v;s.dispatchEvent(new Event('input'));for(const input of [n,s])input.addEventListener('input',()=>write({[key]:s.value}));}}
+ function comboScoring(){if(section()!=='combo')return;const params=new URLSearchParams(location.search);if(['angle','side-speed','separation','hidden'].some(k=>params.has(k)))document.getElementById('movement-info').open=true;for(const key of ['angle','side-speed','separation','hidden']){const n=document.getElementById(key+'-number'),s=document.getElementById(key+'-slider');if(!n||!s)continue;const v=number(key,+s.min,+s.max,+s.value);s.value=v;s.dispatchEvent(new Event('input'));for(const input of [n,s])input.addEventListener('input',()=>write({[key]:s.value}));}}
  function headingLinks(){
   for(const h of document.querySelectorAll('#main h2,#main h3,#main h4,#main details > summary')){
    if(h.closest('a'))continue;

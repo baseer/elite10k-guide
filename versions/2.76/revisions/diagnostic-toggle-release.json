@@ -1,0 +1,23 @@
+{
+  "version": "2.76",
+  "sha256": "0CAAFB4D2E18CB6025BF473ACCD32E85249FEF1F186E242F43CBB507B30023B5",
+  "revision": "diagnostic toggle",
+  "source": "elite-v2.76/diagnostic-toggle/candidate.json",
+  "artifact": "elite-v2.76/diagnostic-toggle/Elite10K-WindowsNoEditor.pak.pending",
+  "installationReceipt": null,
+  "status": "Staged only; not installed",
+  "parameters": {
+    "Nice": 8,
+    "Amazing": 20,
+    "Spectacular": 40,
+    "AngleWeight": 100,
+    "SideWeight": 0.003,
+    "DistanceRef": 696.3788452148438,
+    "DistanceCap": 2.5,
+    "Scale": 1
+  },
+  "formula": "Scale * [AngleWeight * (1-cos(theta)) + SideWeight * perpendicularPlayerSpeed] * clamp(distance/DistanceRef,1,DistanceCap)",
+  "packageVerified": true,
+  "fullRoundtripVerified": true,
+  "releaseReady": false
+}
