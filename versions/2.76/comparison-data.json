@@ -2549,11 +2549,22 @@
     },
     "movement": {
       "version": "0.1",
-      "sha256": "75201EADE383CDB8C7D8FD02A52702C1376A95231AAF1E0A9B3A2E70D867A08B",
-      "revision": "Separate input-aligned ranges and spaced cyan/gray/lavender profile references",
-      "source": "movement-settings-v0.1/latest-release.json",
+      "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
       "filename": "10K-Movement-WindowsNoEditor.pak",
-      "recordedRuntimeVerified": true,
+      "source": "movement-settings-v0.1/latest-release.json",
+      "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+      "recordedRuntimeVerified": false,
+      "recordedTargetedInstallVerified": true,
+      "recordedRedirectDownloadVerified": true
+    },
+    "splash": {
+      "version": "0.1",
+      "sha256": "E7EF99B51321F9D7A0554263D79793D7FC02D2544EB80FD22814419A660B0306",
+      "filename": "10K-Splash-WindowsNoEditor.pak",
+      "source": "splash-settings-v0.1/latest-release.json",
+      "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+      "recordedRuntimeVerified": false,
+      "recordedTargetedInstallVerified": true,
       "recordedRedirectDownloadVerified": true
     }
   },
