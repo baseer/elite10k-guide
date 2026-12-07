@@ -10,7 +10,7 @@ const mime={'.js':'text/javascript','.json':'application/json','.css':'text/css'
    await page.setViewportSize({width,height:1000});
    for(let n=64;n<=84;n++){
     if(n===83)continue;const version='2.'+n;await page.goto(new URL('combo/?version='+version,url).href);await page.waitForFunction(v=>window.ELITE_GUIDE?.version===v,version);
-    assert.equal(await page.locator('[data-read-version]').count(),126);await page.locator('#movement-info > summary').click();
+    assert.equal(await page.locator('[data-read-version]').count(),126);assert.equal(await page.locator('[data-read-version="2.84"] small').textContent(),'Installed');assert.equal(await page.locator('[data-read-version="2.82"] small').count(),0);await page.locator('#movement-info > summary').click();
     if(!await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)){await page.screenshot({path:p.join(__dirname,'archive-overflow.png'),fullPage:true});console.log(await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,elements:Array.from(document.querySelectorAll('main *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,15).map(e=>({tag:e.tagName,cls:e.className,text:e.textContent.slice(0,80),right:e.getBoundingClientRect().right}))})));throw Error(version+' overflow at '+width);}
     const expected=n>=82?[8,15,38]:n>=75||n<68?[8,20,40]:n<=69?[.4,.6,.8]:[.4,1,1.5];
     assert.deepEqual(await page.evaluate(()=>Object.values(window.ComboRules.thresholds())),expected);
