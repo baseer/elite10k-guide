@@ -85,27 +85,27 @@
     {
       "width": 1440,
       "section": "overview",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 1440,
       "section": "lightning",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 1440,
       "section": "visuals",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 1440,
       "section": "foundation",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 1440,
       "section": "movement",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 390,
@@ -190,27 +190,27 @@
     {
       "width": 390,
       "section": "overview",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 390,
       "section": "lightning",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 390,
       "section": "visuals",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 390,
       "section": "foundation",
-      "default": "2.84"
+      "default": "3.30"
     },
     {
       "width": 390,
       "section": "movement",
-      "default": "2.84"
+      "default": "3.30"
     }
   ],
   "historicalVersion": "2.63",

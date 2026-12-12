@@ -1,5 +1,5 @@
 {
-  "version": "2.84",
+  "version": "3.30",
   "weapons": [
     {
       "id": "shock",
@@ -117,6 +117,7 @@
         }
       ],
       "notes": [
+        "Model tint supports Beam / Core / Stock; first-person rear stripes follow the resolved source.",
         "Raw combo damage ranges from 50 to 210 within 390 UU, with full damage inside 77 UU and falloff exponent 1.5.",
         "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
         "Own-core bonuses: +10/+20/+30; cap 210. Foreign cores receive no movement bonus.",
@@ -344,6 +345,7 @@
         }
       ],
       "notes": [
+        "Model and ammo hue sources use Primary / Shell / Stock, retaining authored surface attributes.",
         "Native Shredded qualification and native momentum are restored. Secondary ball uses native splash; its current speeds are 94% of B19.",
         "Native splash: 95 max, 35 minimum, 0/240 UU inner/outer radii. Values are before armor and other modifiers.",
         "The complete ball trail restoration also restores the particle component from scale (0.4,0.175,0.175) to B19 (0.2,0.1,0.1). This is a direct existing-property correction with no extra logic. Native spawned-projectile scale verified through initialization and subsequent ticks.",
@@ -558,6 +560,7 @@
         }
       ],
       "notes": [
+        "Body, rear strip, front lights and ammo follow Trail / Front / Stock sources, preserving native projection and switch alignment.",
         "Loaded volleys of one, two or three rockets use the same 1.05-second base refire interval. Loading time and native scheduling are separate.",
         "Loading rings show progress and how many rockets are ready. A bright red center marks a loaded rocket; a brief pulse marks completion. The rocket’s red panels and metal collar help it stand out to other players.",
         "Native splash: 100 max, 35 minimum, 15/296.66666 UU inner/outer radii. Values are before armor and other modifiers.",
@@ -808,6 +811,7 @@
         }
       ],
       "notes": [
+        "Third-person paint and ammo support the existing hue and saturation, including full desaturation.",
         "Normal goo deals 35 instead of 40; rapid mini goo deals 13 instead of 20. Firing intervals match B19.",
         "The large charged glob keeps its damage settings and travels at 95% of B19’s speed. Its actual damage also depends on glob strength and charged-goo rules.",
         "Landed goo uses native landing collision rather than reapplied trace exclusions. Rocket splash and direct rocket/core contact were checked in an isolated native server; rendered/network behavior remains pending.",
@@ -902,6 +906,7 @@
         }
       ],
       "notes": [
+        "The original Link screen font and digit size are retained. Narrow 1 advances and measured visible glyph bounds center the complete ammo readout, including 95 and 135. The native XX display, firing and ammo behavior are preserved.",
         "Primary plasma deals 17 instead of 20, with the same firing interval and projectile speeds as B19.",
         "Beam damage, tick interval, range and pull settings match B19. Elite10K keeps the primary/beam/pull roles and omits the heat bar.",
         "Plasma is green with a restrained white center for visibility.",
@@ -1099,6 +1104,7 @@
         }
       ],
       "notes": [
+        "Rocket front lights now tint the registered native materials, preserving projection through FOV, scale and weapon switches; Stock alignment is repaired. Sniper normal/headshot colors cover tracer, muzzle, impact and particle lights, with the correct tint prepared on the first visible switch frame. Body/headshot damage remains 70/125.",
         "Normal hitscan has 10 UU of added allowance per side (20 UU full thickness). Body/headshot damage remains 70/125; firing interval remains 1.36 game seconds.",
         "All four headshot radius scales are 1.15×: stopped, slow, aimed and running. These are the shooter’s states. Victim movement does not select the weapon multiplier.",
         "B19 uses 1.65× for stopped/slow and 1.15× for aimed/running. Therefore 10K matches B19 aimed/running, while its stopped/slow head radius is about 30.3% smaller. B19’s extra stationary head allowance is not retained.",
@@ -1392,6 +1398,7 @@
         }
       ],
       "notes": [
+        "Restored original Elite first/third-person models and charged beam presentation, repaired pickup materials, and refined theme accents. Final zoom is 70→10 over 0.55 seconds. Charged beam/electric visuals last half their initial duration; ordinary effects retain their timing. Damage and combo scoring were preserved.",
         "Headshots are disabled. Normal and charged direct hits retain 70 and 85 body damage, including shots aimed at the head.",
         "All four existing headshot radius multipliers are zero. This disables the separate native head-sphere acceptance test; it does not shrink the body capsule or the 10-UU shot trace.",
         "Charge timing and native chain damage are preserved. Charged chaining searches up to 800 UU from the hit location (about 1.14 of the 700-UU tuning dodge distances); visibility and native eligibility still matter.",
@@ -1767,6 +1774,7 @@
         }
       ],
       "notes": [
+        "Warm-up jump boots retain existing charges only during WaitingToStart. Countdown and active matches consume normally; this does not grant boots.",
         "Ground-dodge reset is 0.125 seconds; wall-dodge reset remains 0.01 seconds (B19: 0.35 and 0.20). You still need to complete the relevant movement and satisfy normal ground/wall requirements.",
         "Acceleration is strongest when starting from low speed, then blends toward normal running acceleration. Ground friction affects steering; braking slows you when you release movement input or exceed the speed limit.",
         "Projectile interactions are adjusted to reduce accidental interception between weapons. Server mutators and saved settings can change the defaults shown here.",
@@ -2039,13 +2047,13 @@
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
-  "verifiedDate": "2026-12-07",
-  "assumptions": "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification.",
-  "hudVersion": "1.35",
-  "hudPackageSha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
+  "packageSha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
+  "verifiedDate": "2026-12-12",
+  "assumptions": "Weapons v3.30 and HUD v1.67 are installed server and local (December 12). HUD v1.67 includes the installed Simple Forward crash fix. Combo scoring now uses the 20–30% weighted hidden-history ramp, maximum 400%, obstruction recency 3. Other weapon calculators retain the historical v2.30 numerical snapshot and are not newly revalidated. See the full change record for intermediate releases. No full-match or FPS proof; release readiness remains false.",
+  "hudVersion": "1.67",
+  "hudPackageSha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
   "shockVariantData": "shock-variants.js",
-  "revision": "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
+  "revision": "Current weapons, Custom Effects, history-ramp scoring and HUD updates through December 12",
   "model": {
     "combo": {
       "max": 210,
@@ -2354,7 +2362,9 @@
       "angleWeight": 100,
       "sideWeight": 0.003,
       "scale": 1,
-      "obstructionBonus": 200
+      "obstructionBonus": 400,
+      "obstructionHiddenMin": 20,
+      "obstructionHiddenMax": 30
     },
     "comboRelease": {
       "family": "obstruction-lifetime",
@@ -2369,12 +2379,14 @@
         "DistanceCap": 2.5,
         "Recency": 2,
         "SpeedCap": 1000,
-        "ObstructionBonus": 200,
-        "ObstructionRecency": 2,
-        "ObstructionInterval": 0.1,
-        "Scale": 1
+        "ObstructionBonus": 400,
+        "ObstructionRecency": 3,
+        "ObstructionInterval": 0.04,
+        "Scale": 1,
+        "ObstructionHiddenMin": 20,
+        "ObstructionHiddenMax": 30
       },
-      "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+      "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * clamp((weightedHiddenPercent - hiddenMin)/(hiddenMax - hiddenMin), 0, 1)]",
       "bonuses": {
         "nice": 10,
         "amazing": 20,
@@ -2382,19 +2394,15 @@
       },
       "interactive": true,
       "speedMeaning": "Normalized lifetime-weighted 3D player-perpendicular speed",
-      "knownLimitations": "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81."
+      "knownLimitations": "History ramp replaces the earlier direct hidden fraction and obstruction-angle gate. Weighted hidden history is collision-based, not shader opacity. Other weapon calculators retain their explicitly inherited historical models."
     }
   },
   "releaseSource": {
-    "version": "2.84",
-    "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
-    "revision": "Configurable lightning effects and cooldown hue; resolution-correct hammer ring",
-    "source": "elite-v2.84/lightning-tint/candidate.json",
-    "artifact": "elite-v2.84/lightning-tint/Elite10K-WindowsNoEditor.pak.pending",
-    "installationReceipt": "elite-v2.84/lightning-tint/final-install-verification.json",
-    "status": "Installed server only",
-    "parameters": null,
-    "formula": null,
+    "version": "3.30",
+    "sha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
+    "revision": "Current weapons, Custom Effects, history-ramp scoring and HUD updates through December 12",
+    "source": "latest-release.json",
+    "status": "Installed server and local",
     "packageVerified": true,
     "fullRoundtripVerified": true,
     "releaseReady": false
@@ -2418,7 +2426,7 @@
       {
         "label": "Scoring formula",
         "b19": "Native award rules",
-        "elite": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
+        "elite": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * clamp((weightedHiddenPercent - hiddenMin)/(hiddenMax - hiddenMin), 0, 1)]",
         "note": "Documented package defaults; saved server settings can differ."
       },
       {
@@ -2490,19 +2498,19 @@
       {
         "label": "ObstructionBonus",
         "b19": "Native award rules",
-        "elite": "200",
+        "elite": "400",
         "note": "Documented package defaults; saved server settings can differ."
       },
       {
         "label": "ObstructionRecency",
         "b19": "Native award rules",
-        "elite": "2",
+        "elite": "3",
         "note": "Documented package defaults; saved server settings can differ."
       },
       {
         "label": "ObstructionInterval",
         "b19": "Native award rules",
-        "elite": "0.1",
+        "elite": "0.04",
         "note": "Documented package defaults; saved server settings can differ."
       },
       {
@@ -2526,7 +2534,7 @@
       {
         "label": "Obstruction bonus range",
         "b19": "Native award rules",
-        "elite": "0–200%",
+        "elite": "0–400%",
         "note": "Documented package defaults; saved server settings can differ."
       },
       {
@@ -2540,15 +2548,25 @@
         "b19": "Native award rules",
         "elite": "Corrected to exactly zero",
         "note": "Documented package defaults; saved server settings can differ."
+      },
+      {
+        "label": "Hidden history start / full",
+        "b19": "Native award rules",
+        "elite": "20% / 30%",
+        "note": "Package defaults recorded from v2.91; saved server settings can differ."
+      },
+      {
+        "label": "Obstruction angle gate",
+        "b19": "Native award rules",
+        "elite": "None; base angle points still cap at 30°",
+        "note": "Package defaults recorded from v2.91; saved server settings can differ."
       }
     ],
     "notes": [
-      "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
-      "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * weightedFullyHiddenFraction]",
-      "Normalized lifetime-weighted 3D player-perpendicular speed",
-      "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81.",
-      "Victim distance from the explosion controls radial damage separately. Historical angular/area models are documented here; the classic movement explorer is unavailable for those releases.",
-      "For lifetime T and recency R: mean = [I0 + (R−1)*I1/T] / [T*(1+R)/2], with I0 = integral(value dt), I1 = integral(t*value dt). Movement and obstruction have separate means. Speed is 3D player velocity perpendicular to core flight. Zero-duration speed uses the instantaneous fallback; invalid stopped cores score zero."
+      "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * clamp((weightedHiddenPercent - hiddenMin)/(hiddenMax - hiddenMin), 0, 1)]",
+      "Hidden history ≤20%: no bonus; 25%: half bonus; ≥30%: full bonus. Default maximum 400% means multipliers 1× / 3× / 5× respectively.",
+      "Movement recency remains 2; obstruction recency is 3 with a 0.04-second sample interval. The input is already weighted: do not apply recency twice.",
+      "Nice 8+, Amazing 15+, Spectacular 38+; eligible own-core damage bonuses +10/+20/+30. Saved settings can override defaults."
     ]
   },
   "localOptions": [
@@ -2597,9 +2615,9 @@
     {
       "command": "10kSettings",
       "name": "Custom weapon effects",
-      "range": "Independent weapon tabs",
+      "range": "Weapon sections plus Health & Armor",
       "default": "Per-setting defaults",
-      "note": "Use colored HUD weapon-bar icons in HUD order. Flak, Link, Rocket, Stinger, Shock combo, Sniper and Goo have their applicable controls and previews. Shock beam/core use default effects; predicted combo tier is retained for training."
+      "note": "CUSTOM EFFECTS includes rotating original weapon/ammo previews, model tint sources and independent Health & Armor hues. Non-team / Team Red / Team Blue banks retain separate pending changes. Sharing controls appear only in Non-team."
     },
     {
       "command": "10kSettings",
@@ -2628,10 +2646,31 @@
       "range": "Horizontal (X/Y) / 3D (X/Y/Z) / Default (Horizontal)",
       "default": "Horizontal",
       "note": "Personal display choice below speed scale; Apply saves and Discard preserves the existing setting. Separate HUD v1.35."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Fire-mode icons in kill feed",
+      "range": "On / Off",
+      "default": "On",
+      "note": "Personal HUD option in 10kSettings. On adds weapon-specific primary/secondary effects with the existing row tint and opacity; Off restores the original layout. Requires the updated optional HUD."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Weapon model tint sources",
+      "range": "Per-weapon source / Stock / Default",
+      "default": "Per-weapon defaults",
+      "note": "Rocket: Trail or Front; Link: Beam or Projectile; Flak: Primary or Shell; Shock: Beam or Core; Sniper: Normal Hue. Stock restores authored colors. Sources also cover applicable pickups, drops and ammo."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Health & Armor hues",
+      "range": "Independent local hue choices",
+      "default": "Authored colors at default",
+      "note": "Includes health pickups, Mega Health, armor pickups and supported floor/gain effects. HUD vitals follow these hues; health ≤35 keeps the fixed red text/icon/foreground warning."
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification.",
+  "releaseNotice": "Weapons v3.30 and HUD v1.67 are installed server and local (December 12). HUD v1.67 includes the installed Simple Forward crash fix. Combo scoring now uses the 20–30% weighted hidden-history ramp, maximum 400%, obstruction recency 3. Other weapon calculators retain the historical v2.30 numerical snapshot and are not newly revalidated. See the full change record for intermediate releases. No full-match or FPS proof; release readiness remains false.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2639,13 +2678,14 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "1.35",
-      "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
+      "version": "1.67",
+      "sha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
       "source": "elite10k-hud-v0.1/latest-release.json",
-      "revision": "Horizontal or 3D speed display; default Horizontal",
+      "revision": "Simple Forward fire-mode material shader crash fix",
       "recordedRuntimeVerified": false,
-      "recordedRedirectDownloadVerified": true
+      "recordedTargetedInstallVerified": true,
+      "status": "Installed server and local"
     },
     "movement": {
       "version": "0.1",
@@ -2666,6 +2706,14 @@
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true,
       "recordedRedirectDownloadVerified": true
+    },
+    "combo": {
+      "version": "0.15",
+      "sha256": null,
+      "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+      "revision": "History-ramp obstruction defaults",
+      "recordedRuntimeVerified": false,
+      "identityNote": "Installation record has hash prefix 3FA53769 only; full artifact identity not freshly verified by this update."
     }
   },
   "settingsStorageNote": "Preferences persist locally across restarts. Current switch and HUD speed preferences use the Elite10K settings config; settings notes describe the applicable storage.",
@@ -2675,9 +2723,11 @@
     "revalidatedForSelectedRelease": false,
     "documentedScopes": [
       "releaseIdentity",
-      "comboRulesAndDefaults"
+      "comboRulesAndDefaults",
+      "localOptions",
+      "HUDPresentation"
     ],
-    "evidence": "release-v264-v284-evidence.json"
+    "evidence": "release-through-20261212-evidence.json"
   },
-  "releaseStatus": "Installed server only"
+  "releaseStatus": "Installed server and local"
 }

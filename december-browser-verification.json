@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:52709/",
+  "checks": [
+    {
+      "width": 1440,
+      "section": "overview"
+    },
+    {
+      "width": 1440,
+      "section": "combo"
+    },
+    {
+      "width": 1440,
+      "section": "link"
+    },
+    {
+      "width": 1440,
+      "section": "sniper"
+    },
+    {
+      "width": 1440,
+      "section": "visuals"
+    },
+    {
+      "width": 1440,
+      "section": "movement"
+    },
+    {
+      "width": 390,
+      "section": "overview"
+    },
+    {
+      "width": 390,
+      "section": "combo"
+    },
+    {
+      "width": 390,
+      "section": "link"
+    },
+    {
+      "width": 390,
+      "section": "sniper"
+    },
+    {
+      "width": 390,
+      "section": "visuals"
+    },
+    {
+      "width": 390,
+      "section": "movement"
+    }
+  ],
+  "pageErrors": []
+}

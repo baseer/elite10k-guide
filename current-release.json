@@ -1,24 +1,25 @@
 {
-  "verifiedDate": "2026-12-07",
+  "verifiedDate": "2026-12-12",
   "components": {
     "weapons": {
-      "version": "2.84",
-      "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
+      "version": "3.30",
+      "sha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "source": "elite-v2.84/lightning-tint/final-install-verification.json",
-      "revision": "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
+      "source": "latest-release.json",
+      "revision": "Version-only copy for UTCC upload; all behavior and artwork preserved",
       "recordedRuntimeVerified": false,
-      "recordedRedirectDownloadVerified": true,
-      "recordedTargetedInstallVerified": true
+      "recordedTargetedInstallVerified": true,
+      "status": "Installed server and local"
     },
     "hud": {
-      "version": "1.35",
-      "sha256": "D9B79FBCC216E05AC9357D35A147BF5278D9726B4F7EEAD117202DB19016896B",
+      "version": "1.67",
+      "sha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
       "source": "elite10k-hud-v0.1/latest-release.json",
-      "revision": "Horizontal or 3D speed display; default Horizontal",
+      "revision": "Simple Forward fire-mode material shader crash fix",
       "recordedRuntimeVerified": false,
-      "recordedRedirectDownloadVerified": true
+      "recordedTargetedInstallVerified": true,
+      "status": "Installed server and local"
     },
     "movement": {
       "version": "0.1",
@@ -31,13 +32,12 @@
       "recordedRedirectDownloadVerified": true
     },
     "combo": {
-      "version": "0.10",
-      "sha256": "7A247BC1EA023565EE575B5F753F3DC58AF55849C1DE31F1BED3176FB0C4A4FE",
-      "filename": "10K-ComboTiers-WindowsNoEditor.pak",
-      "source": "elite-v2.82/player-defaults/final-install-verification.json",
-      "revision": "Player combo defaults",
+      "version": "0.15",
+      "sha256": null,
+      "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+      "revision": "History-ramp obstruction defaults",
       "recordedRuntimeVerified": false,
-      "recordedRedirectDownloadVerified": true
+      "identityNote": "Installation record has hash prefix 3FA53769 only; full artifact identity not freshly verified by this update."
     },
     "splash": {
       "version": "0.1",
@@ -52,7 +52,7 @@
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Latest confirmed server install and documented release v2.84. Release artifacts freshly hash-checked; scoring rules/defaults transcribed from preserved build records. Unrelated numerical models inherit v2.30. No new gameplay tests in this guide update.",
+  "scope": "Current weapons and HUD artifacts freshly hash-checked against preserved pointers. Companion movement/splash identities retained from the prior guide, not freshly verified. Dated records document intervening changes. No new gameplay tests.",
   "calculatorSnapshot": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
@@ -82,8 +82,8 @@
   "releaseReady": false,
   "calculatorScopes": {
     "comboRules": {
-      "source": "release-v264-v284-evidence.json",
-      "verification": "Preserved build records; guide formula tests only"
+      "source": "release-through-20261212-evidence.json",
+      "verification": "Preserved v2.91 history-ramp records; guide formula boundary tests only"
     },
     "otherNumericalFields": {
       "inheritedFrom": "2.30",
@@ -91,10 +91,20 @@
     }
   },
   "latestDocumented": {
-    "version": "2.84",
-    "sha256": "1613A5A1DF28105944968EDE4962AC6F100BEB9596D7D9BC1615B34104943052",
-    "status": "Installed server only",
-    "source": "elite-v2.84/lightning-tint/candidate.json"
+    "version": "3.30",
+    "sha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
+    "status": "Installed server and local",
+    "source": "latest-release.json"
   },
-  "defaultGuideVersion": "2.84"
+  "defaultGuideVersion": "3.30",
+  "latestHudBuild": {
+    "version": "1.67",
+    "sha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
+    "status": "Installed server and local",
+    "source": "elite10k-hud-v0.1/latest-staged.json",
+    "runtimeVerified": false,
+    "focusedCrashFixValidation": true,
+    "sm4RuntimeVerified": false,
+    "installationReceipt": "elite10k-hud-v1.67/install-both/final-install-verification.json"
+  }
 }
