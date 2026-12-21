@@ -1,5 +1,5 @@
 {
-  "version": "3.30",
+  "version": "3.48",
   "weapons": [
     {
       "id": "shock",
@@ -425,16 +425,24 @@
         {
           "label": "Normal rocket initial / maximum speed",
           "b19": "3,200 / 5,200 UU/s",
-          "elite": "2,960 / 4,810 UU/s · 92.5% of B19",
-          "note": "Acceleration remains 600 UU/s²; seeking rockets and rocket grenades unchanged.",
+          "elite": "3,008 / 4,888 UU/s · 94% of B19",
+          "note": "Package speed defaults. Acceleration is inherited from the guide model.",
           "stock": "2,750 / 2,750 UU/s",
           "utplus": "2,750 / 2,950 UU/s"
         },
         {
+          "label": "Loaded volley rocket initial / maximum speed",
+          "b19": "2,750 / 2,750 UU/s",
+          "elite": "2,585 / 2,585 UU/s · 94% of B19",
+          "note": "Package speed defaults.",
+          "stock": "Not separately verified",
+          "utplus": "Not separately verified"
+        },
+        {
           "label": "Seeking initial / maximum speed",
-          "b19": "2,000 / 2,200 UU/s",
-          "elite": "1,800 / 2,160 UU/s · 90% of B19",
-          "note": "Both launch speed and maximum speed are 10% lower than B19.",
+          "b19": "2,000 / 2,400 UU/s",
+          "elite": "1,880 / 2,256 UU/s · 94% of B19",
+          "note": "Package speed defaults.",
           "stock": "2,000 / 2,200 UU/s",
           "utplus": "2,200 / 2,600 UU/s"
         },
@@ -569,7 +577,7 @@
         "Firing a single loaded rocket starts the HUD ring fade immediately, preventing a lingering red ring.",
         "The configured launcher uses native B19 loading and firing with 1.05-second secondary refire, 0.41-second equip time, and a pending-switch retry after a completed volley. No custom firing deadline is added.",
         "Early-selected grenade volleys use 1.05 / 0.895 / 0.74 s recovery for 1 / 2 / 3 grenades. Late or uncertain selection falls back to 1.05 s; switching back to regular rockets restores regular timing. Real client/server checks passed at measured 312/624 ms with fixed delay; loss/jitter, queued switches and changing fire-rate cases remain unverified.",
-        "Normal rockets use 2,960/4,810 UU/s, 92.5% of B19, with 600 UU/s² acceleration. Seeking rockets and rocket grenades are unchanged.",
+        "Primary rockets launch at 3,008 UU/s and reach 4,888 UU/s. Loaded volley rockets use 2,585 UU/s. Seeking rockets use 1,880/2,256 UU/s (initial/maximum).",
         "The death-settlement fix applies the same death-settlement fix to Precise. Native parent death vetoes and all range/load/full-strength gates remain."
       ],
       "lab": "rocket",
@@ -598,7 +606,7 @@
       "id": "stinger",
       "name": "Stinger",
       "tag": "Burst reserve",
-      "summary": "Native shot scheduling with 0.45-second full-burst recovery; recovery freezes throughout secondary and primary fire.",
+      "summary": "Native shot scheduling with 0.40-second full-burst recovery; recovery freezes throughout secondary and primary fire.",
       "rows": [
         {
           "label": "Primary damage",
@@ -651,7 +659,7 @@
         {
           "label": "Recovery after a full opening burst",
           "b19": "B19 firing cycle; no separate reserve cooldown",
-          "elite": "0.45 s from the last actual secondary shot",
+          "elite": "0.40 s from the last actual secondary shot",
           "note": "Game seconds; partial-burst/native scheduling and quiet confirmation retained."
         },
         {
@@ -717,7 +725,7 @@
       ],
       "notes": [
         "The configured opening remains 10 shots over approximately 0.379 game seconds; actual native frame scheduling can spread the shots further apart.",
-        "Positive prefix cooldown uses the existing native cadence; the full recovery target is 0.45 game seconds. Every actual secondary shot freezes recovery.",
+        "Positive prefix cooldown uses the existing native cadence; the full recovery target is 0.40 game seconds. Every actual secondary shot freezes recovery.",
         "Quiet is confirmed after the dynamic expected next-shot interval and one additional update. Recovery then counts quiet time back to the last actual secondary shot. Continuous fallback neither adds debt nor displays provisional replenishment.",
         "Primary firing freezes the remaining recovery debt until its native firing state ends. Switching does not erase outstanding recovery.",
         "Native scheduling, refire and spread are retained. The old additive fallback model and custom tap/reserve gates are superseded.",
@@ -2047,13 +2055,13 @@
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
-  "verifiedDate": "2026-12-12",
-  "assumptions": "Weapons v3.30 and HUD v1.67 are installed server and local (December 12). HUD v1.67 includes the installed Simple Forward crash fix. Combo scoring now uses the 20–30% weighted hidden-history ramp, maximum 400%, obstruction recency 3. Other weapon calculators retain the historical v2.30 numerical snapshot and are not newly revalidated. See the full change record for intermediate releases. No full-match or FPS proof; release readiness remains false.",
-  "hudVersion": "1.67",
-  "hudPackageSha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
+  "packageSha256": "9EADC2C157AD48C0A36685A006D11B70C3ADEE5654ECBA53CE056BF42698102B",
+  "verifiedDate": "2026-12-21",
+  "assumptions": "Weapons v3.48 and optional HUD v2.04 are installed on the client and server. The guide uses verified package defaults for projectile speeds and Stinger burst refill. Other calculator figures carry forward the December 18 guide model. Live joining and full-match behavior remain unverified.",
+  "hudVersion": "2.04",
+  "hudPackageSha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05",
   "shockVariantData": "shock-variants.js",
-  "revision": "Current weapons, Custom Effects, history-ramp scoring and HUD updates through December 12",
+  "revision": "Updated in-game version labels with v3.47 projectile and Stinger defaults",
   "model": {
     "combo": {
       "max": 210,
@@ -2073,7 +2081,7 @@
     "shockSwitch": 0.15,
     "stinger": {
       "shots": 10,
-      "recovery": 0.45,
+      "recovery": 0.4,
       "gaps": [
         0.2,
         0.07,
@@ -2270,9 +2278,9 @@
       "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.13 restores both active and persistent braking2,080; no periodic writer."
     },
     "normalRocket": {
-      "initialSpeed": 2960,
-      "maximumSpeed": 4810,
-      "percentB19": 92.5,
+      "initialSpeed": 3008,
+      "maximumSpeed": 4888,
+      "percentB19": 94,
       "acceleration": 600
     },
     "switchColorSettings": {
@@ -2398,11 +2406,11 @@
     }
   },
   "releaseSource": {
-    "version": "3.30",
-    "sha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
-    "revision": "Current weapons, Custom Effects, history-ramp scoring and HUD updates through December 12",
-    "source": "latest-release.json",
-    "status": "Installed server and local",
+    "version": "3.48",
+    "sha256": "9EADC2C157AD48C0A36685A006D11B70C3ADEE5654ECBA53CE056BF42698102B",
+    "revision": "Updated in-game version labels with v3.47 projectile and Stinger defaults",
+    "source": "release-through-20261221-evidence.json",
+    "status": "Installed on client and server",
     "packageVerified": true,
     "fullRoundtripVerified": true,
     "releaseReady": false
@@ -2649,13 +2657,6 @@
     },
     {
       "command": "10kSettings",
-      "name": "Fire-mode icons in kill feed",
-      "range": "On / Off",
-      "default": "On",
-      "note": "Personal HUD option in 10kSettings. On adds weapon-specific primary/secondary effects with the existing row tint and opacity; Off restores the original layout. Requires the updated optional HUD."
-    },
-    {
-      "command": "10kSettings",
       "name": "Weapon model tint sources",
       "range": "Per-weapon source / Stock / Default",
       "default": "Per-weapon defaults",
@@ -2667,10 +2668,31 @@
       "range": "Independent local hue choices",
       "default": "Authored colors at default",
       "note": "Includes health pickups, Mega Health, armor pickups and supported floor/gain effects. HUD vitals follow these hues; health ≤35 keeps the fixed red text/icon/foreground warning."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Kill feed icons",
+      "range": "Weapon + fire mode / Weapon only / Fire mode only",
+      "default": "Weapon + fire mode",
+      "note": "Fire mode only falls back to the weapon icon for kills without matching projectile artwork. The HUD preview follows the pending choice."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Show projectile icons in weapon bar",
+      "range": "On / Off / Default",
+      "default": "Off",
+      "note": "Applies to bottom and right layouts. Unowned projectile icons use empty-slot gray and opacity."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Kill-feed background opacity",
+      "range": "Slider / numeric input / Default",
+      "default": "60%",
+      "note": "Applying 60% clears the saved override regardless of how you set that value."
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "Weapons v3.30 and HUD v1.67 are installed server and local (December 12). HUD v1.67 includes the installed Simple Forward crash fix. Combo scoring now uses the 20–30% weighted hidden-history ramp, maximum 400%, obstruction recency 3. Other weapon calculators retain the historical v2.30 numerical snapshot and are not newly revalidated. See the full change record for intermediate releases. No full-match or FPS proof; release readiness remains false.",
+  "releaseNotice": "Weapons v3.48 and optional HUD v2.04 are installed on the client and server. The guide uses verified package defaults for projectile speeds and Stinger burst refill. Other calculator figures carry forward the December 18 guide model. Live joining and full-match behavior remain unverified.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2678,14 +2700,14 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "1.67",
-      "sha256": "E9D692FCE68B06F8E7354E350A1F7A74B9464B2B991101DF7A60CB58DB0E978D",
+      "version": "2.04",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "source": "elite10k-hud-v0.1/latest-release.json",
-      "revision": "Simple Forward fire-mode material shader crash fix",
+      "sha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05",
+      "source": "latest-combined-release.json",
+      "revision": "Updated in-game version label with the HUD v2.03 Pancake award change",
+      "status": "Installed on client and server",
       "recordedRuntimeVerified": false,
-      "recordedTargetedInstallVerified": true,
-      "status": "Installed server and local"
+      "recordedTargetedInstallVerified": true
     },
     "movement": {
       "version": "0.1",
@@ -2698,22 +2720,32 @@
       "recordedRedirectDownloadVerified": true
     },
     "splash": {
-      "version": "0.1",
-      "sha256": "E7EF99B51321F9D7A0554263D79793D7FC02D2544EB80FD22814419A660B0306",
+      "version": null,
+      "sha256": "96A3A3A82A0BB2133D45CB6064CBD82D130A75F5FC04C51D26A137AC26329006",
       "filename": "10K-Splash-WindowsNoEditor.pak",
-      "source": "splash-settings-v0.1/latest-release.json",
-      "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+      "source": "scoreboard-infinity-202/install-receipt.json",
+      "revision": "Splash divide-by-zero guard",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true,
-      "recordedRedirectDownloadVerified": true
+      "recordedRedirectDownloadVerified": false
     },
     "combo": {
       "version": "0.15",
-      "sha256": null,
+      "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
       "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
       "revision": "History-ramp obstruction defaults",
       "recordedRuntimeVerified": false,
-      "identityNote": "Installation record has hash prefix 3FA53769 only; full artifact identity not freshly verified by this update."
+      "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+    },
+    "weapons": {
+      "version": "3.43",
+      "filename": "Elite10K-WindowsNoEditor.pak",
+      "sha256": "EF379AF870AB260D8D01390C035C4C03304A86B070CDC9A4874ED7A0525B2705",
+      "source": "latest-release.json",
+      "revision": "Supply native Rocket slot 1 on the Stinger grenade component",
+      "status": "Installed on server",
+      "recordedRuntimeVerified": false,
+      "recordedTargetedInstallVerified": true
     }
   },
   "settingsStorageNote": "Preferences persist locally across restarts. Current switch and HUD speed preferences use the Elite10K settings config; settings notes describe the applicable storage.",
@@ -2725,9 +2757,11 @@
       "releaseIdentity",
       "comboRulesAndDefaults",
       "localOptions",
-      "HUDPresentation"
+      "HUDPresentation",
+      "projectileSpeedDefaults",
+      "stingerRefillDefault"
     ],
-    "evidence": "release-through-20261212-evidence.json"
+    "evidence": "release-through-20261221-evidence.json"
   },
-  "releaseStatus": "Installed server and local"
+  "releaseStatus": "Installed on client and server"
 }

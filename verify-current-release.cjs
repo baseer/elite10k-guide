@@ -18,6 +18,6 @@ assert.equal(load('movement-profiles-evidence.json').elite.pakSha256,d.modelProv
 assert.equal(d.modelProvenance.revalidatedForSelectedRelease,false);
 console.log(JSON.stringify({passed:true,version:d.version,sha256:d.packageSha256,componentIdentities:3,synchronizedRepresentations:5}));
 
-assert.equal(current.components.weapons.sha256,load('release-through-20261212-evidence.json').artifacts.find(x=>x.component==='weapons').sha256);
-assert.equal(current.components.hud.sha256,load('release-through-20261212-evidence.json').artifacts.find(x=>x.component==='hud').sha256);
+assert.equal(current.components.weapons.sha256,load('release-through-20261221-evidence.json').artifacts.weapons.sha256);
+assert.equal(current.components.hud.sha256,load('release-through-20261221-evidence.json').artifacts.hud.sha256);
 assert.equal(current.releaseReady,false);

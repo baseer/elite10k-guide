@@ -10,8 +10,8 @@ const mime={'.js':'text/javascript','.json':'application/json','.css':'text/css'
    await page.setViewportSize({width,height:1000});
    for(let n=64;n<=84;n++){
     if(n===83)continue;const version='2.'+n;await page.goto(new URL('combo/?version='+version,url).href);await page.waitForFunction(v=>window.ELITE_GUIDE?.version===v,version);
-    assert.equal(await page.locator('[data-read-version]').count(),127);assert.equal(await page.locator('[data-read-version="3.30"] small').textContent(),'Installed');assert.equal(await page.locator('[data-read-version="2.82"] small').count(),0);await page.locator('#movement-info > summary').click();
-    if(!await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)){await page.screenshot({path:p.join(__dirname,'archive-overflow.png'),fullPage:true});console.log(await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,elements:Array.from(document.querySelectorAll('main *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,15).map(e=>({tag:e.tagName,cls:e.className,text:e.textContent.slice(0,80),right:e.getBoundingClientRect().right}))})));throw Error(version+' overflow at '+width);}
+    assert.equal(await page.locator('[data-read-version]').count(),130);assert.equal(await page.locator('[data-read-version="3.48"] small').textContent(),'Installed');assert.equal(await page.locator('[data-read-version="2.82"] small').count(),0);await page.locator('#movement-info > summary').click();
+    if(!await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)){await page.screenshot({path:p.join(process.env.SCREENSHOT_DIR,'archive-overflow.png'),fullPage:true});console.log(await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,elements:Array.from(document.querySelectorAll('main *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,15).map(e=>({tag:e.tagName,cls:e.className,text:e.textContent.slice(0,80),right:e.getBoundingClientRect().right}))})));throw Error(version+' overflow at '+width);}
     const expected=n>=82?[8,15,38]:n>=75||n<68?[8,20,40]:n<=69?[.4,.6,.8]:[.4,1,1.5];
     assert.deepEqual(await page.evaluate(()=>Object.values(window.ComboRules.thresholds())),expected);
     if(n>=68&&n<=74){assert.equal(await page.locator('#angle-number').count(),0);assert((await page.locator('#lab-host').innerText()).includes('angular/area'));}
@@ -28,12 +28,12 @@ const mime={'.js':'text/javascript','.json':'application/json','.css':'text/css'
     checks.push({width,version});
    }
    for(const section of ['overview','lightning','visuals','foundation','movement']){
-    await page.goto(new URL(section+'/',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.30');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),section+' overflow');checks.push({width,section,default:'3.30'});
+    await page.goto(new URL(section+'/',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.48');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),section+' overflow');checks.push({width,section,default:'3.48'});
    }
    await page.goto(new URL('lightning/?version=2.84&compare=2.82',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='2.84');assert((await page.locator('main').innerText()).includes('Lightning effect hue defaults'));
-   if(!base){await page.screenshot({path:p.join(__dirname,`archive-lightning-${width}.png`),fullPage:true});await page.goto(new URL('combo/',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.30');await page.screenshot({path:p.join(__dirname,`archive-combo-${width}.png`),fullPage:true});}
+   if(process.env.SCREENSHOT_DIR){await page.screenshot({path:p.join(process.env.SCREENSHOT_DIR,`archive-lightning-${width}.png`),fullPage:true});await page.goto(new URL('combo/',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.48');await page.screenshot({path:p.join(process.env.SCREENSHOT_DIR,`archive-combo-${width}.png`),fullPage:true});}
   }
   await page.goto(new URL('combo/?version=2.63',url).href);await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='2.63');assert.equal(await page.locator('#hidden-number').count(),0);assert.deepEqual(await page.evaluate(()=>Object.values(window.ComboRules.thresholds())),[8,20,40]);assert.deepEqual(errors,[]);
-  const result={passed:true,url:base||'local HTTP preview',checks,historicalVersion:'2.63',pageErrors:errors};if(!base)fs.writeFileSync(p.join(__dirname,'archive-browser-verification.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+  const result={passed:true,url:base||'local HTTP preview',checks,historicalVersion:'2.63',pageErrors:errors};if(process.env.SCREENSHOT_DIR)fs.writeFileSync(p.join(process.env.SCREENSHOT_DIR,'archive-browser-verification.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server?.close());

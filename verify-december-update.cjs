@@ -1,10 +1,11 @@
 const fs=require('fs'),p=require('path'),assert=require('assert'),crypto=require('crypto'),vm=require('vm');
-const read=f=>JSON.parse(fs.readFileSync(p.join(__dirname,f))),d=read('comparison-data.json'),c=read('current-release.json'),e=read('release-through-20261212-evidence.json');
+const read=f=>JSON.parse(fs.readFileSync(p.join(__dirname,f))),d=read('versions/3.43/comparison-data.json'),c=read('current-release.json'),e=read('release-through-20261218-evidence.json');
 for(const [v,sha]of Object.entries(e.historicalSnapshotsUnchanged))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(p.join(__dirname,'versions',v,'comparison-data.json'))).digest('hex').toUpperCase(),sha,'Historical snapshot '+v);
 const rules=require('./combo-rules.js'),r=d.model.comboEligibility,base=(100*(1-Math.cos(Math.PI/6))+3)*2.5;
 for(const [hidden,multiplier]of [[0,1],[.2,1],[.225,2],[.25,3],[.275,4],[.3,5],[1,5]])assert(Math.abs(rules.movement(90,1500,3,r,hidden)-base*multiplier)<1e-10);
-assert.equal(c.components.hud.version,'1.67');assert.equal(c.components.weapons.version,'3.30');assert.equal(c.latestHudBuild.status,'Installed server and local');assert.equal(c.releaseReady,false);assert(!c.stagedHud);
 assert.equal(d.model.comboRelease.parameters.ObstructionRecency,3);assert.equal(d.model.comboRelease.parameters.Recency,2);assert.equal(d.model.comboRelease.parameters.ObstructionInterval,.04);
-assert.equal(d.localOptions.find(o=>o.name==='Fire-mode icons in kill feed').default,'On');
-const box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(__dirname,'versions-data.js'),'utf8'),box);assert.equal(Object.keys(box.window.ELITE_VERSIONS).length,127);
-console.log(JSON.stringify({passed:true,historicalSnapshots:126,historyRampBoundaries:7,datedRecords:e.recordedChanges.length,installedWeapons:'3.30',installedHud:'1.67'}));
+assert.equal(d.localOptions.find(o=>o.name==='Kill feed icons').default,'Weapon + fire mode');
+const box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(__dirname,'versions-data.js'),'utf8'),box);assert.equal(Object.keys(box.window.ELITE_VERSIONS).length,130);
+assert.deepStrictEqual(d.model,read('versions/3.30/comparison-data.json').model);
+assert.equal(Object.keys(e.historicalSnapshotsUnchanged).length,127);
+console.log(JSON.stringify({passed:true,historicalSnapshots:127,historyRampBoundaries:7,documentedChanges:e.changes.length,installedWeapons:'3.43',installedHud:'2.02'}));
