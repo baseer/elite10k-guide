@@ -5,7 +5,7 @@ const rules=require('./combo-rules.js'),r=d.model.comboEligibility,base=(100*(1-
 for(const [hidden,multiplier]of [[0,1],[.2,1],[.225,2],[.25,3],[.275,4],[.3,5],[1,5]])assert(Math.abs(rules.movement(90,1500,3,r,hidden)-base*multiplier)<1e-10);
 assert.equal(d.model.comboRelease.parameters.ObstructionRecency,3);assert.equal(d.model.comboRelease.parameters.Recency,2);assert.equal(d.model.comboRelease.parameters.ObstructionInterval,.04);
 assert.equal(d.localOptions.find(o=>o.name==='Kill feed icons').default,'Weapon + fire mode');
-const box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(__dirname,'versions-data.js'),'utf8'),box);assert.equal(Object.keys(box.window.ELITE_VERSIONS).length,131);
+const box={window:{}};vm.runInNewContext(fs.readFileSync(p.join(__dirname,'versions-data.js'),'utf8'),box);assert.equal(Object.keys(box.window.ELITE_VERSIONS).length,237);
 assert.deepStrictEqual(d.model,read('versions/3.30/comparison-data.json').model);
 assert.equal(Object.keys(e.historicalSnapshotsUnchanged).length,127);
 console.log(JSON.stringify({passed:true,historicalSnapshots:127,historyRampBoundaries:7,documentedChanges:e.changes.length,installedWeapons:'3.43',installedHud:'2.02'}));

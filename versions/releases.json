@@ -30867,6 +30867,1266 @@
     "status": "Installed server only"
   },
   {
+    "version": "2.85",
+    "sha256": "DD5F593B3C976E2D60347C195D05520BA74D51A31EF90040BB611127641BAF39",
+    "revision": "Sidebar and Lightning controls",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.85",
+      "sha256": "DD5F593B3C976E2D60347C195D05520BA74D51A31EF90040BB611127641BAF39",
+      "revision": "Sidebar and Lightning controls",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.86",
+    "sha256": "29BFC62324A4BBCECE893B8A2A182AE28682283F9F6CFC3A9705973C62ABF5DA",
+    "revision": "Lightning hue zero and numeric input",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.86",
+      "sha256": "29BFC62324A4BBCECE893B8A2A182AE28682283F9F6CFC3A9705973C62ABF5DA",
+      "revision": "Lightning hue zero and numeric input",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.87",
+    "sha256": "626D46AB279BD57B13DB652A67FFDDF30BC324D50D263D6189CA587A9E0696C9",
+    "revision": "Theme and sharing controls; Obstruction range",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.87",
+      "sha256": "626D46AB279BD57B13DB652A67FFDDF30BC324D50D263D6189CA587A9E0696C9",
+      "revision": "Theme and sharing controls; Obstruction range",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.88",
+    "sha256": "B2B114B4ED02D960EAC06E90A22702B7C1881139D6E982E6C4E4A8C385EE3685",
+    "revision": "Obstruction default 300%",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "2.88",
+      "sha256": "B2B114B4ED02D960EAC06E90A22702B7C1881139D6E982E6C4E4A8C385EE3685",
+      "revision": "Obstruction default 300%",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.89",
+    "sha256": "547C34E4FF19937A115FFF41737F7115AE486FF126D1EF710CA4E09E28A747F9",
+    "revision": "Obstruction angle ramp",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.89",
+      "sha256": "547C34E4FF19937A115FFF41737F7115AE486FF126D1EF710CA4E09E28A747F9",
+      "revision": "Obstruction angle ramp",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.90",
+    "sha256": "F15FE7FA8DBEABBEBECA73FE74B5234345DD2F4D6BA819C73FF6C1A627CE9619",
+    "revision": "Weighted hidden-history ramp",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.90",
+      "sha256": "F15FE7FA8DBEABBEBECA73FE74B5234345DD2F4D6BA819C73FF6C1A627CE9619",
+      "revision": "Weighted hidden-history ramp",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.91",
+    "sha256": "7531351AE6DBA94FD6113732E56470CFB084ACBD38976144381148DF664541B2",
+    "revision": "History-only obstruction",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.91",
+      "sha256": "7531351AE6DBA94FD6113732E56470CFB084ACBD38976144381148DF664541B2",
+      "revision": "History-only obstruction",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.92",
+    "sha256": "9122714D29B30B65A00DBFD195A3F01FD9FF98ECDA73F96F1E4780879C897A78",
+    "revision": "Shared palette delivery",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.92",
+      "sha256": "9122714D29B30B65A00DBFD195A3F01FD9FF98ECDA73F96F1E4780879C897A78",
+      "revision": "Shared palette delivery",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.93",
+    "sha256": "C978067480653E9F7FB21148D51DEFB6365E5719FC0921B7271234C9BAF2E0A4",
+    "revision": "Lightning zoom",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.93",
+      "sha256": "C978067480653E9F7FB21148D51DEFB6365E5719FC0921B7271234C9BAF2E0A4",
+      "revision": "Lightning zoom",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.94",
+    "sha256": "B3BB76895D59B2BDFE4C2F89DA793802B22EE59AA6FE5FFA86DE85BD17AC5CB9",
+    "revision": "Original Elite Lightning presentation",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.94",
+      "sha256": "B3BB76895D59B2BDFE4C2F89DA793802B22EE59AA6FE5FFA86DE85BD17AC5CB9",
+      "revision": "Original Elite Lightning presentation",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.95",
+    "sha256": "69CBA317BAF7AF933094C0673DB5426D048C7D1B2372826CBB45C91BC3574EC6",
+    "revision": "Active Non-team theme",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.95",
+      "sha256": "69CBA317BAF7AF933094C0673DB5426D048C7D1B2372826CBB45C91BC3574EC6",
+      "revision": "Active Non-team theme",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.96",
+    "sha256": "E47E9F31626BE01209DFAF39893841E2D85CD223F5A0E7E06027FECFAFDEBE67",
+    "revision": "Lightning pickup materials",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "2.96",
+      "sha256": "E47E9F31626BE01209DFAF39893841E2D85CD223F5A0E7E06027FECFAFDEBE67",
+      "revision": "Lightning pickup materials",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.97",
+    "sha256": "9B76C0A2948B7CA1BD50340B7C907CF7944D4213E4762E213FBC02E236EA042C",
+    "revision": "Theme tab outline",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.97",
+      "sha256": "9B76C0A2948B7CA1BD50340B7C907CF7944D4213E4762E213FBC02E236EA042C",
+      "revision": "Theme tab outline",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.98",
+    "sha256": "612DA52C39466D2D959F9D675E13AAAB937BE00B6E17D7FD7CCEB732022B2D85",
+    "revision": "Lightning zoom and charged-effect timing",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.98",
+      "sha256": "612DA52C39466D2D959F9D675E13AAAB937BE00B6E17D7FD7CCEB732022B2D85",
+      "revision": "Lightning zoom and charged-effect timing",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "2.99",
+    "sha256": "163C08EAE05F4DE6452B3AE7CE6BD828EE7119A704238B90C264A1A4A27EAD4C",
+    "revision": "Rocket model and ammo colors",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "2.99",
+      "sha256": "163C08EAE05F4DE6452B3AE7CE6BD828EE7119A704238B90C264A1A4A27EAD4C",
+      "revision": "Rocket model and ammo colors",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.00",
+    "sha256": "C38416C700F9F12B16015002A56778A589ECB8967D0FB3C7E324C89C288012F8",
+    "revision": "Rocket drops and switches",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.00",
+      "sha256": "C38416C700F9F12B16015002A56778A589ECB8967D0FB3C7E324C89C288012F8",
+      "revision": "Rocket drops and switches",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.01",
+    "sha256": "2FAD9DC993F78D91A1273745C81AF26CD667FCA84F9278DF1385AA42289BAE1B",
+    "revision": "Link and Flak model sources",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.01",
+      "sha256": "2FAD9DC993F78D91A1273745C81AF26CD667FCA84F9278DF1385AA42289BAE1B",
+      "revision": "Link and Flak model sources",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.02",
+    "sha256": "2B80F0774FF7E2E12420DDB985A0E9604C6CE987D165C2F0F6283C4CB5F3ABB6",
+    "revision": "Shock prediction preservation",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.02",
+      "sha256": "2B80F0774FF7E2E12420DDB985A0E9604C6CE987D165C2F0F6283C4CB5F3ABB6",
+      "revision": "Shock prediction preservation",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.03",
+    "sha256": "60AB7FB42E4593CC0853DE466EE09C60F5AA2F118E4805D8DF1E08A52A24AE83",
+    "revision": "Native model alignment",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.03",
+      "sha256": "60AB7FB42E4593CC0853DE466EE09C60F5AA2F118E4805D8DF1E08A52A24AE83",
+      "revision": "Native model alignment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.04",
+    "sha256": "D01D578D01310892C0EEDB59E178F30D77D361491CC93C80721800B0CC943D75",
+    "revision": "Bio third-person and ammo saturation",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.04",
+      "sha256": "D01D578D01310892C0EEDB59E178F30D77D361491CC93C80721800B0CC943D75",
+      "revision": "Bio third-person and ammo saturation",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.05",
+    "sha256": "E4687B8E0A139BFA1CABEA381B5901999D4ACACAFD89D352EBF5E93ECC177354",
+    "revision": "Link saturation and screens",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.05",
+      "sha256": "E4687B8E0A139BFA1CABEA381B5901999D4ACACAFD89D352EBF5E93ECC177354",
+      "revision": "Link saturation and screens",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.06",
+    "sha256": "F4B6331C968C9D9853F59768CB6A88F3980AC780E7F70B66B017D516C2789E99",
+    "revision": "Shock model source",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.06",
+      "sha256": "F4B6331C968C9D9853F59768CB6A88F3980AC780E7F70B66B017D516C2789E99",
+      "revision": "Shock model source",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.07",
+    "sha256": "A5BEDAFC266B355F706910EF3389EAB0F84EF7C6B4586FBEA764D63DF6092CE5",
+    "revision": "Native Link screen redraw",
+    "status": "Record only — exact artifact unavailable",
+    "source": {
+      "version": "3.07",
+      "sha256": "A5BEDAFC266B355F706910EF3389EAB0F84EF7C6B4586FBEA764D63DF6092CE5",
+      "revision": "Native Link screen redraw",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Record only — exact artifact unavailable",
+      "packageVerified": false,
+      "recordOnly": true,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.08",
+    "sha256": "36082E6CBA29AD38C6FC95BCE8BD009BE972A51CFDB31BBC18DE7371596CDB67",
+    "revision": "Shock rear stripes",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.08",
+      "sha256": "36082E6CBA29AD38C6FC95BCE8BD009BE972A51CFDB31BBC18DE7371596CDB67",
+      "revision": "Shock rear stripes",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.09",
+    "sha256": "4E85E4745853B31CAF381B7E7E258A9B485DBE1E72E4D779E4F34C3E95A69546",
+    "revision": "Sniper model accents",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.09",
+      "sha256": "4E85E4745853B31CAF381B7E7E258A9B485DBE1E72E4D779E4F34C3E95A69546",
+      "revision": "Sniper model accents",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.10",
+    "sha256": "AAEBD544B07FC026DA2A863BE5322F54210D1D15531B28020F718683945EAB01",
+    "revision": "Link screen ammo readout",
+    "status": "Record only — exact artifact unavailable",
+    "source": {
+      "version": "3.10",
+      "sha256": "AAEBD544B07FC026DA2A863BE5322F54210D1D15531B28020F718683945EAB01",
+      "revision": "Link screen ammo readout",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Record only — exact artifact unavailable",
+      "packageVerified": false,
+      "recordOnly": true,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.11",
+    "sha256": "7DB30C0C9F4EEA57E44CF77E21905BB96AE637C39B6EB7B888B9955C120EB6E3",
+    "revision": "First-person Sniper accents",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.11",
+      "sha256": "7DB30C0C9F4EEA57E44CF77E21905BB96AE637C39B6EB7B888B9955C120EB6E3",
+      "revision": "First-person Sniper accents",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.12",
+    "sha256": "621032C5D100FDF4FCA1DC00929F0C590CF132EBD34B5564EFA4C4CBDBD1C7B4",
+    "revision": "Rocket front-color alignment work",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.12",
+      "sha256": "621032C5D100FDF4FCA1DC00929F0C590CF132EBD34B5564EFA4C4CBDBD1C7B4",
+      "revision": "Rocket front-color alignment work",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.13",
+    "sha256": "C5E3E68BDE61A713ABA10528C6AA0584B6141DCF6ACFC36ACAC51DBF7692B1A0",
+    "revision": "Rocket front-light alignment",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.13",
+      "sha256": "C5E3E68BDE61A713ABA10528C6AA0584B6141DCF6ACFC36ACAC51DBF7692B1A0",
+      "revision": "Rocket front-light alignment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.14",
+    "sha256": "FF0F699CF25978289FF0ED2316796033B55F4B727CE690522CD91F31AD836B51",
+    "revision": "Rocket Stock alignment",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.14",
+      "sha256": "FF0F699CF25978289FF0ED2316796033B55F4B727CE690522CD91F31AD836B51",
+      "revision": "Rocket Stock alignment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.15",
+    "sha256": "848637A0EDB7AF286D3C179622E9987BF016CFBB05B3676B3780C45548AAE6CF",
+    "revision": "Sniper impact and muzzle colors",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.15",
+      "sha256": "848637A0EDB7AF286D3C179622E9987BF016CFBB05B3676B3780C45548AAE6CF",
+      "revision": "Sniper impact and muzzle colors",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.16",
+    "sha256": "34330449534E2E239B220DB79F494C92D103939694024775C9A0C97E4C5506BF",
+    "revision": "Custom Effects and Health & Armor",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.16",
+      "sha256": "34330449534E2E239B220DB79F494C92D103939694024775C9A0C97E4C5506BF",
+      "revision": "Custom Effects and Health & Armor",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.17",
+    "sha256": "608CB55A83856CC7BFAA702CF0D600FB4AFC82447B57D21B9A08CBD82A76BAE1",
+    "revision": "Sniper effect-color correction",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.17",
+      "sha256": "608CB55A83856CC7BFAA702CF0D600FB4AFC82447B57D21B9A08CBD82A76BAE1",
+      "revision": "Sniper effect-color correction",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.18",
+    "sha256": "CA777BBC03DB03C3BD82BD529ED5652F5C50D6560ED47270D60D63E78CEFC403",
+    "revision": "Warm-up Jump Boots",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.18",
+      "sha256": "CA777BBC03DB03C3BD82BD529ED5652F5C50D6560ED47270D60D63E78CEFC403",
+      "revision": "Warm-up Jump Boots",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.19",
+    "sha256": "0A356E1F7A95A42558725A45599EFAE935201311461254476FDFB89E459349E1",
+    "revision": "Combined release",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.19",
+      "sha256": "0A356E1F7A95A42558725A45599EFAE935201311461254476FDFB89E459349E1",
+      "revision": "Combined release",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.20",
+    "sha256": "5868692A7BAAF401BDDF87686A737A802FC408A275F17B8180A985BB80E6A91A",
+    "revision": "Rotating preview refinements",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.20",
+      "sha256": "5868692A7BAAF401BDDF87686A737A802FC408A275F17B8180A985BB80E6A91A",
+      "revision": "Rotating preview refinements",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.21",
+    "sha256": "AF15F46AA03FAEF612CF1B0344FE9B30D4571FA28213D2747A369854CE504616",
+    "revision": "Weapon preview size",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.21",
+      "sha256": "AF15F46AA03FAEF612CF1B0344FE9B30D4571FA28213D2747A369854CE504616",
+      "revision": "Weapon preview size",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.22",
+    "sha256": "B0400EEE667A88C0FFE9984B55D44F6129728F3ABAA3EF330DD970B7800E250C",
+    "revision": "Shock settings and theme alignment",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.22",
+      "sha256": "B0400EEE667A88C0FFE9984B55D44F6129728F3ABAA3EF330DD970B7800E250C",
+      "revision": "Shock settings and theme alignment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.23",
+    "sha256": "9073B3C2AE915E8A8AD0EC0552E194A799487C1AA792A5D66BDADD9C73860E7F",
+    "revision": "Ammo previews and settings spacing",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.23",
+      "sha256": "9073B3C2AE915E8A8AD0EC0552E194A799487C1AA792A5D66BDADD9C73860E7F",
+      "revision": "Ammo previews and settings spacing",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.24",
+    "sha256": "5436BA8EEB69254F04456460FD5F74402AD8E412089FE0337A755C1A61D14813",
+    "revision": "Link ammo digit spacing",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.24",
+      "sha256": "5436BA8EEB69254F04456460FD5F74402AD8E412089FE0337A755C1A61D14813",
+      "revision": "Link ammo digit spacing",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.25",
+    "sha256": "400D2244C591009E369DCA8CB537ACCDC169BFFB9D9F2EDA8657C8C932E4E532",
+    "revision": "Visible-glyph ammo centering",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.25",
+      "sha256": "400D2244C591009E369DCA8CB537ACCDC169BFFB9D9F2EDA8657C8C932E4E532",
+      "revision": "Visible-glyph ammo centering",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.26",
+    "sha256": "8906E746C28F56E2F9D6E4550D90DE99F712BC9AECA94EBFE7883FF8A66AC6AC",
+    "revision": "Fire-mode kill-feed option",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.26",
+      "sha256": "8906E746C28F56E2F9D6E4550D90DE99F712BC9AECA94EBFE7883FF8A66AC6AC",
+      "revision": "Fire-mode kill-feed option",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.27",
+    "sha256": "52601E84C936A99DDA5E70BA1716F37D3A211454603E2B4EE616DCA2486E49A2",
+    "revision": "Dialog footer alignment",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.27",
+      "sha256": "52601E84C936A99DDA5E70BA1716F37D3A211454603E2B4EE616DCA2486E49A2",
+      "revision": "Dialog footer alignment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.28",
+    "sha256": "CFAF97EA0658A1C9F13566D1CEA4F9F06760EA7178328E81C9418321316FAB4B",
+    "revision": "Dialog footer divider",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.28",
+      "sha256": "CFAF97EA0658A1C9F13566D1CEA4F9F06760EA7178328E81C9418321316FAB4B",
+      "revision": "Dialog footer divider",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
+    "version": "3.29",
+    "sha256": "3BA3C0065EC73AEE08C595D52ECAE3992495CF9B0FD1976BF08A0ADDE9E607B5",
+    "revision": "Scroll content boundary",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.29",
+      "sha256": "3BA3C0065EC73AEE08C595D52ECAE3992495CF9B0FD1976BF08A0ADDE9E607B5",
+      "revision": "Scroll content boundary",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "2.84"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "2.84"
+    }
+  },
+  {
     "version": "3.30",
     "sha256": "E1E7E3464614CF4BB14B9DFB00F7880BC3058DF3D5FACD6B1B42794F280C7417",
     "revision": "Current weapons, Custom Effects, history-ramp scoring and HUD updates through December 12",
@@ -31238,6 +32498,276 @@
     "status": "Installed server and local"
   },
   {
+    "version": "3.31",
+    "sha256": "9691E68C85E7D3B969C64A627BEAE0B884F72D9C4CD90A0A2B1AA64548681176",
+    "revision": "Goo released on death",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.31",
+      "sha256": "9691E68C85E7D3B969C64A627BEAE0B884F72D9C4CD90A0A2B1AA64548681176",
+      "revision": "Goo released on death",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.32",
+    "sha256": "C0705CC3EA2986AC194F9D4D47C15D0FD59BBA50FFAAD03201F6C18091B93D02",
+    "revision": "Projectile speed settings",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.32",
+      "sha256": "C0705CC3EA2986AC194F9D4D47C15D0FD59BBA50FFAAD03201F6C18091B93D02",
+      "revision": "Projectile speed settings",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.33",
+    "sha256": "77834D0A8FCF96D929624C6AE8D2FDB2803AA8AE6F90B4EA9C5AE795004A975E",
+    "revision": "Combined compatible release",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.33",
+      "sha256": "77834D0A8FCF96D929624C6AE8D2FDB2803AA8AE6F90B4EA9C5AE795004A975E",
+      "revision": "Combined compatible release",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.34",
+    "sha256": "058EFA899E76B8F6A98A8C987D736BA2203C6F359664B8A275FD46345272A691",
+    "revision": "Flak ball trails",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.34",
+      "sha256": "058EFA899E76B8F6A98A8C987D736BA2203C6F359664B8A275FD46345272A691",
+      "revision": "Flak ball trails",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.35",
+    "sha256": "61CDF7C23F1357C917A5367592CBAB68605CA027E3E32FD99D98D2525E3E61C8",
+    "revision": "Charged Goo kill-feed scale",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.35",
+      "sha256": "61CDF7C23F1357C917A5367592CBAB68605CA027E3E32FD99D98D2525E3E61C8",
+      "revision": "Charged Goo kill-feed scale",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.36",
+    "sha256": "EC731FFBCF96235D2786881BD12481FF892E0DB2BA57D02A9AF8BFF3D1804440",
+    "revision": "Rocket color-source follow-up",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.36",
+      "sha256": "EC731FFBCF96235D2786881BD12481FF892E0DB2BA57D02A9AF8BFF3D1804440",
+      "revision": "Rocket color-source follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.37",
+    "sha256": "ECAA1B72C6F787E57F8361013E3667EE9AB6B2D17CA63F41DB545C22150BECBD",
+    "revision": "Kill-feed artwork and controls",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.37",
+      "sha256": "ECAA1B72C6F787E57F8361013E3667EE9AB6B2D17CA63F41DB545C22150BECBD",
+      "revision": "Kill-feed artwork and controls",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.38",
+    "sha256": "C0B01CDE01EE086A30287654456F49F936F7AF83931C0D4A18513CBE0CD93684",
+    "revision": "Kill-feed opacity and Stinger artwork",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.38",
+      "sha256": "C0B01CDE01EE086A30287654456F49F936F7AF83931C0D4A18513CBE0CD93684",
+      "revision": "Kill-feed opacity and Stinger artwork",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
+    "version": "3.39",
+    "sha256": "B8C0BFAF85B81F06B56BBD843565B79963BF58BC0F5095903A8CA00FB8B47FCF",
+    "revision": "Kill-feed selector and previews",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.39",
+      "sha256": "B8C0BFAF85B81F06B56BBD843565B79963BF58BC0F5095903A8CA00FB8B47FCF",
+      "revision": "Kill-feed selector and previews",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.30"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.30"
+    }
+  },
+  {
     "version": "3.43",
     "sha256": "EF379AF870AB260D8D01390C035C4C03304A86B070CDC9A4874ED7A0525B2705",
     "revision": "Stinger grenade component fix and updated HUD and scoreboard guide",
@@ -31607,6 +33137,96 @@
       "evidence": "release-through-20261218-evidence.json"
     },
     "status": "Installed on server"
+  },
+  {
+    "version": "3.44",
+    "sha256": "5EF1A86DBBCC30D1291F7456EE5CE06607F1796AE32BCDBDE04D1FC6E0724768",
+    "revision": "Scorecard shot tracking",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.44",
+      "sha256": "5EF1A86DBBCC30D1291F7456EE5CE06607F1796AE32BCDBDE04D1FC6E0724768",
+      "revision": "Scorecard shot tracking",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.43"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.43"
+    }
+  },
+  {
+    "version": "3.45",
+    "sha256": "0395B67181518EE505B1943A9DBC08C9E36EAD5B656BF075B9277600E5470C19",
+    "revision": "Scorecard accuracy and awards",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.45",
+      "sha256": "0395B67181518EE505B1943A9DBC08C9E36EAD5B656BF075B9277600E5470C19",
+      "revision": "Scorecard accuracy and awards",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.43"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.43"
+    }
+  },
+  {
+    "version": "3.46",
+    "sha256": "4E236956640F15AB40BD2530DD64CD9A32D89BA3D024472DC52920D5A88811C2",
+    "revision": "Absolute scorecard counters",
+    "status": "Archived — installation recorded",
+    "source": {
+      "version": "3.46",
+      "sha256": "4E236956640F15AB40BD2530DD64CD9A32D89BA3D024472DC52920D5A88811C2",
+      "revision": "Absolute scorecard counters",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Archived — installation recorded",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.43"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.43"
+    }
   },
   {
     "version": "3.47",
@@ -32337,6 +33957,1542 @@
     "status": "Installed on client and server"
   },
   {
+    "version": "3.49",
+    "sha256": "EE089622C7C5A4FE56873098DEE7025A2C51AE1E8DB61FC638A8F808E2375747",
+    "revision": "Health/armor discovery cache",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.49",
+      "sha256": "EE089622C7C5A4FE56873098DEE7025A2C51AE1E8DB61FC638A8F808E2375747",
+      "revision": "Health/armor discovery cache",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.50",
+    "sha256": "FB44F2E6DA16CA978810F5BE5F215EF9123D5463F6F91109793B0ADADC113E66",
+    "revision": "Pickup-light and dialog discovery",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.50",
+      "sha256": "FB44F2E6DA16CA978810F5BE5F215EF9123D5463F6F91109793B0ADADC113E66",
+      "revision": "Pickup-light and dialog discovery",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.51",
+    "sha256": "BC35C23D8C275387018ACCD1C480E6FECE65C1ACC0D9C297C6F64B8DB45AC466",
+    "revision": "Apply-driven health/armor refresh",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.51",
+      "sha256": "BC35C23D8C275387018ACCD1C480E6FECE65C1ACC0D9C297C6F64B8DB45AC466",
+      "revision": "Apply-driven health/armor refresh",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.52",
+    "sha256": "1ABED649612E92D30F9AA2E39EB042B658681E25F6D58C5A6683CE12A4755C6F",
+    "revision": "Settings refresh and startup work",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.52",
+      "sha256": "1ABED649612E92D30F9AA2E39EB042B658681E25F6D58C5A6683CE12A4755C6F",
+      "revision": "Settings refresh and startup work",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.53",
+    "sha256": "42E1BB1D75D402393BBAF985981C8AC2171739F52B31FB2CA84247D4C7DB7DDE",
+    "revision": "Settings dialog notifies the HUD",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.53",
+      "sha256": "42E1BB1D75D402393BBAF985981C8AC2171739F52B31FB2CA84247D4C7DB7DDE",
+      "revision": "Settings dialog notifies the HUD",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.54",
+    "sha256": "F1FB392D7CE6061FF802783A88742EDC87CA8EF32EA17C273441883FDCCC6545",
+    "revision": "Apply refreshes model tints",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.54",
+      "sha256": "F1FB392D7CE6061FF802783A88742EDC87CA8EF32EA17C273441883FDCCC6545",
+      "revision": "Apply refreshes model tints",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.55",
+    "sha256": "666AC2B81AD53774E87B66F3CC84DABCF7A6CFBAF3991283A822657D44E96CF9",
+    "revision": "Equip-driven model tint",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.55",
+      "sha256": "666AC2B81AD53774E87B66F3CC84DABCF7A6CFBAF3991283A822657D44E96CF9",
+      "revision": "Equip-driven model tint",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.56",
+    "sha256": "B128F813BD33989560F4326B4F823B4AC680408B7B756EE8B6974CE83AD54A96",
+    "revision": "Sniper owner-attach tint",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.56",
+      "sha256": "B128F813BD33989560F4326B4F823B4AC680408B7B756EE8B6974CE83AD54A96",
+      "revision": "Sniper owner-attach tint",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.57",
+    "sha256": "33815B163C02F9E5862B5DC0F70D9214BE02C773DCD8671ABFE5E94962C4E43A",
+    "revision": "Additional equip tint hooks",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.57",
+      "sha256": "33815B163C02F9E5862B5DC0F70D9214BE02C773DCD8671ABFE5E94962C4E43A",
+      "revision": "Additional equip tint hooks",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.58",
+    "sha256": "CECEC73C20EC83014B6C568C396315E6E28441439946B7FA3DDBF2FE4C2B8E45",
+    "revision": "Remaining equip tint hooks",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.58",
+      "sha256": "CECEC73C20EC83014B6C568C396315E6E28441439946B7FA3DDBF2FE4C2B8E45",
+      "revision": "Remaining equip tint hooks",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.59",
+    "sha256": "80223B53B2F3318DE1D9E239A2BB7DC821B9795DBFD9E510AEF4CD9F904AF5A4",
+    "revision": "Single-actor tint initialization",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.59",
+      "sha256": "80223B53B2F3318DE1D9E239A2BB7DC821B9795DBFD9E510AEF4CD9F904AF5A4",
+      "revision": "Single-actor tint initialization",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.60",
+    "sha256": "1B2FF9E7B367F9F2D7B3BD7B900BC6F83B96347129A5C9316685FBC4B7833513",
+    "revision": "Faster pickup-refresh experiment",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.60",
+      "sha256": "1B2FF9E7B367F9F2D7B3BD7B900BC6F83B96347129A5C9316685FBC4B7833513",
+      "revision": "Faster pickup-refresh experiment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.61",
+    "sha256": "E88DBEA0292BA37707A3E51095C5FB75EA130F4E0EAFF2217DEA17918F7F2BC1",
+    "revision": "Rocket attachment tint hook",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.61",
+      "sha256": "E88DBEA0292BA37707A3E51095C5FB75EA130F4E0EAFF2217DEA17918F7F2BC1",
+      "revision": "Rocket attachment tint hook",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.62",
+    "sha256": "EFCF415476E618069E3E37B01FE338B31CBB6C455EF0BA0E93406C860715D091",
+    "revision": "Glow refresh on equip",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.62",
+      "sha256": "EFCF415476E618069E3E37B01FE338B31CBB6C455EF0BA0E93406C860715D091",
+      "revision": "Glow refresh on equip",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.63",
+    "sha256": "F79910F3D5A002E8F8138719428AD49FA47B1F413A483DEA509347F36BECCB13",
+    "revision": "Dropped-weapon tint entry",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.63",
+      "sha256": "F79910F3D5A002E8F8138719428AD49FA47B1F413A483DEA509347F36BECCB13",
+      "revision": "Dropped-weapon tint entry",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.64",
+    "sha256": "BC1AD654FB823C1C402CC4DF237C18EC031742C1A59C1574BC38CE2421598F48",
+    "revision": "Tint initialization follow-up",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.64",
+      "sha256": "BC1AD654FB823C1C402CC4DF237C18EC031742C1A59C1574BC38CE2421598F48",
+      "revision": "Tint initialization follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.65",
+    "sha256": "E73E56EB51B6D73DBC3D0AB513538292DFECE5FDD187C64D6201F868E8435DD6",
+    "revision": "Grenade equip-hook rollback",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.65",
+      "sha256": "E73E56EB51B6D73DBC3D0AB513538292DFECE5FDD187C64D6201F868E8435DD6",
+      "revision": "Grenade equip-hook rollback",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.66",
+    "sha256": "2459CDA2BDC7CAB93023FFD8EE4B7C7D291A05BE21F903EFB43BDB65D83B41DF",
+    "revision": "Dropped Rocket readiness",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.66",
+      "sha256": "2459CDA2BDC7CAB93023FFD8EE4B7C7D291A05BE21F903EFB43BDB65D83B41DF",
+      "revision": "Dropped Rocket readiness",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.67",
+    "sha256": "4B9FB6292E843187911FD19D4A3D7F76E4069A4419DF062E7545008CCB3CDC7E",
+    "revision": "Dropped-pickup coverage",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.67",
+      "sha256": "4B9FB6292E843187911FD19D4A3D7F76E4069A4419DF062E7545008CCB3CDC7E",
+      "revision": "Dropped-pickup coverage",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.69",
+    "sha256": "717D2F0CF2C7DEA8F6F016C2F4D79840591394A22B6E381C893C2908E10C6AC5",
+    "revision": "Ammo discovery invalidation",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.69",
+      "sha256": "717D2F0CF2C7DEA8F6F016C2F4D79840591394A22B6E381C893C2908E10C6AC5",
+      "revision": "Ammo discovery invalidation",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.70",
+    "sha256": "67CA7C327F56A224027F13966E1F1AF3CE2EBA4E02ED7E983F6942F133C195F0",
+    "revision": "Discovery-cache follow-up",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.70",
+      "sha256": "67CA7C327F56A224027F13966E1F1AF3CE2EBA4E02ED7E983F6942F133C195F0",
+      "revision": "Discovery-cache follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.71",
+    "sha256": "80F10985D35B7E7144BD0E31786A6BE855BACD562A43C95791F32FDD96C14C74",
+    "revision": "World-tint discovery follow-up",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.71",
+      "sha256": "80F10985D35B7E7144BD0E31786A6BE855BACD562A43C95791F32FDD96C14C74",
+      "revision": "World-tint discovery follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.72",
+    "sha256": "24516B5ACC9AF42CB7893BC8F31ABA23CBA7CD2F9AFDE924739A80BDF0AD4E94",
+    "revision": "Map-pickup discovery experiment",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.72",
+      "sha256": "24516B5ACC9AF42CB7893BC8F31ABA23CBA7CD2F9AFDE924739A80BDF0AD4E94",
+      "revision": "Map-pickup discovery experiment",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.73",
+    "sha256": "332CEE74A5B8BEDBFE2C387C615DD1CA0E8DC57DF7449F861156620D73749960",
+    "revision": "Periodic stand discovery restored",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.73",
+      "sha256": "332CEE74A5B8BEDBFE2C387C615DD1CA0E8DC57DF7449F861156620D73749960",
+      "revision": "Periodic stand discovery restored",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.74",
+    "sha256": "B201596D749C49987A9286633EB6F17845F60B95FF306BC1AD7EBB9DFD5038FB",
+    "revision": "Palette-ready Shock refresh",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.74",
+      "sha256": "B201596D749C49987A9286633EB6F17845F60B95FF306BC1AD7EBB9DFD5038FB",
+      "revision": "Palette-ready Shock refresh",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.75",
+    "sha256": "C2371E4AE08A4463A4626AA2ADDF4F0E5A3D5F1AD0294D2A62F60227B9FD6EDC",
+    "revision": "Palette-ready equipped refresh",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.75",
+      "sha256": "C2371E4AE08A4463A4626AA2ADDF4F0E5A3D5F1AD0294D2A62F60227B9FD6EDC",
+      "revision": "Palette-ready equipped refresh",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.76",
+    "sha256": "14D544953540DB995F678AE37F80BC5F91AA4E78B990FC8711350CFD39CF125D",
+    "revision": "Replay view-target tint refresh",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.76",
+      "sha256": "14D544953540DB995F678AE37F80BC5F91AA4E78B990FC8711350CFD39CF125D",
+      "revision": "Replay view-target tint refresh",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.77",
+    "sha256": "98520E510A636088F01262A825894E0BD06F249801409ED890A33342587443B3",
+    "revision": "Event-driven effects and breakdowns",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.77",
+      "sha256": "98520E510A636088F01262A825894E0BD06F249801409ED890A33342587443B3",
+      "revision": "Event-driven effects and breakdowns",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.79",
+    "sha256": "2E1CBBA0BCFD8B8AD8B320750E0B29E1CFA1CF53FBA8D993B884A6F1991ABACC",
+    "revision": "Palette-publication glow refresh",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.79",
+      "sha256": "2E1CBBA0BCFD8B8AD8B320750E0B29E1CFA1CF53FBA8D993B884A6F1991ABACC",
+      "revision": "Palette-publication glow refresh",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.80",
+    "sha256": "8EAEE7FC9DDD8F93E92D67464BEC307B4D9BD9C365E71FA60DD53D57FCF81AE8",
+    "revision": "Glow uses the existing weapon pass",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.80",
+      "sha256": "8EAEE7FC9DDD8F93E92D67464BEC307B4D9BD9C365E71FA60DD53D57FCF81AE8",
+      "revision": "Glow uses the existing weapon pass",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.81",
+    "sha256": "390F2E96D5F0730487B631DEDC4CDA72C47B358064CAAF3B8702D770362F10BE",
+    "revision": "Remote Shock beam material slots",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.81",
+      "sha256": "390F2E96D5F0730487B631DEDC4CDA72C47B358064CAAF3B8702D770362F10BE",
+      "revision": "Remote Shock beam material slots",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.83",
+    "sha256": "9A7A8A8050FCB677F171BCDA6259A60200ADD329F4F6513F1E46D17F759C595A",
+    "revision": "Grenade sleeve tint",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.83",
+      "sha256": "9A7A8A8050FCB677F171BCDA6259A60200ADD329F4F6513F1E46D17F759C595A",
+      "revision": "Grenade sleeve tint",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.84",
+    "sha256": "E31F6C008F572F8D3065BA098E84CC01DDD6EC38B1F713E62836EFC3AC1662D7",
+    "revision": "Nerf Your Own Sniper",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.84",
+      "sha256": "E31F6C008F572F8D3065BA098E84CC01DDD6EC38B1F713E62836EFC3AC1662D7",
+      "revision": "Nerf Your Own Sniper",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.85",
+    "sha256": "86B46D5C0B32086A6C0D325C7536DB51588FA3D44795F69A277D2F193B885766",
+    "revision": "Sniper control layout",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.85",
+      "sha256": "86B46D5C0B32086A6C0D325C7536DB51588FA3D44795F69A277D2F193B885766",
+      "revision": "Sniper control layout",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.86",
+    "sha256": "D8A6E9D07C79A0956B9B2B7611403053C188BFBCF3860AC595FE4DC7B53E578B",
+    "revision": "Sniper settings command delivery",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.86",
+      "sha256": "D8A6E9D07C79A0956B9B2B7611403053C188BFBCF3860AC595FE4DC7B53E578B",
+      "revision": "Sniper settings command delivery",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.87",
+    "sha256": "31141BF31ECF2AAB4D83D8C1514B3F56F1E20E537D5C4B14DC5E62FC4020AC89",
+    "revision": "Server Sniper command",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.87",
+      "sha256": "31141BF31ECF2AAB4D83D8C1514B3F56F1E20E537D5C4B14DC5E62FC4020AC89",
+      "revision": "Server Sniper command",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.88",
+    "sha256": "83C49E63DD5AC7F36F42E442D1B9E68FE94D67B96E76F7E5EBE0BF1EF6BA19CE",
+    "revision": "Connected Sniper prediction",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.88",
+      "sha256": "83C49E63DD5AC7F36F42E442D1B9E68FE94D67B96E76F7E5EBE0BF1EF6BA19CE",
+      "revision": "Connected Sniper prediction",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.89",
+    "sha256": "7725E6694636CE19A75DAFF849A0EB3D0E75E1D201A86372929D99D2F65A34F0",
+    "revision": "Warm-up Sniper behavior",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.89",
+      "sha256": "7725E6694636CE19A75DAFF849A0EB3D0E75E1D201A86372929D99D2F65A34F0",
+      "revision": "Warm-up Sniper behavior",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.90",
+    "sha256": "702E7D207367B77A401FE10D5430FD8AE0CF563FE946061450E0AA7C90ECF2B6",
+    "revision": "Connected nerfed-shot feedback",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.90",
+      "sha256": "702E7D207367B77A401FE10D5430FD8AE0CF563FE946061450E0AA7C90ECF2B6",
+      "revision": "Connected nerfed-shot feedback",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.91",
+    "sha256": "A6C89AE9E23A469B254E59728CA27C18356A62274C5B30A489CA308E0378A79E",
+    "revision": "Sniper notice follow-up",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.91",
+      "sha256": "A6C89AE9E23A469B254E59728CA27C18356A62274C5B30A489CA308E0378A79E",
+      "revision": "Sniper notice follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.92",
+    "sha256": "7161492373DCF655C8DE955064C1A9908F5DC5B2F3606C2B2A53D40A1D662049",
+    "revision": "First-shot Sniper follow-up",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.92",
+      "sha256": "7161492373DCF655C8DE955064C1A9908F5DC5B2F3606C2B2A53D40A1D662049",
+      "revision": "First-shot Sniper follow-up",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.93",
+    "sha256": "B99D028D0C249FA421EF800CD9EEB3D77FA402FDC1A06901864D2CAB4E5285B9",
+    "revision": "Flak impact material repair",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.93",
+      "sha256": "B99D028D0C249FA421EF800CD9EEB3D77FA402FDC1A06901864D2CAB4E5285B9",
+      "revision": "Flak impact material repair",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.97",
+    "sha256": "4DA49944DE1BF4785FE43E3FD09FB24B3EAE6AB2233737F192C56A9A10422655",
+    "revision": "Link primary core and ember hue",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.97",
+      "sha256": "4DA49944DE1BF4785FE43E3FD09FB24B3EAE6AB2233737F192C56A9A10422655",
+      "revision": "Link primary core and ember hue",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.98",
+    "sha256": "D1289CD0553664CEC22E758A7FDAD4552C1234D9CB68E0FEE4C5E6E8D0292263",
+    "revision": "Neutral Link color-scale revision",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.98",
+      "sha256": "D1289CD0553664CEC22E758A7FDAD4552C1234D9CB68E0FEE4C5E6E8D0292263",
+      "revision": "Neutral Link color-scale revision",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "3.99",
+    "sha256": "CC5D223898BFB46D4EBDB420A16415BAA3DAE06524F0326B8B9FFD523C16AFB0",
+    "revision": "Link hue edge correction",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "3.99",
+      "sha256": "CC5D223898BFB46D4EBDB420A16415BAA3DAE06524F0326B8B9FFD523C16AFB0",
+      "revision": "Link hue edge correction",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "4.00",
+    "sha256": "6C9B59D1470AD24FA0CE364E44ADEB704D8D446F334D3440260AA8B016F2AC50",
+    "revision": "Combined Link and Sniper follow-ups",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "4.00",
+      "sha256": "6C9B59D1470AD24FA0CE364E44ADEB704D8D446F334D3440260AA8B016F2AC50",
+      "revision": "Combined Link and Sniper follow-ups",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "4.01",
+    "sha256": "8EA7F83832CD2689FAF55F69A032847C25E4E6E23C66819B52777BE44E164400",
+    "revision": "Ember hue, Shock pickup and settings merge",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "4.01",
+      "sha256": "8EA7F83832CD2689FAF55F69A032847C25E4E6E23C66819B52777BE44E164400",
+      "revision": "Ember hue, Shock pickup and settings merge",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
+    "version": "4.02",
+    "sha256": "64BD5C9C249F094FF26536EB4461177CDEC3CECF8C577B9218E5E146DD81B53E",
+    "revision": "Combined version labels and scoreboard hue preview",
+    "status": "Staged — historical candidate",
+    "source": {
+      "version": "4.02",
+      "sha256": "64BD5C9C249F094FF26536EB4461177CDEC3CECF8C577B9218E5E146DD81B53E",
+      "revision": "Combined version labels and scoreboard hue preview",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Staged — historical candidate",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "3.48"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "3.48"
+    }
+  },
+  {
     "version": "4.03",
     "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
     "revision": "Spectacular +40; current Sniper and color settings branch",
@@ -32718,6 +35874,91 @@
         "source": "release-through-20261224-evidence.json",
         "revision": "Scoreboard hint pairing and bilinear triangle, retaining peek cursor and hue preview",
         "status": "Installed on local client and loopback practice server; public server not targeted",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true,
+        "recordedRedirectDownloadVerified": true
+      },
+      "splash": {
+        "version": null,
+        "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
+        "filename": "10K-Splash-WindowsNoEditor.pak",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Local package identity only; revision not established",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": false,
+        "recordedRedirectDownloadVerified": false,
+        "status": "Local copy verified; deployment and behavior not rechecked"
+      },
+      "combo": {
+        "version": "0.15",
+        "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
+        "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+        "revision": "History-ramp obstruction defaults",
+        "recordedRuntimeVerified": false,
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+      },
+      "weapons": {
+        "version": "3.43",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "EF379AF870AB260D8D01390C035C4C03304A86B070CDC9A4874ED7A0525B2705",
+        "source": "latest-release.json",
+        "revision": "Supply native Rocket slot 1 on the Stinger grenade component",
+        "status": "Installed on server",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      }
+    }
+  },
+  {
+    "version": "4.04",
+    "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+    "revision": "Projectile weapon-bar default On; retains Spectacular +40",
+    "status": "Installed on local client and loopback practice server; public production server not rechecked",
+    "source": {
+      "version": "4.04",
+      "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+      "revision": "Projectile weapon-bar default candidate",
+      "source": "release-intermediate-archive-evidence.json",
+      "status": "Installed on local client and loopback practice server; public production server not rechecked",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "4.03"
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault",
+        "spectacularDamageBonus",
+        "ownSniperDiameter"
+      ],
+      "evidence": "release-intermediate-archive-evidence.json",
+      "inheritedCalculatorSnapshot": "4.03"
+    },
+    "companionComponents": {
+      "hud": {
+        "version": "2.26",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "sha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
+        "source": "release-intermediate-archive-evidence.json",
+        "revision": "Numeric scorecard snapshots, exact-key counter caches and efficient client rebuilding",
+        "status": "Installed on local client and loopback practice server; public production server not rechecked",
         "recordedRuntimeVerified": false,
         "recordedTargetedInstallVerified": true
       },

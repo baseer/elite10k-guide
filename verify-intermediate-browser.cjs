@@ -1,0 +1,24 @@
+const fs=require('fs'),p=require('path'),http=require('http'),assert=require('assert');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+(async()=>{
+ const server=http.createServer((req,res)=>{let f=p.join(__dirname,decodeURIComponent(req.url.split('?')[0]));if(f.endsWith(p.sep))f+='index.html';try{res.setHeader('Content-Type',f.endsWith('.js')?'text/javascript':f.endsWith('.css')?'text/css':f.endsWith('.json')?'application/json':'text/html');res.end(fs.readFileSync(f));}catch{res.statusCode=404;res.end();}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const base=process.argv[2]||`http://127.0.0.1:${server.address().port}/`,browser=await chromium.launch({channel:'msedge',headless:true}),checks=[],errors=[];
+ try{
+  const page=await browser.newPage();page.on('pageerror',e=>errors.push(String(e)));
+  async function open(route,version){await page.goto(new URL(route,base).href);await page.waitForFunction(v=>window.ELITE_GUIDE?.version===v,version);assert.equal(await page.locator('[data-read-version]').count(),237);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflow');}
+  for(const width of [1440,390]){
+   await page.setViewportSize({width,height:1000});
+   for(const section of ['overview','link']){await open(section+'/?version=3.25&compare=3.23','3.25');assert.equal(await page.locator('[data-release-change]').count(),2);assert((await page.locator('.release-changes').innerText()).includes('ammo'));checks.push({width,section,range:'3.23–3.25',changes:2});if(process.env.SCREENSHOT_DIR&&section==='link')await page.screenshot({path:p.join(process.env.SCREENSHOT_DIR,`isolated-link-${width}.png`),fullPage:true});}
+   await open('rocket/?version=3.25&compare=3.23','3.25');assert.equal(await page.locator('[data-release-change]').count(),0);checks.push({width,section:'rocket',unrelatedLinkChangesHidden:true});
+   await open('sniper/?version=4.00&compare=3.99','4.00');await page.locator('[data-release-change]>summary').click();const text=await page.locator('.release-changes').innerText();assert(text.includes('3D capsule-based'));assert(!text.includes('Neutralized the Link'));assert(!text.includes('Goo model'));checks.push({width,section:'sniper',isolatedDescription:true});
+   await open('combo/?version=4.03&compare=4.02','4.03');assert((await page.locator('.release-changes').innerText()).includes('Spectacular damage +40'));assert.equal(await page.evaluate(()=>window.ELITE_GUIDE.model.combo.bonuses.spectacular),40);checks.push({width,section:'combo',spectacular:40});
+   await open('combo/?version=2.90','2.90');await page.locator('#movement-info > summary').click();assert.equal(await page.locator('#angle-number').count(),0);assert((await page.locator('main').innerText()).includes('movement explorer is disabled'));checks.push({width,version:'2.90',unsupportedExplorerDisabled:true});
+   await open('link/?version=3.07','3.07');assert.equal(await page.locator('[data-read-version="3.07"] small').textContent(),'Record only');assert((await page.locator('main').innerText()).includes('exact pak was not recovered'));checks.push({width,version:'3.07',recordOnly:true});
+   await open('overview/?version=2.88','2.88');assert.equal(await page.locator('[data-read-version="2.88"] small').textContent(),'Staged');checks.push({width,version:'2.88',staged:true});
+   await open('overview/','4.04');assert.equal(await page.locator('[data-read-version="4.04"] small').textContent(),'Installed');assert.equal(await page.evaluate(()=>window.ELITE_GUIDE.hudVersion),'2.26');assert.equal(await page.evaluate(()=>window.ELITE_GUIDE.localOptions.find(x=>x.name==='Show projectile icons in weapon bar').default),'On');checks.push({width,defaultVersion:'4.04',hud:'2.26'});
+   if(process.env.SCREENSHOT_DIR)await page.screenshot({path:p.join(process.env.SCREENSHOT_DIR,`archive-overview-${width}.png`),fullPage:true});
+   await page.locator('.version-menu>summary').click();await page.locator('[data-read-version="3.38"]').click();await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.38');await page.locator('.compare-menu>summary').click();await page.locator('[data-compare-version="3.37"]').click();await page.waitForFunction(()=>window.ELITE_GUIDE?.version==='3.38');assert.equal(new URL(page.url()).searchParams.get('compare'),'3.37');assert(await page.locator('[data-release-change]').count()>0);checks.push({width,dropdownNavigation:true,version:'3.38',compare:'3.37'});
+  }
+  assert.deepStrictEqual(errors,[]);const report={passed:true,base,checks,pageErrors:errors};if(process.env.SCREENSHOT_DIR)fs.writeFileSync(p.join(process.env.SCREENSHOT_DIR,'intermediate-browser-verification.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+ }finally{await browser.close();server.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -2,22 +2,22 @@
   "verifiedDate": "2026-12-24",
   "components": {
     "weapons": {
-      "version": "4.03",
+      "version": "4.04",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
-      "source": "release-through-20261224-evidence.json",
-      "revision": "Spectacular +40; current Sniper and color settings branch",
-      "status": "Installed on local client and loopback practice server; public server not rechecked",
+      "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+      "source": "release-intermediate-archive-evidence.json",
+      "revision": "Projectile weapon-bar default On; retains Spectacular +40",
+      "status": "Installed on local client and loopback practice server; public production server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
     "hud": {
-      "version": "2.25",
+      "version": "2.26",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
-      "source": "release-through-20261224-evidence.json",
-      "revision": "Scoreboard hint pairing and bilinear triangle, retaining peek cursor and hue preview",
-      "status": "Installed on local client and loopback practice server; public server not targeted",
+      "sha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
+      "source": "release-intermediate-archive-evidence.json",
+      "revision": "Numeric scorecard snapshots, exact-key counter caches and efficient client rebuilding",
+      "status": "Installed on local client and loopback practice server; public production server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
@@ -53,7 +53,7 @@
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Weapons v4.03 and optional HUD v2.25 are installed on the local client and loopback practice server. Public-server deployment was not rechecked. Spectacular now adds 40 damage; Nice adds 10 and Amazing adds 20, with the 210 cap retained. Other calculator values inherit the December 21 model unless explicitly noted. Live full-match behavior remains unverified.",
+  "scope": "Weapons v4.04 and optional HUD v2.26 are installed on the local client and loopback practice server. Projectile weapon-bar icons now default On. Spectacular adds 40 damage, with the 210 cap retained. HUD 2.26 reduces repeated scorecard work. Public-server deployment and live full-match behavior were not rechecked; other calculator fields retain their documented inherited model.",
   "calculatorSnapshot": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
@@ -100,28 +100,28 @@
     }
   },
   "latestDocumented": {
-    "version": "4.03",
-    "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
-    "status": "Installed on local client and loopback practice server; public server not rechecked",
-    "source": "release-through-20261224-evidence.json"
+    "version": "4.04",
+    "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+    "status": "Installed on local client and loopback practice server; public production server not rechecked",
+    "source": "release-intermediate-archive-evidence.json"
   },
-  "defaultGuideVersion": "4.03",
+  "defaultGuideVersion": "4.04",
   "latestHudBuild": {
-    "version": "2.25",
-    "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
-    "status": "Installed on local client and loopback practice server; public server not targeted",
-    "source": "release-through-20261224-evidence.json",
+    "version": "2.26",
+    "sha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
+    "status": "Installed on local client and loopback practice server; public production server not rechecked",
+    "source": "release-intermediate-archive-evidence.json",
     "runtimeVerified": false,
-    "installationReceipt": "hint-triangle-fix/installation-receipt.json"
+    "installationReceipt": "hud226/installation-receipt.json"
   },
   "verifiedLocalCopies": {
     "weapons": {
-      "clientVersion": "4.03",
-      "clientSha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6"
+      "clientVersion": "4.04",
+      "clientSha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F"
     },
     "hud": {
-      "clientVersion": "2.25",
-      "clientSha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939"
+      "clientVersion": "2.26",
+      "clientSha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A"
     }
   }
 }

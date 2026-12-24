@@ -1,5 +1,5 @@
 {
-  "version": "4.03",
+  "version": "4.04",
   "weapons": [
     {
       "id": "shock",
@@ -2067,13 +2067,13 @@
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
-  "verifiedDate": "2026-12-21",
-  "assumptions": "Weapons v4.03 and optional HUD v2.25 are installed on the local client and loopback practice server. Public-server deployment was not rechecked. Spectacular now adds 40 damage; Nice adds 10 and Amazing adds 20, with the 210 cap retained. Other calculator values inherit the December 21 model unless explicitly noted. Live full-match behavior remains unverified.",
-  "hudVersion": "2.25",
-  "hudPackageSha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05",
+  "packageSha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+  "verifiedDate": "2026-12-24",
+  "assumptions": "Weapons v4.04 and optional HUD v2.26 are installed on the local client and loopback practice server. Projectile weapon-bar icons now default On. Spectacular adds 40 damage, with the 210 cap retained. HUD 2.26 reduces repeated scorecard work. Public-server deployment and live full-match behavior were not rechecked; other calculator fields retain their documented inherited model.",
+  "hudVersion": "2.26",
+  "hudPackageSha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
   "shockVariantData": "shock-variants.js",
-  "revision": "Spectacular +40, personal Sniper diameter and updated color settings",
+  "revision": "Projectile weapon-bar default On; retains Spectacular +40",
   "model": {
     "combo": {
       "max": 210,
@@ -2418,14 +2418,15 @@
     }
   },
   "releaseSource": {
-    "version": "4.03",
-    "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
-    "revision": "Spectacular +40; current Sniper and color settings branch",
-    "source": "release-through-20261224-evidence.json",
-    "status": "Installed on local client and loopback practice server; public server not rechecked",
+    "version": "4.04",
+    "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
+    "revision": "Projectile weapon-bar default candidate",
+    "source": "release-intermediate-archive-evidence.json",
+    "status": "Installed on local client and loopback practice server; public production server not rechecked",
     "packageVerified": true,
-    "fullRoundtripVerified": true,
-    "releaseReady": false
+    "recordOnly": false,
+    "releaseReady": false,
+    "inheritedCalculatorSnapshot": "4.03"
   },
   "comboMovement": {
     "id": "combo-movement",
@@ -2692,7 +2693,7 @@
       "command": "10kSettings",
       "name": "Show projectile icons in weapon bar",
       "range": "On / Off / Default",
-      "default": "Off",
+      "default": "On",
       "note": "Applies to bottom and right layouts. Unowned projectile icons use empty-slot gray and opacity."
     },
     {
@@ -2701,13 +2702,6 @@
       "range": "Slider / numeric input / Default",
       "default": "60%",
       "note": "Applying 60% clears the saved override regardless of how you set that value."
-    },
-    {
-      "command": "10kSettings",
-      "name": "Nerf Your Own Sniper — Total diameter",
-      "range": "80–100 UU",
-      "default": "100 UU",
-      "note": "Reduces only your own body-shot allowance. Trace radius = (diameter − 80) / 2. Apply publishes the choice to the server. Default and explicitly entering 100 select the same value."
     },
     {
       "command": "10kSettings",
@@ -2729,10 +2723,17 @@
       "range": "Color / Stock / Default",
       "default": "Built-in choice",
       "note": "Choose the configured Goo color or authored Stock model appearance independently of the projectile effect."
+    },
+    {
+      "command": "10kSettings",
+      "name": "Nerf Your Own Sniper — Total diameter",
+      "range": "80–100 UU",
+      "default": "100 UU",
+      "note": "Personal body-shot allowance only; trace radius = (diameter − 80) / 2. Archived feature; no new connected-game validation."
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "Weapons v4.03 and optional HUD v2.25 are installed on the local client and loopback practice server. Public-server deployment was not rechecked. Spectacular now adds 40 damage; Nice adds 10 and Amazing adds 20, with the 210 cap retained. Other calculator values inherit the December 21 model unless explicitly noted. Live full-match behavior remains unverified.",
+  "releaseNotice": "Weapons v4.04 and optional HUD v2.26 are installed on the local client and loopback practice server. Projectile weapon-bar icons now default On. Spectacular adds 40 damage, with the 210 cap retained. HUD 2.26 reduces repeated scorecard work. Public-server deployment and live full-match behavior were not rechecked; other calculator fields retain their documented inherited model.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2740,12 +2741,12 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "2.25",
+      "version": "2.26",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
-      "source": "release-through-20261224-evidence.json",
-      "revision": "Scoreboard hint pairing and bilinear triangle, retaining peek cursor and hue preview",
-      "status": "Installed on local client and loopback practice server; public server not targeted",
+      "sha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
+      "source": "release-intermediate-archive-evidence.json",
+      "revision": "Numeric scorecard snapshots, exact-key counter caches and efficient client rebuilding",
+      "status": "Installed on local client and loopback practice server; public production server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
@@ -2804,7 +2805,8 @@
       "spectacularDamageBonus",
       "ownSniperDiameter"
     ],
-    "evidence": "release-through-20261224-evidence.json"
+    "evidence": "release-intermediate-archive-evidence.json",
+    "inheritedCalculatorSnapshot": "4.03"
   },
-  "releaseStatus": "Installed on client and server"
+  "releaseStatus": "Installed on local client and loopback practice server; public production server not rechecked"
 }

@@ -63,3 +63,6 @@ input[type=range]::-webkit-slider-thumb{border-radius:50%}input[type=range]::-mo
 
 /* Keep release hashes inside narrow setup notes. */
 .scope,.note{overflow-wrap:anywhere}
+
+/* Scoped release histories share the existing native details controls. */
+.release-changes>summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer}.release-change-count{font-size:.8rem;color:var(--muted);white-space:nowrap}.release-change-list>details{padding:.8rem 0;border-top:1px solid rgba(255,255,255,.1)}.release-change-list summary{cursor:pointer;font-weight:600}.release-change-list p{line-height:1.65}.release-change-version{display:inline-block;min-width:4.4rem;color:#b5a1ff}.release-changes{overflow-wrap:anywhere}@media(max-width:600px){.release-changes>summary{align-items:flex-start;flex-direction:column;gap:.5rem}}

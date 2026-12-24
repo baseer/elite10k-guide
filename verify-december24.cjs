@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('assert'),crypto=require('crypto'),vm=require('vm');
 const read=f=>JSON.parse(fs.readFileSync(__dirname+'/'+f,'utf8'));
-const evidence=read('release-through-20261224-evidence.json'),d=read('comparison-data.json'),c=read('current-release.json');
+const evidence=read('release-through-20261224-evidence.json'),d=read('versions/4.03/comparison-data.json'),c=read('current-release.json');
 for(const [version,sha] of Object.entries(evidence.historicalSnapshotsUnchanged))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(__dirname+'/versions/'+version+'/comparison-data.json')).digest('hex').toUpperCase(),sha,version);
 assert.equal(Object.keys(evidence.historicalSnapshotsUnchanged).length,130);
 assert.equal(d.version,'4.03');assert.equal(d.hudVersion,'2.25');assert.equal(d.model.combo.bonuses.spectacular,40);assert.equal(d.model.comboRelease.bonuses.spectacular,40);
