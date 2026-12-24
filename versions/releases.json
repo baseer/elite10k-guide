@@ -32335,5 +32335,431 @@
       "evidence": "release-through-20261221-evidence.json"
     },
     "status": "Installed on client and server"
+  },
+  {
+    "version": "4.03",
+    "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
+    "revision": "Spectacular +40; current Sniper and color settings branch",
+    "source": {
+      "version": "4.03",
+      "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
+      "revision": "Spectacular +40; current Sniper and color settings branch",
+      "source": "release-through-20261224-evidence.json",
+      "status": "Installed on local client and loopback practice server; public server not rechecked",
+      "packageVerified": true,
+      "fullRoundtripVerified": true,
+      "releaseReady": false
+    },
+    "model": {
+      "combo": {
+        "max": 210,
+        "min": 50,
+        "inner": 77,
+        "outer": 390,
+        "falloff": 1.5,
+        "baseBoost": 0,
+        "bonuses": {
+          "nice": 10,
+          "amazing": 20,
+          "spectacular": 40
+        }
+      },
+      "trace": 10,
+      "shockInterval": 0.49451,
+      "shockSwitch": 0.15,
+      "stinger": {
+        "shots": 10,
+        "recovery": 0.4,
+        "gaps": [
+          0.2,
+          0.07,
+          0.05,
+          0.03,
+          0.014,
+          0.008,
+          0.004,
+          0.002,
+          0.001
+        ],
+        "regularInterval": 0.148,
+        "recoveryDuringFallback": false,
+        "primaryPausesRecovery": true,
+        "heldBurstPausesRecovery": true,
+        "shotBasedQuietConfirmation": true,
+        "fallbackAddsDebt": false,
+        "nativeScheduling": true,
+        "prefixCooldown": true
+      },
+      "flak": {
+        "linear": true,
+        "start": 875,
+        "end": 1750,
+        "interval": 0.9,
+        "nativeTime": true,
+        "delay": 0.06730769574642181,
+        "floorAge": 0.1346153846153846,
+        "speed": 13000,
+        "storedBase": [
+          10.399999618530273,
+          20.799999237060547
+        ],
+        "storedMinimum": [
+          4,
+          8
+        ],
+        "multiplier": 1,
+        "base": 10.399999618530273,
+        "minimum": 4,
+        "centralBase": 20.799999237060547,
+        "attenuation": 95.08570861816406
+      },
+      "splash": {
+        "legacy": false,
+        "rocket": [
+          100,
+          35,
+          15,
+          296.66666
+        ],
+        "flak": [
+          95,
+          35,
+          0,
+          240
+        ],
+        "grenade": [
+          90,
+          35,
+          50,
+          248
+        ]
+      },
+      "foreignLabel": "Anticombo!",
+      "confirmedNotices": true,
+      "rocketDeadline": false,
+      "headshots": {
+        "sniper": [
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "lightning": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hammer": {
+        "full": 1.8,
+        "impactFraction": 0.2777777777777778,
+        "shieldLifetime": 0.75
+      },
+      "shreddedAllNine": false,
+      "shredded": {
+        "native": true,
+        "maxShreddedTime": 0.15
+      },
+      "rocketNativeSwitch": true,
+      "rocketEquip": 0.41,
+      "linkAmmo": {
+        "maximum": 135,
+        "weaponPickup": 90,
+        "normalAmmoPickup": 45,
+        "primaryCost": 1,
+        "secondaryCost": 2,
+        "secondaryInterval": 0.23,
+        "successfulPullCost": 3
+      },
+      "linkCore": {
+        "whiteEndpoint": 0.6,
+        "opacity": 1,
+        "highlightExponent": 2
+      },
+      "rocketRingScaleFromV196": 0.95,
+      "localVisualSettings": true,
+      "rocketRingRadiusScale": {
+        "min": 0,
+        "max": 1.75,
+        "default": 1
+      },
+      "rocketRingOpacity": {
+        "min": 0,
+        "max": 1,
+        "default": 0.925
+      },
+      "rocketRingPulseWhiteTint": 0.135,
+      "earlyGrenadeRecovery": [
+        1.05,
+        0.895,
+        0.74
+      ],
+      "lightningHeadshotsEnabled": false,
+      "flakBall": {
+        "initialSpeed": 3055,
+        "maximumSpeed": 6467.2,
+        "percentB19": 94
+      },
+      "groundMovement": {
+        "profiles": [
+          {
+            "id": "stock",
+            "name": "Stock / NCP / B19",
+            "maxSpeed": 940,
+            "acceleration": 3200,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 10.5,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.55,
+            "dodgeAirControl": 0.41
+          },
+          {
+            "id": "utplus",
+            "name": "UT+",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 12000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 520,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.35,
+            "wallReset": 0.2,
+            "dodgeJumpReset": 0.35,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2000
+          },
+          {
+            "id": "elite",
+            "name": "Elite10K",
+            "maxSpeed": 940,
+            "acceleration": 5000,
+            "fastAcceleration": 56000,
+            "fastThreshold": 200,
+            "friction": 14,
+            "braking": 2080,
+            "brakeFriction": 5,
+            "brakeFactor": 2,
+            "stopThreshold": 10,
+            "groundReset": 0.125,
+            "wallReset": 0.01,
+            "dodgeJumpReset": 0.01,
+            "airControl": 0.7,
+            "dodgeAirControl": 0.7,
+            "assignedBraking": 2080,
+            "persistentBrakingOverride": true,
+            "brakingAssignmentScope": "existing 10K owner initialization"
+          }
+        ],
+        "dt": 0.001,
+        "scope": "Full keyboard input, flat dry ground, normal 940UU/s running, no sprint/dodge/crouch/slopes/collision/latency. NCP competitive TeamArena pawn without optional UT+ movement mutator. UT+ settled movement uses persistent520 braking after the native post-move reset; periodic helper application frames excluded. Current v2.13 restores both active and persistent braking2,080; no periodic writer."
+      },
+      "normalRocket": {
+        "initialSpeed": 3008,
+        "maximumSpeed": 4888,
+        "percentB19": 94,
+        "acceleration": 600
+      },
+      "switchColorSettings": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0,
+          100
+        ],
+        "brightness": [
+          0,
+          4
+        ],
+        "shockDefaultBrightness": 1,
+        "otherDefaultBrightness": 1,
+        "sharedToneAwarePulse": true,
+        "pulseDuration": 0.32,
+        "settledColorPreserved": true,
+        "pulseReference": "selected color only",
+        "sceneColorSampling": false,
+        "settledBodyMaterialsIdentical": true,
+        "stingerDefaultBrightness": 0.5,
+        "defaultHues": {
+          "flak": 60,
+          "link": 105,
+          "stinger": 237.5,
+          "shock": 190
+        }
+      },
+      "stingerBurstIndicatorScale": {
+        "min": 0,
+        "max": 2,
+        "default": 1
+      },
+      "preferencesBackend": "Saved/Config/Mod.ini [Elite10K.Settings]",
+      "brakingInitialization": {
+        "activeAssignment": 2080,
+        "persistentValue": 2080,
+        "customPersistentSetter": true,
+        "periodicHelperAdded": false
+      },
+      "fastAccelerationThresholdInitialization": {
+        "explicitAssignment": false,
+        "inheritedNativeValue": 200
+      },
+      "sniperDamage": {
+        "body": 70,
+        "headshot": 125
+      },
+      "stingerAmmo": {
+        "normalAmmoPickup": 50,
+        "weaponPickup": 120,
+        "maximum": 200,
+        "primaryCost": 1,
+        "secondaryCost": 1
+      },
+      "shockCore": {
+        "initialSpeed": 2590,
+        "maximumSpeed": 2590,
+        "percentB19": 92.5
+      },
+      "qualifyingAwards": {
+        "minimumDistance": 1400,
+        "flakPacket": 95,
+        "rocketPacket": 100,
+        "maximumStrengthSplash": true,
+        "primaryOrOneRocketAlt": true,
+        "multiRocketLoads": false,
+        "delayedSeconds": 0.025,
+        "deathSnapshot": true
+      },
+      "comboEligibility": {
+        "dodgeUU": 696.3788452148438,
+        "spectacularMinDodges": 0,
+        "spectacularMinUU": 0,
+        "scores": {
+          "nice": 8,
+          "amazing": 15,
+          "spectacular": 38
+        },
+        "movementDistanceMinDodges": 1,
+        "movementDistanceMaxDodges": 2.5,
+        "angleCap": 30,
+        "speedCap": 1000,
+        "angleWeight": 100,
+        "sideWeight": 0.003,
+        "scale": 1,
+        "obstructionBonus": 400,
+        "obstructionHiddenMin": 20,
+        "obstructionHiddenMax": 30
+      },
+      "comboRelease": {
+        "family": "obstruction-lifetime",
+        "parameters": {
+          "Nice": 8,
+          "Amazing": 15,
+          "Spectacular": 38,
+          "AngleWeight": 100,
+          "AngleCap": 30,
+          "SideWeight": 0.003,
+          "DistanceRef": 696.3788452148438,
+          "DistanceCap": 2.5,
+          "Recency": 2,
+          "SpeedCap": 1000,
+          "ObstructionBonus": 400,
+          "ObstructionRecency": 3,
+          "ObstructionInterval": 0.04,
+          "Scale": 1,
+          "ObstructionHiddenMin": 20,
+          "ObstructionHiddenMax": 30
+        },
+        "formula": "Scale * [cappedAnglePoints + SideWeight * cappedLifetimeMeanSpeed] * cappedDistance * [1 + obstructionBonusPercent/100 * clamp((weightedHiddenPercent - hiddenMin)/(hiddenMax - hiddenMin), 0, 1)]",
+        "bonuses": {
+          "nice": 10,
+          "amazing": 20,
+          "spectacular": 40
+        },
+        "interactive": true,
+        "speedMeaning": "Normalized lifetime-weighted 3D player-perpendicular speed",
+        "knownLimitations": "History ramp replaces the earlier direct hidden fraction and obstruction-angle gate. Weighted hidden history is collision-based, not shader opacity. Other weapon calculators retain their explicitly inherited historical models."
+      }
+    },
+    "modelProvenance": {
+      "version": "2.30",
+      "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
+      "revalidatedForSelectedRelease": false,
+      "documentedScopes": [
+        "releaseIdentity",
+        "comboRulesAndDefaults",
+        "localOptions",
+        "HUDPresentation",
+        "projectileSpeedDefaults",
+        "stingerRefillDefault",
+        "spectacularDamageBonus",
+        "ownSniperDiameter"
+      ],
+      "evidence": "release-through-20261224-evidence.json"
+    },
+    "status": "Installed on local client and loopback practice server; public server not rechecked",
+    "companionComponents": {
+      "hud": {
+        "version": "2.25",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Scoreboard hint pairing and bilinear triangle, retaining peek cursor and hue preview",
+        "status": "Installed on local client and loopback practice server; public server not targeted",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true,
+        "recordedRedirectDownloadVerified": true
+      },
+      "splash": {
+        "version": null,
+        "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
+        "filename": "10K-Splash-WindowsNoEditor.pak",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Local package identity only; revision not established",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": false,
+        "recordedRedirectDownloadVerified": false,
+        "status": "Local copy verified; deployment and behavior not rechecked"
+      },
+      "combo": {
+        "version": "0.15",
+        "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
+        "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+        "revision": "History-ramp obstruction defaults",
+        "recordedRuntimeVerified": false,
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+      },
+      "weapons": {
+        "version": "3.43",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "EF379AF870AB260D8D01390C035C4C03304A86B070CDC9A4874ED7A0525B2705",
+        "source": "latest-release.json",
+        "revision": "Supply native Rocket slot 1 on the Stinger grenade component",
+        "status": "Installed on server",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      }
+    }
   }
 ]

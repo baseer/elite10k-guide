@@ -1,23 +1,23 @@
 {
-  "verifiedDate": "2026-12-21",
+  "verifiedDate": "2026-12-24",
   "components": {
     "weapons": {
-      "version": "3.48",
+      "version": "4.03",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "sha256": "9EADC2C157AD48C0A36685A006D11B70C3ADEE5654ECBA53CE056BF42698102B",
-      "source": "latest-combined-release.json",
-      "revision": "Updated in-game version labels with v3.47 projectile and Stinger defaults",
-      "status": "Installed on client and server",
+      "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
+      "source": "release-through-20261224-evidence.json",
+      "revision": "Spectacular +40; current Sniper and color settings branch",
+      "status": "Installed on local client and loopback practice server; public server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
     "hud": {
-      "version": "2.04",
+      "version": "2.25",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "sha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05",
-      "source": "latest-combined-release.json",
-      "revision": "Updated in-game version label with the HUD v2.03 Pancake award change",
-      "status": "Installed on client and server",
+      "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
+      "source": "release-through-20261224-evidence.json",
+      "revision": "Scoreboard hint pairing and bilinear triangle, retaining peek cursor and hue preview",
+      "status": "Installed on local client and loopback practice server; public server not targeted",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
@@ -41,18 +41,19 @@
     },
     "splash": {
       "version": null,
-      "sha256": "96A3A3A82A0BB2133D45CB6064CBD82D130A75F5FC04C51D26A137AC26329006",
+      "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
       "filename": "10K-Splash-WindowsNoEditor.pak",
-      "source": "scoreboard-infinity-202/install-receipt.json",
-      "revision": "Splash divide-by-zero guard",
+      "source": "release-through-20261224-evidence.json",
+      "revision": "Local package identity only; revision not established",
       "recordedRuntimeVerified": false,
-      "recordedTargetedInstallVerified": true,
-      "recordedRedirectDownloadVerified": false
+      "recordedTargetedInstallVerified": false,
+      "recordedRedirectDownloadVerified": false,
+      "status": "Local copy verified; deployment and behavior not rechecked"
     }
   },
   "originalB19Sha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
   "developmentRepository": "https://github.com/baseer/Elite10K",
-  "scope": "Weapons v3.48 and optional HUD v2.04 are installed on the client and server. The guide uses verified package defaults for projectile speeds and Stinger burst refill. Other calculator figures carry forward the December 18 guide model. Live joining and full-match behavior remain unverified.",
+  "scope": "Weapons v4.03 and optional HUD v2.25 are installed on the local client and loopback practice server. Public-server deployment was not rechecked. Spectacular now adds 40 damage; Nice adds 10 and Amazing adds 20, with the 210 cap retained. Other calculator values inherit the December 21 model unless explicitly noted. Live full-match behavior remains unverified.",
   "calculatorSnapshot": {
     "version": "2.30",
     "sha256": "32BED5E9B4089C488E694ACA81829B3234D1FC7246F68BE6817914E35A031F4F",
@@ -92,31 +93,35 @@
     "projectileAndStingerDefaults": {
       "source": "release-through-20261221-evidence.json",
       "verification": "Cooked package values from v3.47 retained in v3.48"
+    },
+    "spectacularBonus": {
+      "source": "release-through-20261224-evidence.json",
+      "verification": "Five cooked ModifyDamage constants and reward label update; no new gameplay test"
     }
   },
   "latestDocumented": {
-    "version": "3.48",
-    "sha256": "9EADC2C157AD48C0A36685A006D11B70C3ADEE5654ECBA53CE056BF42698102B",
-    "status": "Installed on client and server",
-    "source": "release-through-20261221-evidence.json"
+    "version": "4.03",
+    "sha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6",
+    "status": "Installed on local client and loopback practice server; public server not rechecked",
+    "source": "release-through-20261224-evidence.json"
   },
-  "defaultGuideVersion": "3.48",
+  "defaultGuideVersion": "4.03",
   "latestHudBuild": {
-    "version": "2.04",
-    "sha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05",
-    "status": "Installed on client and server",
-    "source": "release-through-20261221-evidence.json",
+    "version": "2.25",
+    "sha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939",
+    "status": "Installed on local client and loopback practice server; public server not targeted",
+    "source": "release-through-20261224-evidence.json",
     "runtimeVerified": false,
-    "installationReceipt": "version-labels/installation-receipt.json"
+    "installationReceipt": "hint-triangle-fix/installation-receipt.json"
   },
   "verifiedLocalCopies": {
     "weapons": {
-      "clientVersion": "3.48",
-      "clientSha256": "9EADC2C157AD48C0A36685A006D11B70C3ADEE5654ECBA53CE056BF42698102B"
+      "clientVersion": "4.03",
+      "clientSha256": "91FA0C05B65F5C144F6C9F6643153893FD0751202F4A3CEB91AC9D02A1CFFAB6"
     },
     "hud": {
-      "clientVersion": "2.04",
-      "clientSha256": "7743BAE2E0EA5DE0B224DD5213D35F08BAA85E8EA398FEF929C4280226F54C05"
+      "clientVersion": "2.25",
+      "clientSha256": "91EA73A4DFF153AA4B959C5854E30BBCF700A113645B41E19B4AE4FD21F67939"
     }
   }
 }
