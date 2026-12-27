@@ -1,5 +1,5 @@
 {
-  "version": "4.04",
+  "version": "4.07",
   "weapons": [
     {
       "id": "shock",
@@ -125,7 +125,9 @@
         "Normalized lifetime-weighted 3D player-perpendicular speed",
         "Visibility uses 25 collision samples, not shader/per-pixel opacity. Tiny holes and incorrectly authored transparent collision can differ. v2.78–2.80 also contain the initial history bug fixed in v2.81.",
         "Victim distance from the explosion controls radial damage separately. Historical angular/area models are documented here; the classic movement explorer is unavailable for those releases.",
-        "Shared Shock beam/core colors and predicted tiers default on; personal overrides remain separate."
+        "Shared Shock beam/core colors and predicted tiers default on; personal overrides remain separate.",
+        "The later installed 4.04 revision passes stock hue zero through the existing beam material binder; 4.05 retains this. Sharing Off and the viewer’s own choices remain available.",
+        "Successive spacing changes culminate in zero visible gap for stock-tinted Shock primary rows at the four tested scales. Artwork size stays unchanged; this is controlled row-render evidence."
       ],
       "lab": "shock"
     },
@@ -824,7 +826,8 @@
         "The large charged glob keeps its damage settings and travels at 95% of B19’s speed. Its actual damage also depends on glob strength and charged-goo rules.",
         "Landed goo uses native landing collision rather than reapplied trace exclusions. Rocket splash and direct rocket/core contact were checked in an isolated native server; rendered/network behavior remains pending.",
         "Bio rapid fire shoots every 0.120 s (8.33 shots/s), compared with Link primary every 0.124 s (8.06 shots/s): Bio fires about 3.3% faster, with 4 ms less between shots. Configured game-time cadence; native frame scheduling can affect actual shot times.",
-        "Air Snot: silent yellow non-kill notice; existing kill feedback retained."
+        "Air Snot: silent yellow non-kill notice; existing kill feedback retained.",
+        "Remote unset Bio effects use stock under sharing On. HUD 2.61 removes the extra Goo row reset so valid shared palettes use the common resolver. Explicit stock, bot and sharing Off rules remain."
       ],
       "lab": "bio"
     },
@@ -920,7 +923,8 @@
         "Plasma is green with a restrained white center for visibility.",
         "Ammo supply: maximum 135, normal weapon pickup 90, normal ammo pickup 45. Pickups cap at 135. Link ammo pickup replacement scales the original map amount by 1.125, rounded; other ammo types are unchanged. Dropped weapons can carry their remaining ammunition.",
         "Ammo consumption: primary remains 1 per shot; beam secondary remains 2 per configured 0.23-second interval; a successful pull costs 3 additional ammo. Neither firing cost nor cadence changed.",
-        "Bio rapid fire shoots every 0.120 s (8.33 shots/s), compared with Link primary every 0.124 s (8.06 shots/s): Bio fires about 3.3% faster, with 4 ms less between shots. Configured game-time cadence; native frame scheduling can affect actual shot times."
+        "Bio rapid fire shoots every 0.120 s (8.33 shots/s), compared with Link primary every 0.124 s (8.06 shots/s): Bio fires about 3.3% faster, with 4 ms less between shots. Configured game-time cadence; native frame scheduling can affect actual shot times.",
+        "Link art was refined through the square-ended, gentler fourth-top SVG in HUD 2.59. HUD 2.53–2.58 adjust Link victim spacing; 2.62 adds two physical pixels at 4K RenderScale 2 for beam/pulse rows, whether the weapon icon is shown or hidden. HUD 2.52 was rolled back to 2.51; 2.53 continued from 2.51."
       ],
       "lab": "link"
     },
@@ -1650,7 +1654,8 @@
       "notes": [
         "Primary/secondary intervals remain 0.94/1.00 game seconds.",
         "Native splash: 90 max, 35 minimum, 50/248 UU inner/outer radii. Values are before armor and other modifiers.",
-        "Normal and sticky grenade profiles use the same radial parameters. Cover, armor, amplification and collision can change actual damage."
+        "Normal and sticky grenade profiles use the same radial parameters. Cover, armor, amplification and collision can change actual damage.",
+        "The later installed 4.04 revision includes the correction across the grenade material slots; 4.05 retains it. The earlier archived 4.04 snapshot identifies the pre-correction package."
       ],
       "lab": "grenade"
     },
@@ -2019,7 +2024,19 @@
         "The switch pill and clickable button now share position (480,344) and size 96×36; this fixes the prior 260-unit hit-target offset.",
         "The final pulse correction changes only seven halo materials; all settled body materials are byte-identical. Verified with 168 native real-mesh captures and six actual behindview switches. Scene lighting and bloom still participate in normal additive composition.",
         "Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved.",
-        "HUD 2.25 retains the scoreboard hue sample row, unsaved-edit asterisk and render-only Tab/slash peek cursor. Right-click hint text stays paired with its strip; the row-pointing triangle uses bilinear smoothing."
+        "HUD 2.25 retains the scoreboard hue sample row, unsaved-edit asterisk and render-only Tab/slash peek cursor. Right-click hint text stays paired with its strip; the row-pointing triangle uses bilinear smoothing.",
+        "The existing weapon retry also publishes colors to the HUD, including Rocket’s split publication. Sharing keeps its global, eight group and Own controls. Missing award-combo overrides follow Default On; normal combo defaults stay Off. Existing local 0.2-second and discovery 1-second polling remain unchanged.",
+        "The later installed 4.04 revision includes the correction across the grenade material slots; 4.05 retains it. The earlier archived 4.04 snapshot identifies the pre-correction package.",
+        "The later installed 4.04 revision passes stock hue zero through the existing beam material binder; 4.05 retains this. Sharing Off and the viewer’s own choices remain available.",
+        "Remote unset Bio effects use stock under sharing On. HUD 2.61 removes the extra pre-identity Goo row reset so valid shared palettes follow the same resolver as other weapons. Explicit stock, bot and sharing Off rules remain.",
+        "Weapons 4.06 renames the shared palette Blueprint to BP_PlayerColorPalette; HUD 2.63 updates its references. This intermediate weapons build was staged and superseded by installed 4.07. Pair weapons 4.06+ with HUD 2.63+. The rename preserves gameplay, transport and schema.",
+        "Health pickup material normalization corrects inherited dynamic-material parent and restore failures. Armor retains its existing material path. Controlled native checks cover three health sizes and armor controls; no new natural-match render comparison is claimed.",
+        "HUD 2.28 fixes Berserk pickup totals, left-aligns the sample row name and adds the actual local score. All nine settings-preview weapon icons reverse. HUD 2.29 makes the live projectile bar follow Default On. HUD 2.30–2.33 refine hint placement, card spacing, the open antialiased pointer join and single-coverage self-row corners.",
+        "The summary path requires a valid local controller and cached player state, and safely skips a missing HUD. Controlled native routing was checked; the helper test was not a natural-match summary-render test.",
+        "Link art was refined through the square-ended, gentler fourth-top SVG in HUD 2.59. HUD 2.53–2.58 adjust Link victim spacing; 2.62 adds two physical pixels at 4K RenderScale 2 for beam/pulse rows, whether the weapon icon is shown or hidden. HUD 2.52 was rolled back to 2.51; 2.53 continued from 2.51.",
+        "Successive spacing changes culminate in zero visible gap for stock-tinted Shock primary rows at the four tested scales. Artwork size stays unchanged; this is controlled row-render evidence.",
+        "CreatorName131 is included in the replicated property count. Matched loopback clients changed from an empty caption to the supplied creator name. Creator ownership selection is still the existing first-valid-human capture; the correction does not verify that person as the hub creator.",
+        "A suicide message with a valid victim resolves that player’s palette. Other messages use the killer; missing identities safely retain the existing fallback. Global sharing, eight individual groups, Own, local, bot and stock rules remain in effect. Tests used controlled native messages rather than earned suicides."
       ],
       "lab": null
     },
@@ -2061,19 +2078,20 @@
         }
       ],
       "notes": [
-        "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification."
+        "v2.84: Configurable Lightning beam/impact hues and Red/Blue team themes, cooldown following beam hue, and resolution-correct Hammer ring; v2.82 combo scoring preserved. Installed server only. Release rules below follow preserved build records. Unchanged weapon calculators inherit the v2.30 model and have not been revalidated for this release. No new gameplay, public-join, full-match or FPS verification.",
+        "Creator ownership remains an audit/prototype limitation. Hub OwnerId is authoritative when the match record is created. Optional HostId readers work in controlled cooked-PAK tests, but public-hub handoff is unobserved and the host flag may not be ready at PostPlayerInit. No creator-selection prototype is integrated; a cached name alone is not creator-ID proof."
       ],
       "lab": null
     }
   ],
   "baselineSha256": "A17869BA76025E0F4FC3B9D52F37A271AF363E4760561AAB094DB82D4DD861CF",
-  "packageSha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
-  "verifiedDate": "2026-12-24",
-  "assumptions": "Weapons v4.04 and optional HUD v2.26 are installed on the local client and loopback practice server. Projectile weapon-bar icons now default On. Spectacular adds 40 damage, with the 210 cap retained. HUD 2.26 reduces repeated scorecard work. Public-server deployment and live full-match behavior were not rechecked; other calculator fields retain their documented inherited model.",
-  "hudVersion": "2.26",
-  "hudPackageSha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
+  "packageSha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+  "verifiedDate": "2026-12-26",
+  "assumptions": "Latest preserved release: weapons v4.07 and optional HUD v2.65. December 26 receipts record installation on the local client and loopback practice server. A fresh client hash check instead matches weapons v4.05 / HUD v2.62; the cause was not established and files were left unchanged. The latest pair adds shared-color recovery, suicide victim colors and stock health-material restoration. Pair weapons 4.06+ with HUD 2.63+. Public-server deployment and natural full-match behavior were not rechecked; calculator values retain their documented inherited model.",
+  "hudVersion": "2.65",
+  "hudPackageSha256": "FA505D71A3DD35C152968BDF357E15C9D37685C320B43430B02D6D1E7CADD6C9",
   "shockVariantData": "shock-variants.js",
-  "revision": "Projectile weapon-bar default On; retains Spectacular +40",
+  "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
   "model": {
     "combo": {
       "max": 210,
@@ -2418,15 +2436,15 @@
     }
   },
   "releaseSource": {
-    "version": "4.04",
-    "sha256": "5EAF0C12355B593562C086E05656629F4AA6722277180E683D0A94D1A1355C3F",
-    "revision": "Projectile weapon-bar default candidate",
-    "source": "release-intermediate-archive-evidence.json",
-    "status": "Installed on local client and loopback practice server; public production server not rechecked",
+    "version": "4.07",
+    "sha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+    "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+    "source": "release-through-20261226-evidence.json",
+    "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
     "packageVerified": true,
     "recordOnly": false,
     "releaseReady": false,
-    "inheritedCalculatorSnapshot": "4.03"
+    "inheritedCalculatorSnapshot": "4.04"
   },
   "comboMovement": {
     "id": "combo-movement",
@@ -2733,7 +2751,7 @@
     }
   ],
   "settingsMenu": true,
-  "releaseNotice": "Weapons v4.04 and optional HUD v2.26 are installed on the local client and loopback practice server. Projectile weapon-bar icons now default On. Spectacular adds 40 damage, with the 210 cap retained. HUD 2.26 reduces repeated scorecard work. Public-server deployment and live full-match behavior were not rechecked; other calculator fields retain their documented inherited model.",
+  "releaseNotice": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked. Latest preserved release: weapons v4.07 and optional HUD v2.65. December 26 receipts record installation on the local client and loopback practice server. A fresh client hash check instead matches weapons v4.05 / HUD v2.62; the cause was not established and files were left unchanged. The latest pair adds shared-color recovery, suicide victim colors and stock health-material restoration. Pair weapons 4.06+ with HUD 2.63+. Public-server deployment and natural full-match behavior were not rechecked; calculator values retain their documented inherited model.",
   "stockMovementReference": {
     "verifiedDate": "2026-11-16",
     "evidence": "stock-movement-evidence.json",
@@ -2741,12 +2759,12 @@
   },
   "companionComponents": {
     "hud": {
-      "version": "2.26",
+      "version": "2.65",
       "filename": "Elite10K-HUD-WindowsNoEditor.pak",
-      "sha256": "435E75AC4552A1A058E40D56A537D60278D7C3B12A8F925C60EAD153E02C883A",
-      "source": "release-intermediate-archive-evidence.json",
-      "revision": "Numeric scorecard snapshots, exact-key counter caches and efficient client rebuilding",
-      "status": "Installed on local client and loopback practice server; public production server not rechecked",
+      "sha256": "FA505D71A3DD35C152968BDF357E15C9D37685C320B43430B02D6D1E7CADD6C9",
+      "source": "release-through-20261226-evidence.json",
+      "revision": "Suicide victim palette; retains creator-name replication correction",
+      "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     },
@@ -2780,12 +2798,12 @@
       "filename": "10K-ComboTiers-WindowsNoEditor.pak"
     },
     "weapons": {
-      "version": "3.43",
+      "version": "4.07",
       "filename": "Elite10K-WindowsNoEditor.pak",
-      "sha256": "EF379AF870AB260D8D01390C035C4C03304A86B070CDC9A4874ED7A0525B2705",
-      "source": "latest-release.json",
-      "revision": "Supply native Rocket slot 1 on the Stinger grenade component",
-      "status": "Installed on server",
+      "sha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+      "source": "release-through-20261226-evidence.json",
+      "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+      "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
       "recordedRuntimeVerified": false,
       "recordedTargetedInstallVerified": true
     }
@@ -2806,7 +2824,7 @@
       "ownSniperDiameter"
     ],
     "evidence": "release-intermediate-archive-evidence.json",
-    "inheritedCalculatorSnapshot": "4.03"
+    "inheritedCalculatorSnapshot": "4.04"
   },
-  "releaseStatus": "Installed on local client and loopback practice server; public production server not rechecked"
+  "releaseStatus": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked"
 }

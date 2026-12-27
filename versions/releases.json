@@ -36002,5 +36002,209 @@
         "recordedTargetedInstallVerified": true
       }
     }
+  },
+  {
+    "version": "4.05",
+    "sha256": "E82367B9BBB185B518963AF4DE2311FD4DEA9FA578370829522A93DF9896E5B3",
+    "status": "Previously installed; superseded by 4.07",
+    "revision": "Shared palette retry and award default",
+    "source": {
+      "version": "4.05",
+      "sha256": "E82367B9BBB185B518963AF4DE2311FD4DEA9FA578370829522A93DF9896E5B3",
+      "revision": "Shared palette retry and award default",
+      "source": "release-through-20261226-evidence.json",
+      "status": "Previously installed; superseded by 4.07",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "4.04"
+    },
+    "companionComponents": {
+      "hud": {
+        "version": "2.60",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "sha256": "A0C17AF8BFEAC14D3D162AF63E9CDE4B0FD7513404D074F32E6FD82DF7003DA6",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Suicide victim palette; retains creator-name replication correction",
+        "status": "Previously installed; superseded by 4.07",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true,
+        "recordedRedirectDownloadVerified": true
+      },
+      "splash": {
+        "version": null,
+        "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
+        "filename": "10K-Splash-WindowsNoEditor.pak",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Local package identity only; revision not established",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": false,
+        "recordedRedirectDownloadVerified": false,
+        "status": "Local copy verified; deployment and behavior not rechecked"
+      },
+      "combo": {
+        "version": "0.15",
+        "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
+        "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+        "revision": "History-ramp obstruction defaults",
+        "recordedRuntimeVerified": false,
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+      },
+      "weapons": {
+        "version": "4.05",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "E82367B9BBB185B518963AF4DE2311FD4DEA9FA578370829522A93DF9896E5B3",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+        "status": "Previously installed; superseded by 4.07",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      }
+    }
+  },
+  {
+    "version": "4.06",
+    "sha256": "E10025A60F838CB831F19E18AD59C861CEFFF3500A321C2F360BBE8629272C79",
+    "status": "Staged intermediate; superseded by installed 4.07",
+    "revision": "BP_PlayerColorPalette rename",
+    "source": {
+      "version": "4.06",
+      "sha256": "E10025A60F838CB831F19E18AD59C861CEFFF3500A321C2F360BBE8629272C79",
+      "revision": "BP_PlayerColorPalette rename",
+      "source": "release-through-20261226-evidence.json",
+      "status": "Staged intermediate; superseded by installed 4.07",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "4.04"
+    },
+    "companionComponents": {
+      "hud": {
+        "version": "2.63",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "sha256": "FEE8D38A37C5E1DDACB56BED556C52D1763C2B4687821D09202D1ED1EE7EC72E",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Suicide victim palette; retains creator-name replication correction",
+        "status": "Staged intermediate; superseded by installed 4.07",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true,
+        "recordedRedirectDownloadVerified": true
+      },
+      "splash": {
+        "version": null,
+        "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
+        "filename": "10K-Splash-WindowsNoEditor.pak",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Local package identity only; revision not established",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": false,
+        "recordedRedirectDownloadVerified": false,
+        "status": "Local copy verified; deployment and behavior not rechecked"
+      },
+      "combo": {
+        "version": "0.15",
+        "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
+        "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+        "revision": "History-ramp obstruction defaults",
+        "recordedRuntimeVerified": false,
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+      },
+      "weapons": {
+        "version": "4.06",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "E10025A60F838CB831F19E18AD59C861CEFFF3500A321C2F360BBE8629272C79",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+        "status": "Staged intermediate; superseded by installed 4.07",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      }
+    }
+  },
+  {
+    "version": "4.07",
+    "sha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+    "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
+    "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+    "source": {
+      "version": "4.07",
+      "sha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+      "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+      "source": "release-through-20261226-evidence.json",
+      "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
+      "packageVerified": true,
+      "recordOnly": false,
+      "releaseReady": false,
+      "inheritedCalculatorSnapshot": "4.04"
+    },
+    "companionComponents": {
+      "hud": {
+        "version": "2.65",
+        "filename": "Elite10K-HUD-WindowsNoEditor.pak",
+        "sha256": "FA505D71A3DD35C152968BDF357E15C9D37685C320B43430B02D6D1E7CADD6C9",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Suicide victim palette; retains creator-name replication correction",
+        "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      },
+      "movement": {
+        "version": "0.1",
+        "sha256": "E7B7505D348C21A16F6CA289A51D14A36C5EB88140346AFF3C50FEFD816BB023",
+        "filename": "10K-Movement-WindowsNoEditor.pak",
+        "source": "movement-settings-v0.1/latest-release.json",
+        "revision": "Independent settings package with Combo Tiers footer routing; scoring/movement defaults remain separately configured",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true,
+        "recordedRedirectDownloadVerified": true
+      },
+      "splash": {
+        "version": null,
+        "sha256": "6D6EA94FB822F0941957D367EB6CF7BB4259C6FC528D9781C01B2A6FF53FB751",
+        "filename": "10K-Splash-WindowsNoEditor.pak",
+        "source": "release-through-20261224-evidence.json",
+        "revision": "Local package identity only; revision not established",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": false,
+        "recordedRedirectDownloadVerified": false,
+        "status": "Local copy verified; deployment and behavior not rechecked"
+      },
+      "combo": {
+        "version": "0.15",
+        "sha256": "3FA537692EDFE1224B14A3D6BD6722AAEE6583186A16CA22AC364A6EC0984E12",
+        "source": "AGENTS.md: v2.91 weighted-history obstruction installed server only",
+        "revision": "History-ramp obstruction defaults",
+        "recordedRuntimeVerified": false,
+        "filename": "10K-ComboTiers-WindowsNoEditor.pak"
+      },
+      "weapons": {
+        "version": "4.07",
+        "filename": "Elite10K-WindowsNoEditor.pak",
+        "sha256": "310554A974C402127148244856CE840B92C77F4104DB9E94B1853020B312496B",
+        "source": "release-through-20261226-evidence.json",
+        "revision": "Health pickup stock material restoration; retains palette rename and shared-color retry",
+        "status": "Recorded installed on local client and loopback practice server; current client differs (4.05 / HUD 2.62); public production server not rechecked",
+        "recordedRuntimeVerified": false,
+        "recordedTargetedInstallVerified": true
+      }
+    }
   }
 ]

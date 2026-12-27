@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),crypto=require('crypto'),p=require('path');
+const read=f=>fs.readFileSync(p.join(__dirname,f),'utf8'),load=f=>JSON.parse(read(f)),e=load('release-through-20261226-evidence.json'),current=load('current-release.json'),box={window:{}};
+for(const f of ['versions-data.js','release-change-history.js'])vm.runInNewContext(read(f),box);
+assert.equal(Object.keys(box.window.ELITE_VERSIONS).length,240);
+for(const [v,sha]of Object.entries(e.historicalSnapshotsUnchanged))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(p.join(__dirname,`versions/${v}/comparison-data.json`))).digest('hex').toUpperCase(),sha,v);
+assert.equal(current.verifiedLocalCopies.weapons.clientVersion,'4.05');assert.equal(current.verifiedLocalCopies.hud.clientVersion,'2.62');
+assert.equal(current.components.weapons.version,'4.07');assert.equal(current.components.hud.version,'2.65');
+assert(e.freshPackageHashChecks.filter(x=>x.kind==='local client').every(x=>!x.matchesRecordedInstall));
+for(const v of ['4.05','4.06','4.07'])assert.deepStrictEqual(load(`versions/${v}/comparison-data.json`).model,load('versions/4.04/comparison-data.json').model);
+assert(box.window.ELITE_VERSIONS['4.06'].releaseStatus.startsWith('Staged'));
+assert.equal(e.changes.length,12);assert.deepStrictEqual(JSON.parse(JSON.stringify(box.window.ELITE_RELEASE_CHANGE_HISTORY)),load('release-change-history.json'));
+assert(e.creatorIdentity.includes('No creator-selection prototype is integrated'));
+console.log(JSON.stringify({passed:true,preservedSnapshots:237,newSnapshots:3,selectableVersions:240,currentClientDiffers:true,creatorPrototypeIntegrated:false}));

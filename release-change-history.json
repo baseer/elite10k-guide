@@ -1237,5 +1237,126 @@
     ],
     "title": "Optional HUD 2.26 scorecard work",
     "description": "The independent HUD uses numeric native-stat snapshots, exact-key counter caches, dirty flags and joined client text fragments. Existing snapshot timing and replication definitions are preserved. Controlled CPU measurements are not a general FPS guarantee."
+  },
+  {
+    "id": "dec26-colors-retry",
+    "version": "4.05",
+    "sections": [
+      "visuals",
+      "foundation"
+    ],
+    "title": "Shared colors recover after late joins",
+    "description": "The existing weapon retry also publishes colors to the HUD, including Rocket’s split publication. Sharing keeps its global, eight group and Own controls. Missing award-combo overrides follow Default On; normal combo defaults stay Off. Existing local 0.2-second and discovery 1-second polling remain unchanged."
+  },
+  {
+    "id": "dec26-grenade-slots",
+    "version": "4.05",
+    "sections": [
+      "grenade",
+      "visuals"
+    ],
+    "title": "Grenade material-slot tint correction",
+    "description": "The later installed 4.04 revision includes the correction across the grenade material slots; 4.05 retains it. The earlier archived 4.04 snapshot identifies the pre-correction package."
+  },
+  {
+    "id": "dec26-shock-stock",
+    "version": "4.05",
+    "sections": [
+      "shock",
+      "visuals"
+    ],
+    "title": "Shock primary stock hue fallback",
+    "description": "The later installed 4.04 revision passes stock hue zero through the existing beam material binder; 4.05 retains this. Sharing Off and the viewer’s own choices remain available."
+  },
+  {
+    "id": "dec26-bio-consistency",
+    "version": "4.05",
+    "sections": [
+      "bio",
+      "visuals"
+    ],
+    "title": "Goo stock fallback and row consistency",
+    "description": "Remote unset Bio effects use stock under sharing On. HUD 2.61 removes the extra pre-identity Goo row reset so valid shared palettes follow the same resolver as other weapons. Explicit stock, bot and sharing Off rules remain.",
+    "sectionDescriptions": {
+      "bio": "Remote unset Bio effects use stock under sharing On. HUD 2.61 removes the extra Goo row reset so valid shared palettes use the common resolver. Explicit stock, bot and sharing Off rules remain."
+    }
+  },
+  {
+    "id": "dec26-palette-rename",
+    "version": "4.06",
+    "sections": [
+      "visuals",
+      "foundation"
+    ],
+    "title": "Player palette rename requires a matched pair",
+    "description": "Weapons 4.06 renames the shared palette Blueprint to BP_PlayerColorPalette; HUD 2.63 updates its references. This intermediate weapons build was staged and superseded by installed 4.07. Pair weapons 4.06+ with HUD 2.63+. The rename preserves gameplay, transport and schema."
+  },
+  {
+    "id": "dec26-health-stock",
+    "version": "4.07",
+    "sections": [
+      "visuals",
+      "foundation"
+    ],
+    "title": "Health pickups restore the stock material",
+    "description": "Health pickup material normalization corrects inherited dynamic-material parent and restore failures. Armor retains its existing material path. Controlled native checks cover three health sizes and armor controls; no new natural-match render comparison is claimed."
+  },
+  {
+    "id": "dec26-hud-layout",
+    "version": "4.07",
+    "sections": [
+      "visuals"
+    ],
+    "title": "HUD 2.27–2.33: previews, hint and card edges",
+    "description": "HUD 2.28 fixes Berserk pickup totals, left-aligns the sample row name and adds the actual local score. All nine settings-preview weapon icons reverse. HUD 2.29 makes the live projectile bar follow Default On. HUD 2.30–2.33 refine hint placement, card spacing, the open antialiased pointer join and single-coverage self-row corners."
+  },
+  {
+    "id": "dec26-hud-guard",
+    "version": "4.07",
+    "sections": [
+      "visuals",
+      "foundation"
+    ],
+    "title": "HUD 2.39: safe scoreboard summary routing",
+    "description": "The summary path requires a valid local controller and cached player state, and safely skips a missing HUD. Controlled native routing was checked; the helper test was not a natural-match summary-render test."
+  },
+  {
+    "id": "dec26-hud-link",
+    "version": "4.07",
+    "sections": [
+      "link",
+      "visuals"
+    ],
+    "title": "HUD 2.40–2.62: Link art and kill-feed spacing",
+    "description": "Link art was refined through the square-ended, gentler fourth-top SVG in HUD 2.59. HUD 2.53–2.58 adjust Link victim spacing; 2.62 adds two physical pixels at 4K RenderScale 2 for beam/pulse rows, whether the weapon icon is shown or hidden. HUD 2.52 was rolled back to 2.51; 2.53 continued from 2.51."
+  },
+  {
+    "id": "dec26-hud-shock-gap",
+    "version": "4.07",
+    "sections": [
+      "shock",
+      "visuals"
+    ],
+    "title": "HUD 2.54–2.57: Shock primary visible gap",
+    "description": "Successive spacing changes culminate in zero visible gap for stock-tinted Shock primary rows at the four tested scales. Artwork size stays unchanged; this is controlled row-render evidence."
+  },
+  {
+    "id": "dec26-hud-creator",
+    "version": "4.07",
+    "sections": [
+      "visuals",
+      "foundation"
+    ],
+    "title": "HUD 2.64: creator-name replication correction",
+    "description": "CreatorName131 is included in the replicated property count. Matched loopback clients changed from an empty caption to the supplied creator name. Creator ownership selection is still the existing first-valid-human capture; the correction does not verify that person as the hub creator."
+  },
+  {
+    "id": "dec26-hud-suicide",
+    "version": "4.07",
+    "sections": [
+      "visuals"
+    ],
+    "title": "HUD 2.65: suicide victim colors",
+    "description": "A suicide message with a valid victim resolves that player’s palette. Other messages use the killer; missing identities safely retain the existing fallback. Global sharing, eight individual groups, Own, local, bot and stock rules remain in effect. Tests used controlled native messages rather than earned suicides."
   }
 ]
